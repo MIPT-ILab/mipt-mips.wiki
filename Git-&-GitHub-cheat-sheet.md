@@ -26,9 +26,13 @@ ___
 
 #### ![GitHub sign up page](https://raw.githubusercontent.com/jed/authom/master/lib/assets/github.ico) Sign up on GitHub
 
-First, you’ll need to sign up for an account on GitHub.com. It’s as simple as signing up for any other social network. Please, use **\<name\>.\<surname\>@phystech** e-mail account for registration. Also, don't forget to point out you **name** and **surname** in account settings.
+First, you’ll need to sign up for an account on GitHub.com.
 
-![GitHub's signup page](http://a3.files.readwrite.com/image/upload/c_fit,cs_srgb,w_460/MTIyMzA0MjE1Mzc1NzY4ODU3.png)![GitHub profile example](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/github_profile_example.png)
+![GitHub's signup page](http://a3.files.readwrite.com/image/upload/c_fit,cs_srgb,w_460/MTIyMzA0MjE1Mzc1NzY4ODU3.png)
+
+It’s as simple as signing up for any other social network. Please, use **\<name\>.\<surname\>@phystech** e-mail account for registration. Also, don't forget to point out you **name** and **surname** in account settings.
+
+![GitHub profile example](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/github_profile_example.png)
 
 You could stop there and GitHub would work fine. But if you want to work on your project on your local computer, you need to have Git installed. In fact, GitHub won’t work on your local computer if you don’t install Git. Below you will see receipts for Linux and Windows (_source: <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>_)
 
@@ -123,9 +127,9 @@ ___
 
 For practice, do a tiny exercise: add your name in members.txt file. It can be made by following flow:
 
-1. Sign up on [GitHub](https://github.com)
+1. Sign up on [[GitHub|https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet#-sign-up-on-github]]
 
-2. Install [Git](http://git-scm.com/downloads) / [GitHub application](https://desktop.github.com/)
+2. Install [Git](http://git-scm.com/downloads) / [GitHub application](https://desktop.github.com/) (see [[wiki|https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet#-installing-on-linux]])
 
 3. In terminal/Git Shell clone our repo using this command:  
 `git clone git@github.com:MIPT-ILab/mipt-mips-2015.git`
