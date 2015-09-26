@@ -75,6 +75,10 @@ Forgot a command? Type this into the command line to bring up the 21 most common
 
 Check the status of your repository. See which files are inside it, which changes still need to be committed, and which branch of the repository you’re currently working on.
 
+##### `git log`
+
+Show repository's commit history - Date, commit message, commit id (SHA-1), user credentials. For example, if you want to view information about 10 latest commits, simply use `git log -n 10`.
+
 ##### `git add`
 
 This does not add new files to your repository. Instead, it brings new files to Git’s attention. After you add files, they’re included in Git’s “snapshots” of the repository.
