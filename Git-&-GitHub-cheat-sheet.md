@@ -32,6 +32,9 @@ First, you’ll need to sign up for an account on GitHub.com.
 
 It’s as simple as signing up for any other social network. Please, use **\<name\>.\<surname\>@phystech** e-mail account for registration. Also, don't forget to point out you **name** and **surname** in account settings.
 
+|Please, send notification to <igor.smirnov@phystech.edu> - I will add your account to project collaborators list.|
+|--------|
+
 ![GitHub profile example](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/github_profile_example.png)
 
 You could stop there and GitHub would work fine. But if you want to work on your project on your local computer, you need to have Git installed. In fact, GitHub won’t work on your local computer if you don’t install Git. Below you will see receipts for Linux and Windows (_source: <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>_)
