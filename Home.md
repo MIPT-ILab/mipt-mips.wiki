@@ -32,6 +32,6 @@
 
 * [Git & GitHub cheat sheet](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
 * C++ build and Make: short introduction into C++ project build organization and Make utility.
-* Code guidelines: code style that we use in our project.
+* [Code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines): code style that we use in our project.
 * Code review: how to make code reviews.
 * Communication between modules through ports.
