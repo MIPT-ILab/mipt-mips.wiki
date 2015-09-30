@@ -1,10 +1,10 @@
 ### Code style
 
-A common code style is very important aspect of a team code development. Our project uses the code style of [MIPT-VIS](http://code.google.com/p/mipt-vis/) project with some complements.
+A common code style is very important aspect of a team code development. Our project uses the code style of [MIPT-VIS](https://github.com/MIPT-ILab/mipt-vis) project with some complements.
 
 #### Main conventions
 
-It is available on [this external page](http://code.google.com/p/mipt-vis/wiki/CodingStyle). Please, read it carefully and follow these rules when you commit any code into the project repository.
+It is available on [this external page](https://github.com/MIPT-ILab/mipt-vis/wiki/CodingStyle). Please, read it carefully and follow these rules when you commit any code into the project repository.
 
 #### Additional rules
 
