@@ -4,7 +4,7 @@
 
 ### Assignments
 
-* All assignments are available on Assignments 2015 page
+* All assignments are available on [Assignments 2015 page](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignments-2015)
 
 ---
 
