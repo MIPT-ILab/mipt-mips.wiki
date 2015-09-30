@@ -6,6 +6,7 @@
     * [Lectures 2012](https://github.com/MIPT-ILab/mipt-mips/wiki/Lectures2012)
     * [Instructions to use downloaded material](https://github.com/MIPT-ILab/mipt-mips/wiki/LecturesInstructions)
   * Assignments
+    * [Assignments 2015](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignments-2015)
     * [Assignment 1](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-1)
   * Manuals
     * Environment
