@@ -1,32 +1,29 @@
-### MIPT-MIPS project Wiki ###
+## MIPT-MIPS project Wiki
 
-#### Lectures ####
+### [Lectures site](http://mipt-ilab.github.io/mipt-mips/)
 
-All lectures are uploaded to [our site](http://mipt-ilab.github.io/mipt-mips/).  
----
-
-#### Assignments
+### Assignments
 
 * All assignments are available on Assignments 2014 page
 
 ---
 
-#### Manuals
+### Manuals
 
-##### Environment and infrastructure
+#### Environment and infrastructure
 
 * Instructions for newcomers: how to create Google account, receive access to the project mail group and calendar.  
 * Wiki BKM: tips for effective Google Code wiki usage  
 * [How to connect to our server](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/How-to-connect-to-ILab-servers) with preinstalled MIPS binutils.  
 * MIPS binutils installation guide: how to install MIPS binutils to your own Linux machine.
 
-##### MIPS
+#### MIPS
 
 * Instruction set: description instructions, including required in our project.  
 * Registers: description of registers, their names and purposes.  
 * Pseudo-instructions: description of common assembly macros used by MIPS compilers
 
-##### Simulator development
+#### Simulator development
 
 * [Git & GitHub cheat sheet](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
 * C++ build and Make: short introduction into C++ project build organization and Make utility.
