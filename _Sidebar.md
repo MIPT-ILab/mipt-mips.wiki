@@ -11,7 +11,7 @@
   * Manuals
     * Environment
       * [Server connection](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/How-to-connect-to-ILab-servers)
-      * [MIPS binutils](SetupMIPSBinutils)
+      * [MIPS binutils](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/MIPS-binutils)
     * MIPS
       * [Instruction set](MIPSInstructionSet)
       * [Registers](MIPSRegisters)
