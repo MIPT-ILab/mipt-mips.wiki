@@ -2,7 +2,7 @@
 
 #### Lectures
 
-* All lectures are uploaded to [our site](http://mipt-ilab.github.io/mipt-mips/).  
+All lectures are uploaded to [our site](http://mipt-ilab.github.io/mipt-mips/).  
 ---
 
 #### Assignments
