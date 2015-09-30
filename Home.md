@@ -1,6 +1,6 @@
-### MIPT-MIPS project Wiki
+### MIPT-MIPS project Wiki ###
 
-#### Lectures
+#### Lectures ####
 
 All lectures are uploaded to [our site](http://mipt-ilab.github.io/mipt-mips/).  
 ---
