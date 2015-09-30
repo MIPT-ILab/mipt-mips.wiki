@@ -4,7 +4,7 @@
 
 ### Assignments
 
-* All assignments are available on Assignments 2014 page
+* All assignments are available on Assignments 2015 page
 
 ---
 
