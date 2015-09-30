@@ -1,5 +1,6 @@
   * [Main Page](Home)
   * Lectures
+    * [Lectures 2015](http://mipt-ilab.github.io/mipt-mips/)
     * [Lectures 2014](https://github.com/MIPT-ILab/mipt-mips/wiki/Lectures2014)
     * [Lectures 2013](https://github.com/MIPT-ILab/mipt-mips/wiki/Lectures2013)
     * [Lectures 2012](https://github.com/MIPT-ILab/mipt-mips/wiki/Lectures2012)
