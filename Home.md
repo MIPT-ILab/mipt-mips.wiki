@@ -3,8 +3,6 @@
 #### Lectures
 
 * All lectures are uploaded to [our site](http://mipt-ilab.github.io/mipt-mips/).  
-* The lectures from previous years are available in the archive: [2014](https://github.com/MIPT-ILab/mipt-mips/zipball/master/2014), [2013](https://github.com/MIPT-ILab/mipt-mips/zipball/master/2013), [2012](https://github.com/MIPT-ILab/mipt-mips/zipball/master/2012)
-
 ---
 
 #### Assignments
