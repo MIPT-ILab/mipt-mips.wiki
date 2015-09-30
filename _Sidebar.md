@@ -9,14 +9,14 @@
 
   * Manuals
     * Environment
-      * [Server connection](HowToConnectToILabServers)
+      * [Server connection](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/How-to-connect-to-ILab-servers)
       * [MIPS binutils](SetupMIPSBinutils)
     * MIPS
       * [Instruction set](MIPSInstructionSet)
       * [Registers](MIPSRegisters)
       * [Pseudo-instructions](MIPSPseudoInstructions)
     * Simulator development
-      * [SVN cheat sheet](SVNCheatSheet)
+      * [Git & GitHub cheat sheet](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet)
       * [C++ build and Make](CPPBuildAndMake)
-      * [Code guidelines](CodeGuidelines)
+      * [Code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines)
       * [Communication through ports](CommunicationBetweenModulesThroughPorts).
