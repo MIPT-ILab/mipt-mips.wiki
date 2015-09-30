@@ -12,8 +12,6 @@
 
 #### Environment and infrastructure
 
-* Instructions for newcomers: how to create Google account, receive access to the project mail group and calendar.  
-* Wiki BKM: tips for effective Google Code wiki usage  
 * [How to connect to our server](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/How-to-connect-to-ILab-servers) with preinstalled MIPS binutils.  
 * MIPS binutils installation guide: how to install MIPS binutils to your own Linux machine.
 
