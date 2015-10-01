@@ -21,3 +21,4 @@
       * [Code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines)
       * [Communication through ports](CommunicationBetweenModulesThroughPorts).
   * [Useful Books](UsefulBooks)
+  * [About us](AboutUs)
