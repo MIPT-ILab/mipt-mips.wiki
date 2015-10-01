@@ -4,7 +4,7 @@
 
 ### Assignments
 
-* All assignments are available on [Assignments 2015 page](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignments-2015)
+* All assignments are available on [Assignments 2015 page](Assignments-2015)
 
 ---
 
@@ -23,9 +23,9 @@
 
 #### Simulator development
 
-* [Git & GitHub cheat sheet](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
-* C++ build and Make: short introduction into C++ project build organization and Make utility.
-* [Code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines): code style that we use in our project.
+* [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
+* [C++ build and Make](Cpp-Build-and-Make): short introduction into C++ project build organization and Make utility.
+* [Code guidelines](Code-guidelines): code style that we use in our project.
 * Communication between modules through ports.
 
 ## [Useful books](UsefulBooks)
