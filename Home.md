@@ -27,3 +27,6 @@
 * C++ build and Make: short introduction into C++ project build organization and Make utility.
 * [Code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines): code style that we use in our project.
 * Communication between modules through ports.
+
+## [Useful books](UsefulBooks)
+## [About us](AboutUs)
