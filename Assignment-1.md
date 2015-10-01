@@ -10,7 +10,7 @@ For this assignment you should create a **fork** of our repo as it is described 
 * In forked repository create **branch** _task_1_: `git branch task_1`. See [Pro Git](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) about branching in Git
 * Switch to your new branch with `git checkout task_1` command. Your **Assignment 1** should be done in this branch.
 * Use `assert` macro from `assert.h` to handle wrong parameters and to protect your code from hidden errors. For more information about `assert` usage visit [this page](http://www.cplusplus.com/reference/clibrary/cassert/assert/).
-* You have to follow our code guidelines. Don't violate them!
+* You have to follow our [code guidelines](Code-guidelines). Don't violate them!
 * Set tabs as 4 spaces in your text editor.
 
 ---
