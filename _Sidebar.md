@@ -20,4 +20,4 @@
       * [C++ build and Make](CPPBuildAndMake)
       * [Code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines)
       * [Communication through ports](CommunicationBetweenModulesThroughPorts).
-  * [UsefulBooks](Useful Books)
+  * [Useful Books](UsefulBooks)
