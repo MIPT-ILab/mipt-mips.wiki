@@ -17,7 +17,7 @@
       * [Pseudo-instructions](MIPSPseudoInstructions)
     * Simulator development
       * [Git & GitHub cheat sheet](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet)
-      * [C++ build and Make](CPPBuildAndMake)
+      * [C++ build and Make](Cpp-Build-and-Make)
       * [Code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines)
       * [Communication through ports](CommunicationBetweenModulesThroughPorts).
   * [Useful Books](UsefulBooks)
