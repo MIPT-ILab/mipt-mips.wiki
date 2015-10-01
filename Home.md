@@ -12,8 +12,8 @@
 
 #### Environment and infrastructure
 
-* [How to connect to our server](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/How-to-connect-to-ILab-servers) with preinstalled MIPS binutils.  
-* MIPS binutils installation guide: how to install MIPS binutils to your own Linux machine.
+* [How to connect to our server](How-to-connect-to-ILab-servers) with preinstalled MIPS binutils.  
+* [MIPS-binutils](MIPS binutils) installation guide: how to install MIPS binutils to your own Linux machine.
 
 #### MIPS
 
