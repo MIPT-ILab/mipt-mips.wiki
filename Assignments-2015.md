@@ -11,18 +11,16 @@
 
 <table cellpadding='8' width='100%' border='1' cellspacing='0'>
 <blockquote><tr>
-<blockquote><th width='3%'><font size='3'>#</font></th>
 <th width='5%'><font size='3'>Issue date and deadline</font></th>
 <th width='35%'><font size='3'>Assignment</font></th>
 <th width='35%'><font size='3'>Skills required</font></th>
 </blockquote></tr>
 <tr>
-<blockquote><td align='center'>1</td>
 <td align='center'>1 Oct — 17 Oct</td>
 <td><font size='3'><b>A1:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-1'>Implementation of functional memory model</a></blockquote></blockquote>
 
 In this assignment you will implement the main interfaces of the functional memory. They include initialization from a MIPS executable file in the ELF format, reading/writing data and others. </font></td>
-<td>**Programming technology skills:**<br />
+<td>*Programming technology skills:*<br />
 
 Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>.<br />
 
