@@ -25,7 +25,7 @@ In this assignment you will implement the main interfaces of the functional memo
 <blockquote><td>
 <b>Programming technology skills:</b></blockquote>
 
-Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>:<ul><li><i>Pro Git</i>.
+Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>.
 
 Read first two chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C++" by Herbert Schildt</a>:<br>
 <ul><li>1. An Overview of C++<br>
