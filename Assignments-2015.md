@@ -11,14 +11,13 @@
 <table cellpadding='8' width='100%' border='1' cellspacing='0'>
 <blockquote><tr>
 <blockquote><th width='3%'><font size='3'>#</font></th>
-<th width='5%'><font size='3'>Issue date</font></th>
+<th width='5%'><font size='3'>Issue date and deadline</font></th>
 <th width='35%'><font size='3'>Assignment</font></th>
 <th width='35%'><font size='3'>Skills required</font></th>
-<th width='5%'><font size='3'>Deadline</font></th>
 </blockquote></tr>
 <tr>
 <blockquote><td align='center'>1</td>
-<td align='center'>1 Oct</td>
+<td align='center'>1 Oct — 17 Oct</td>
 <td><font size='3'><b>A1:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-1'>Implementation of functional memory model</a></blockquote></blockquote>
 
 In this assignment you will implement the main interfaces of the functional memory. They include initialization from a MIPS executable file in the ELF format, reading/writing data and others. </font></td>
@@ -31,7 +30,7 @@ Read first two chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yours
 <ul><li>1. An Overview of C++<br>
 </li><li>2. Introducing Classes<br>
 </td>
-</li></ul><blockquote><td align='center'>17 Oct</td>
+</li></ul><blockquote>
 </blockquote><blockquote></tr>
 </table>
 <br />
