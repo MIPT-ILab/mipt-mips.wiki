@@ -25,7 +25,7 @@ In this assignment you will implement the main interfaces of the functional memo
 <blockquote><td>
 <b>Programming technology skills:</b></blockquote>
 
-Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>:<ul><li><i>Pro Git</i> (<a href='https://git-scm.com/book/ru/v2'>Rus</a> | <a href='https://git-scm.com/book/en/v2'>Eng</a>) is a very detailed document about Git VCS. For you it is more than enough to read the chapters 1, 2 and review the beginning of chapter 3 (to be familiar with "branches"). Also note that chapter A3 contains descriptions of all the git commands.</li><li> You may find even more details about Git on <a href='http://www-cs-students.stanford.edu/~blynn/gitmagic/ch01.html'>git-magic</a>.</li></ul><br />
+Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>:<ul><li><i>Pro Git</i>.
 
 Read first two chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C++" by Herbert Schildt</a>:<br>
 <ul><li>1. An Overview of C++<br>
