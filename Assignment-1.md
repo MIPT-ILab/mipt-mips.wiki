@@ -13,6 +13,9 @@ For this assignment you should create a **fork** of our repo as it is described 
 * You have to follow our [code guidelines](Code-guidelines). Don't violate them!
 * Set tabs as 4 spaces in your text editor.
 
+|Don't send pull requests to main repository - just contact project mentors via e-mail when you finish task|
+|:--------------------------------------------------------------------------------------------------------:|
+
 ---
 
 ### ELF Parser
