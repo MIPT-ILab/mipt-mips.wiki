@@ -20,7 +20,7 @@
 <td><font size='3'><b>A1:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-1'>Implementation of functional memory model</a></blockquote></blockquote>
 
 In this assignment you will implement the main interfaces of the functional memory. They include initialization from a MIPS executable file in the ELF format, reading/writing data and others. </font></td>
-<td>*Programming technology skills:*<br />
+<td><b>Programming technology skills:</b><br />
 
 Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>.<br />
 
