@@ -22,10 +22,10 @@
 <td><font size='3'><b>A1:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-1'>Implementation of functional memory model</a></blockquote></blockquote>
 
 In this assignment you will implement the main interfaces of the functional memory. They include initialization from a MIPS executable file in the ELF format, reading/writing data and others. </font></td>
-<blockquote><td><
-<b>Programming technology skills:</b></blockquote><br />
+<blockquote>
+<td>**Programming technology skills:**</blockquote><br />
 
-Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a><br />.
+Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>.<br />
 
 Read first two chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C++" by Herbert Schildt</a>:<br>
 <ul><li>1. An Overview of C++<br>
