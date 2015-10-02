@@ -5,7 +5,7 @@
   * It's recommended to run your code on our server. Here is an [instruction](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/How-to-connect-to-ILab-servers) how to connect.
   * We're using Git for version control. Our [Git cheat sheet](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet) will help you with Git usage.
   * You have to follow our [code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines). Don't violate them!
-  * You are free to use any other source of information, not only presented below.
+  * We suggest you to read [literature](UsefulBooks) to improve your skills. You are free to use any other source of information, not only presented by us.
 
 #### List of assignments
 
