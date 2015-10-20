@@ -72,13 +72,13 @@ More information about our servers and network resources you find in this [http:
 Typing command
 ```bash
 putty -P <port> <login>@<address>
-putty -P 22 pupkin@151.248.115.229
+putty -P 22 pupkin@194.58.119.25
 ```
 will give you same result as in previous paragraph.
 
 #### OpenSSH Setting
 
-Just type `ssh -p <port> <login>@<address>`. For example, `ssh -p 22 pupkin@151.248.115.229`, then type your password and you're free to work.
+Just type `ssh -p <port> <login>@<address>`. For example, `ssh -p 22 pupkin@194.58.119.25`, then type your password and you're free to work.
 
 ---
 
