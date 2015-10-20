@@ -43,7 +43,7 @@ Before we start, the table with credential information of our servers is present
 
 | **Name** | **Address** | **Port** | **Comment** |
 |:--------:|:-----------:|:--------:|:-----------:|
-| **Main** | `151.248.115.229` | `22`     |             |
+| **Main** | `194.58.119.25` | `22`     |             |
 
 |Note: We have to use only a login and password that were provided by the administrator of ILab. If you haven't got it, let us now by [this e-mail address](mailto:pavel.kryukov@phystech.edu).|
 |:---------------------------------------------------------:|
