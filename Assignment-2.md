@@ -32,7 +32,7 @@ Update your repo with latest materials (reference realization of `func_memory`),
 
 #### Coverage ####
 
-Disassembler should support all instructions listed on [this page](MIPSInstructionSet.md) without pseudo-instructions and all registers listed on [MIPS register page](MIPSRegisters.md)
+Disassembler should support all instructions listed on [this page](MIPS-Instruction-Set) without pseudo-instructions and all registers listed on [MIPS register page](MIPS-registers)
 
 #### FuncInstr class ####
 
