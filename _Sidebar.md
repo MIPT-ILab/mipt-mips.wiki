@@ -13,7 +13,7 @@
       * [Server connection](How-to-connect-to-ILab-servers)
       * [MIPS binutils](MIPS-binutils)
     * MIPS
-      * [Instruction set](MIPSInstructionSet)
+      * [Instruction set](MIPS-Instruction-Set)
       * [Registers](MIPSRegisters)
       * [Pseudo-instructions](MIPSPseudoInstructions)
     * Simulator development
