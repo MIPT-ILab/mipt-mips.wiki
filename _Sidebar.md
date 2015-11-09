@@ -7,6 +7,7 @@
     * [Instructions to use downloaded material](https://github.com/MIPT-ILab/mipt-mips/wiki/LecturesInstructions)
   * [Assignments](Assignments-2015)
     * [Assignment 1](Assignment-1)
+    * [Assignment 2](Assignment-2)
   * Manuals
     * Environment
       * [Server connection](How-to-connect-to-ILab-servers)
