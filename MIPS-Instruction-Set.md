@@ -4,7 +4,7 @@ MIPS is a RISC processor, so every instruction has the same length — 32 bits (
 
 | **Name** | **Size** | **Symbol** | **Used for** |
 |:---------|:---------|:-----------|:-------------|
-| Opcode   | 6 bits   | `E`        | Specification of instruction |
+| Opcode   | 6 bits   | `O`        | Specification of instruction |
 | Register specifications | 5 bits   | `s`,`t`,`d` | _see below_  |
 | Shamt    | 5 bit    | `S`        | Constant value for shifts |
 | Immediate constant value | 16 bit   | `C`        | Immediate value for arithmetic and logical (AL) operations |
@@ -13,9 +13,6 @@ MIPS is a RISC processor, so every instruction has the same length — 32 bits (
 
 |Note: Even 26-bit field is called Address, it is never used for loads and stores! |
 |:--------------------------------------------------------------------------------:|
-
-|Note: GoogleCode wiki has font without crossed zero, so we will use 'E' instead of more common 'O' for opcode|
-|:-----------------------------------------------------------------------------------------------------------:|
 
 ---
 
@@ -41,8 +38,8 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | **Type name** | **Max amount of registers** | **Immediate size** | **Instruction bits** | **Used for** |
 |:--------------|:----------------------------|:-------------------|:---------------------|:-------------|
 | R             | 3                           | 5 bits             |`000000ss sssttttt dddddSSS SSffffff` | AL and shift operations on registers |
-| I             | 2                           | 16 bits            | `EEEEEEss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
-| J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
+| I             | 2                           | 16 bits            | `OOOOOOss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
+| J             | 0                           | 26 bits            | `OOOOOOAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
 
 ---
 
