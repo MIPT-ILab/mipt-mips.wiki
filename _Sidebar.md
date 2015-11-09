@@ -14,8 +14,8 @@
       * [MIPS binutils](MIPS-binutils)
     * MIPS
       * [Instruction set](MIPS-Instruction-Set)
-      * [Registers](MIPSRegisters)
-      * [Pseudo-instructions](MIPSPseudoInstructions)
+      * [Registers](MIPS-registers)
+      * [Pseudo-instructions](MIPS-pseudo-instructions)
     * Simulator development
       * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
       * [C++ build and Make](Cpp-Build-and-Make)
