@@ -30,5 +30,25 @@ Read first two chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yours
 </td>
 </li></ul><blockquote>
 </blockquote><blockquote></tr>
+<blockquote>
+<td align='center'>10 Nov - 28 Nov</td>
+<td><font size='3'><b>A2:</b> <a href='Assignment-2'>MIPS Disassembler</a></blockquote></blockquote>
+
+In this assignment you will implement a static disassembler of main MIPS instructions (objdump). Instructions are read from memory model same as you made in A1. </font></td>
+<blockquote><td>
+<b>Theory:</b>
+</blockquote><ul><li>Read about <a href='MIPS-Instruction-Set'>MIPS instruction subset</a> used in our project.<br>
+</li><li>Read informantion about <a href='MIPS-registers'>MIPS register</a> file structure.<br />
+<hr /></li></ul>
+<b>Programming language skills:</b><br />
+
+Revise C-style unions and bit structures from <a href='http://lib.mipt.ru/book/266005'>classic K&amp;R book</a>
+
+Read next chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C++" by Herbert Schildt</a>:<br>
+<ul><li>3. A Closer Look at Classes.<br>
+</li><li>4. Arrays, Pointers, and References.<br>
+</li><li>5. Function Overloading.<br>
+</li><li>6. Introducing Operator Overloading.<br>
+<blockquote></td>
 </table>
 <br />
