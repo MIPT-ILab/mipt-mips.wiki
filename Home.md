@@ -17,9 +17,9 @@
 
 #### MIPS
 
-* Instruction set: description instructions, including required in our project.  
-* Registers: description of registers, their names and purposes.  
-* Pseudo-instructions: description of common assembly macros used by MIPS compilers
+* [Instruction set](MIPS-instruction-set): description instructions, including required in our project.  
+* [Registers](MIPS-registers): description of registers, their names and purposes.  
+* [Pseudo-instructions](MIPS-pseudo-instructions): description of common assembly macros used by MIPS compilers
 
 #### Simulator development
 
