@@ -49,14 +49,14 @@ MIPS supports 3 main types of instruction format: R, I and J.
   * `0|1` — plain bit values
   * `-` — ignored values
 
-| **Name** | **Assembly syntax** | **Operation in C** | **PC advance** | **Type** | **Opcode/Funct** | **Full format** | **Assignment** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|:---------------|
+| **Name** | **Assembly syntax** | **Operation in C** | **PC advance** | **Type** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
 | **_Add/subtract_** |
-| add      | `add $d, $s, $t`    |  `d = t + s`       | `PC += 4`      | R        | 0x20             | `000000ss sssttttt ddddd--- --100000` | A2             |
-| add unsigned | `addu $d, $s, $t`   |  `d = t + s`       | `PC += 4`      | R        | 0x21             | `000000ss sssttttt ddddd--- --100001` | A2             |
-| substract | `sub $d, $s, $t`    | `d = t - s`        | `PC += 4`      | R        | 0x22             | `000000ss sssttttt ddddd--- --100010` | A2             |
-| substract unsigned | `subu $d, $s, $t`   | `d = t - s`        | `PC += 4`      | R        | 0x23             | `000000ss sssttttt ddddd--- --100011` | A2             |
-| add immediate | `addi $t, $s, C`    | `t = s + C`        | `PC += 4`      | I        | 0x8              | `001000ss sssttttt CCCCCCCC CCCCCCCC` | A2             |
+| add      | `add $d, $s, $t`    |  `d = t + s`       | `PC += 4`      | R        | 0x20             | `000000ss sssttttt ddddd--- --100000` |
+| add unsigned | `addu $d, $s, $t`   |  `d = t + s`       | `PC += 4`      | R        | 0x21             | `000000ss sssttttt ddddd--- --100001` |
+| substract | `sub $d, $s, $t`    | `d = t - s`        | `PC += 4`      | R        | 0x22             | `000000ss sssttttt ddddd--- --100010` |
+| substract unsigned | `subu $d, $s, $t`   | `d = t - s`        | `PC += 4`      | R        | 0x23             | `000000ss sssttttt ddddd--- --100011` |
+| add immediate | `addi $t, $s, C`    | `t = s + C`        | `PC += 4`      | I        | 0x8              | `001000ss sssttttt CCCCCCCC CCCCCCCC` |
 | add immediate unsigned | `addiu $t, $s, C`   | `t = s + C`        | `PC += 4`      | I        | 0x9              | `001001ss sssttttt CCCCCCCC CCCCCCCC` | A2             |
 | **_Multiplication/division_** |
 | multiply | `mult $s, $t`       |  `LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20` | `PC += 4`      | R        | 0x18             | `000000ss sssttttt -------- --011000` | --             |
