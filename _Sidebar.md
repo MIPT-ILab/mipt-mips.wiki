@@ -22,4 +22,3 @@
       * [Code guidelines](Code-guidelines)
       * [Communication through ports](CommunicationBetweenModulesThroughPorts).
   * [Useful Books](UsefulBooks)
-  * [About us](AboutUs)
