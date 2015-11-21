@@ -29,4 +29,3 @@
 * Communication between modules through ports.
 
 ## [Useful books](UsefulBooks)
-## [About us](AboutUs)
