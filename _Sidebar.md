@@ -8,6 +8,7 @@
   * [Assignments](Assignments-2015)
     * [Assignment 1](Assignment-1)
     * [Assignment 2](Assignment-2)
+    * [Assignment 3](Assignment-3)
   * Manuals
     * Environment
       * [Server connection](How-to-connect-to-ILab-servers)
