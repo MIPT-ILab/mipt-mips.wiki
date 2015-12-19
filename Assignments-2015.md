@@ -50,5 +50,22 @@ Read next chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C
 </li><li>5. Function Overloading.<br>
 </li><li>6. Introducing Operator Overloading.<br>
 <blockquote></td>
+</blockquote></tr>
+<tr>
+<td align='center'>19 Dec — 29 Feb</td>
+<td><font size='3'><b>A3:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-3'>Single-cycle implementation</a></blockquote></blockquote>
+
+In this assignment you will implement a simpliest simulator of MIPS CPU. Instructions are read from memory model same as you made in A1, and decoded by disassembler same to A2. </font></td>
+<blockquote><td>
+<b>Theory:</b></blockquote>
+
+<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/mipt-mips/blob/master/2015/Lecture_07__14_Nov__Single_Cycle_Implementation__Eng_text__Rus_audio.pptx?raw=true'>L7 lecture</a> and P3 practicum (next lectures)</a>
+<hr /></li></ul>
+<b>Programming technology skills:</b><br />
+
+<ul><li>Revise C-style pointers to functions from <a href='http://lib.mipt.ru/book/266005'>classic K&amp;R book</a>
+</li><li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/CPP-Build-And-Make'>Makefiles</a>.<br>
+<blockquote></td>
+</blockquote></li></ul><blockquote></tr>
 </table>
 <br />
