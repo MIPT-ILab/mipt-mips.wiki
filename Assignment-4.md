@@ -195,6 +195,7 @@ The code changes should look like:
 Control dependency can be represented as a data dependency via PC register.
 You have to add validity bit for PC register that is set to `false` by jumps and branches — they must be detected with `FuncInstr::is_jump() const` method.
 But, this bit have to be checked not on decode, but on fetch stage.
+
 | Note: Non-branch instructions must promote PC by 4 at the `decoding` stage to continue fetch of next instructions! |
 |:------------------------------------------------------------------------------------------------------------------:|
 
