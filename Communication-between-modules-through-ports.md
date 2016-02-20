@@ -51,8 +51,7 @@ The following steps should be done to setup the port (all other connection detai
 2. Initialize them with the same unique string.  
 
 3. Set bandwidth and latency.
-<blockquote>Only the input knows the real bandwidth and only the output knows the latency. It means that the sending module defines the bandwidth and the receiving module defines the latency (i.e. different received modules can provide different latencies without changing of the sending module).<br>
-</blockquote>
+<blockquote><i>Only the input knows the real bandwidth and only the output knows the latency. It means that the sending module defines the bandwidth and the receiving module defines the latency (i.e. different received modules can provide different latencies without changing of the sending module).</i></blockquote>
 
 Let's look at an example:
 
