@@ -21,5 +21,5 @@
       * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
       * [C++ build and Make](Cpp-Build-and-Make)
       * [Code guidelines](Code-guidelines)
-      * [Communication through ports](CommunicationBetweenModulesThroughPorts).
+      * [Communication through ports](Communication-between-modules-through-ports)
   * [Useful Books](UsefulBooks)
