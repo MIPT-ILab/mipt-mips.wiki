@@ -31,7 +31,7 @@ Single-cycle is the simplest architecture implementation. It is based on three b
 
 These 3 postulates make development of functional simulator very easy. Simulator will have structure with internal state, standalone instructions and one method that will execute instructions.
 
-#### Internal state ####
+##### Internal state #####
 
 The internal state of single-cycle implementation will be very simple. We are not going to emulate latches, combination circuits etc. — the only things to emulate are **explicit** data storages:
   * register file
@@ -47,7 +47,7 @@ The internal state of single-cycle implementation will be very simple. We are no
      };
 ```
 
-#### Register file ####
+##### Register file #####
 
 Register file must be simulated as a class shell around array/vector of registers:
 
@@ -70,11 +70,11 @@ Register file must be simulated as a class shell around array/vector of register
 | Note: MIPS `$zero` register can not be overwritten! |
 |:----------------------------------------------------|
 
-#### Memory ####
+##### Memory #####
 
 You've implemented functional memory model during [A1](Assignment-1). We are going to reuse it.
 
-#### PC ####
+##### PC #####
 
 Program counter is a stand-alone register that can be stored in MIPS class. Two methods have to work with it:
 
@@ -83,7 +83,7 @@ Program counter is a stand-alone register that can be stored in MIPS class. Two 
    void updatePC( const FuncInstr& instr) { PC = instr->new_PC; }
 ```
 
-#### Instructions ####
+##### Instructions #####
 
 In [A2](Assignment-2), you've implemented `class FuncInstr`. You have to extend it with fields of register values:
 
@@ -101,7 +101,7 @@ In [A2](Assignment-2), you've implemented `class FuncInstr`. You have to extend 
 
 It may look useless for single-cycle implementation, but we'll need it for pipelines in future;
 
-#### Execution ####
+##### Execution #####
 
 Each operation must be presented as void-void micromethod inside `FuncInstr` class. Method `execute` selects required method either by `switch/case` or function pointer (more preferable).
 
@@ -119,7 +119,7 @@ Each operation must be presented as void-void micromethod inside `FuncInstr` cla
 |Hint: You may add pointer to function and/or other fields to isaTable |
 |:---------------------------------------------------------------------|
 
-#### PC update ####
+##### PC update #####
 
 Branches and jumps have to update program counter, PC. Often these instructions require current PC as a base to a new one. So, we have to pass PC to `FuncInstr` constructor and store it inside:
 
@@ -134,7 +134,7 @@ Branches and jumps have to update program counter, PC. Often these instructions 
     // ...
 ```
 
-#### `int main()` ####
+##### `int main()` #####
 
 Class `MIPS` has two public methods:
 
@@ -155,7 +155,7 @@ Entry point must initialize MIPS and start values;
    }
 ```
 
-#### Main loop ####
+##### Main loop #####
 
 Let's look at `run(..)`. This method must load a trace from disk and store it into the memory, and initiate main loop:
 
@@ -175,7 +175,7 @@ Let's look at `run(..)`. This method must load a trace from disk and store it in
      }
 ```
 
-#### Fetch ####
+##### Fetch #####
 
 As we mentioned before, fetch is read from memory by address stored in `PC`. Data is stored in `instr_bytes` variable.
 
@@ -183,7 +183,7 @@ As we mentioned before, fetch is read from memory by address stored in `PC`. Dat
     instr_bytes = fetch();
 ```
 
-#### Decode ####
+##### Decode #####
 
 Decode stage is performed by disassembler you've completed in [A2](Assignment-2).
 
@@ -191,7 +191,7 @@ Decode stage is performed by disassembler you've completed in [A2](Assignment-2)
    FuncInstr instr( instr_bytes, PC);
 ```
 
-#### Read sources ####
+##### Read sources #####
 
 Sources read must be implemented in separate `class MIPS` method
 
@@ -209,14 +209,14 @@ Sources read must be implemented in separate `class MIPS` method
    }
 ```
 
-#### Execution ####
+##### Execution #####
 
 Simple call of `execute` method:
 ```cpp
      instr.execute();
 ```
 
-#### Memory access ####
+##### Memory access #####
 
 Again, you have to create standalone methods for loads and stores:
 
@@ -232,18 +232,18 @@ Again, you have to create standalone methods for loads and stores:
     }
 ```
 
-#### Writeback ####
+##### Writeback #####
 
 Method `wb( const FuncInstr& instr)` should be very similar to `read_src`.
 
-#### Update PC ####
+##### Update PC #####
 
 Again, only 1 line required:
 ```cpp
     void MIPS::updatePC( const FuncInstr& instr) { PC = instr.new_PC; }
 ```
 
-#### Dump ####
+##### Dump #####
 
 Execution trace must be dumped to the standard output. You may use `operator<<` that you've created in [A2](Assignment-2), but you have to extend its output with values:
 
