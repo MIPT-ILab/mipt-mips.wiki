@@ -51,6 +51,7 @@ Read next chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C
 </li><li>6. Introducing Operator Overloading.<br>
 <blockquote></td>
 </blockquote></tr>
+<blockquote></tr>
 <tr>
 <td align='center'>19 Dec — 29 Feb</td>
 <td><font size='3'><b>A3:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-3'>Single-cycle implementation</a></blockquote></blockquote>
@@ -67,5 +68,20 @@ In this assignment you will implement a simpliest simulator of MIPS CPU. Instruc
 </li><li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/CPP-Build-And-Make'>Makefiles</a>.<br>
 <blockquote></td>
 </blockquote></li></ul><blockquote></tr>
+<tr>
+<td align='center'>21 Feb — 13 Mar</td>
+<td><font size='3'><b>A4:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-4'>Pipelined implementation</a></blockquote></blockquote>
+
+In this assignment you will upgrade our single-cycle implementation to scalar MIPS simulator with constant latency for instruction execution.</font></td>
+<blockquote><td>
+<b>Theory:</b></blockquote>
+
+<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/mipt-mips/blob/master/2015/Lecture_08__21_Nov__Pipelining__Eng_text__No_audio.pptx?raw=true'>L8 lecture</a> and P3 practicum</a>
+<hr /></li></ul>
+<b>Programming technology skills:</b><br />
+
+<li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Communication-between-modules-through-ports'>ports library</a>.<br>
+<blockquote></td>
+</blockquote></li></ul>
 </table>
 <br />
