@@ -53,7 +53,7 @@ Read next chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C
 </blockquote></tr>
 <blockquote></tr>
 <tr>
-<td align='center'>19 Dec — 29 Feb</td>
+<td align='center'>19 Dec — 29 Jan</td>
 <td><font size='3'><b>A3:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-3'>Single-cycle implementation</a></blockquote></blockquote>
 
 In this assignment you will implement a simpliest simulator of MIPS CPU. Instructions are read from memory model same as you made in A1, and decoded by disassembler same to A2. </font></td>
@@ -81,6 +81,21 @@ In this assignment you will upgrade our single-cycle implementation to scalar MI
 <b>Programming technology skills:</b><br />
 
 <li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Communication-between-modules-through-ports'>ports library</a>.<br>
+<blockquote></td>
+</blockquote></li></ul>
+<tr>
+<td align='center'>5 Mar — 21 Mar</td>
+<td><font size='3'><b>A5:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-5'>Cache implementation and Misses study</a></blockquote></blockquote>
+
+In this assignment you will implement a configurable model of a cache with initial interfaces and will carry out a small performance study.</font></td>
+<blockquote><td>
+<b>Theory:</b></blockquote>
+
+<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/mipt-mips/blob/master/2015/Lecture_12__13_Feb__Caches_Part_I__Eng_text__No_audio.pptx?raw=true'>L12 lecture</a>
+<hr /></li></ul>
+<b>Programming technology skills:</b><br />
+
+No extra skills are required
 <blockquote></td>
 </blockquote></li></ul>
 </table>
