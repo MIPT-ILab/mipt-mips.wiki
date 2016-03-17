@@ -8,7 +8,7 @@ All requirements remain the same [as in previous tasks](Assignment-1#Notes.md)
 
 ## Task ##
 
-You should create a new branch `<yourname>_task_5` and create the following files:
+You should create a new branch `task_5` and create the following files:
   * `perf_sim/mem/cache_tag_array.h`
   * `perf_sim/mem/cache_tag_array.cpp`
   * `perf_sim/mem/miss_rate_sim.cpp` <- this file will contain the program doing performance measurements
