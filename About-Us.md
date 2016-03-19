@@ -4,10 +4,8 @@ The aim of the project is to teach the students the computer architecture throug
 
 ### Acknowledgments
 
-Many sources of information have been used to develop the course. We are grateful to the authors of these books and courses:
+Many sources of information have been used to develop the course. We are grateful to the authors of these and courses:
 
- * *[Computer Organization and Design: The Hardware/Software Interface, Patterson D.A., Hennessy J.L., 3rd Edition](http://lib.mipt.ru/book/267604/)* — the main book for this course. It contains everything that you need to know about the computer architecture and MIPS ISA.
- * *[Computer Architecture: A Quantitative Approach, Hennessy J.L., Patterson D.A., 4th Edition](http://lib.mipt.ru/book/266081/)* — the classic book about state-of-the-art high-performance computing microarchitectures.
  * *[Digital Computer Architecture (MAMAS)](http://webcourse.cs.technion.ac.il/234267)* at [Technion](http://www.technion.ac.il/en/).
  * *[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)* at [University of Washington](http://www.washington.edu/)
  * *[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch) at [coursera.org](http://www.coursera.org)* — one of the best online course on Computer Architecture.
