@@ -1,5 +1,3 @@
-## MIPT-MIPS project Wiki
-
 ### [Lectures site](http://mipt-ilab.github.io/mipt-mips/)
 
 ### Assignments
@@ -28,4 +26,6 @@
 * [Code guidelines](Code-guidelines): code style that we use in our project.
 * Communication between modules through ports.
 
-## [Useful books](UsefulBooks)
+## [Useful books](Useful-Books)
+
+## [About Us](About-Us)
