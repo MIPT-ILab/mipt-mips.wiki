@@ -2,7 +2,7 @@
 ### Microprocessor Arch/uArch
 
  * *[Computer Organization and Design: The Hardware/Software Interface, Patterson D.A., Hennessy J.L., 3rd Edition](http://lib.mipt.ru/book/267604/) (Eng)* — the main book for this course. It contains all that you need to know about the computer architecture and MIPS ISA.
- * *[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch) at [coursera.org](http://www.coursera.org) (Eng)* — one of the best online course on Computer Architecture.
+ * *[Computer Architecture: A Quantitative Approach, Hennessy J.L., Patterson D.A., 4th Edition](http://lib.mipt.ru/book/266081/)* — the classic book about state-of-the-art high-performance computing microarchitectures.
 
 ### Programming
 
