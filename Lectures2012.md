@@ -1,4 +1,4 @@
-## Course Calendar with Handouts ##
+## Lectures 2012 ##
 
 These lectures were prepared by Alexandr Titov and Pavel Kryukov.
 
