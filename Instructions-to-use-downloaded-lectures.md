@@ -1,7 +1,3 @@
-## Instructions to use downloaded material ##
-
----
-
 ### How to play audio narrations in Powerpoint ###
 
 Some presentations contain recorded audio from the seminar (narrations). Usually, it is marked with phrase _"Rus/Eng audio"_ near a link in the table above. Those presentations that contain narrations can be played in [MS Powerpoint](http://office.microsoft.com/en-us/powerpoint/) as an ordinary video (we have verified it in Powerpoint 2010).
