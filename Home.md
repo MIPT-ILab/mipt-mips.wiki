@@ -1,4 +1,9 @@
-### [Lectures site](http://mipt-ilab.github.io/mipt-mips/)
+### Lectures
+* [Lectures 2015 (on site)](http://mipt-ilab.github.io/mipt-mips/)
+* [Lectures 2014](Lectures on the computer architecture in 2014)
+* [Lectures 2013](Lectures on the computer architecture in 2013)
+* [Lectures 2012](Lectures on the computer architecture in 2012)
+* [Instructions to use downloaded material](LecturesInstructions)
 
 ### Assignments
 
