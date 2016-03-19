@@ -1,5 +1,3 @@
-### Assignments in 2015
-
 #### Before you start
 
   * It's recommended to run your code on our server. Here is an [instruction](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/How-to-connect-to-ILab-servers) how to connect.
