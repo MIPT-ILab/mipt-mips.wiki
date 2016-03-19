@@ -1,5 +1,3 @@
-## Lectures on the computer architecture in 2013 ##
-
 These lectures were prepared by Alexandr Titov and Pavel Kryukov.
 
 |Please, read [the instructions](LecturesInstructions.md) before downloading media materials and presentations.|
