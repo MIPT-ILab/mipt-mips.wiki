@@ -1,5 +1,3 @@
-## Lectures on the computer architecture in 2014 ##
-
 These lectures were prepared by Alexandr Titov and Pavel Kryukov.
 
 |Please, read [the instructions](LecturesInstructions) before downloading media materials and presentations.|
