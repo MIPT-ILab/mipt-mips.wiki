@@ -1,5 +1,3 @@
-## Lectures 2012 ##
-
 These lectures were prepared by Alexandr Titov and Pavel Kryukov.
 
 |<font color='red'><b>Please</b></font>, read [the instructions](LecturesInstructions) before downloading media materials and presentations.|
