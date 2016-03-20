@@ -57,54 +57,28 @@ Our special thanks are dedicated to MIPT-Intel laboratory staff who makes our wo
 
 And, finally, we thank all the students participated in MIPT-MIPS through these years:
 
-**2012/2013**
-  1. Dmitry Borody
-  1. Pavel Poroshin
-  1. Elena Limonova
-  1. Alexander Patushin
-  1. Andrey Kochetygov
-  1. Ilya Perepechkin
-  1. Timur Mullayanov
-  1. Yuri Samarin
-  1. Erwin Neufeld
-  1. Alexander Kravtcov
-  1. Alexander Rozhnyov
+| 2012/2013 | 2013/2014 | 2014/2015 |
+| :----: | :----: | :----: |
+| Borody Dmitry | Alehin Andrey | Abramov Semyon |
+| Kochetygov Andrey | Grevcev Nikita | Belikov Ilya |
+| Kravtcov Alexander | Gusarov Aleksei | Dmitry Ermilov |
+| Limonova Elena | Isupov Sergey | Goncharov Ilya |
+| Mullayanov Timur | Kayda Aleksandr | Korolev Kirill |
+| Neufeld Erwin | Khatskevich Alex | Kunakhov Ivan |
+| Patushin Alexander | Konychev Valery | Ladin Oleg |
+| Perepechkin Ilya | Kurapov Petr | Lyubogoschev Mikhail |
+| Poroshin Pavel | Lysenko Pavel | Matveev Igor |
+| Rozhnyov Alexander | Mitrokhin Anton | Nasonov Andrey |
+| Samarin Yuri | Rybakov Stephan | Panov Vladimir |
+|  | Solomatin Ilya | Prokopenko Denis |
+|  | Vladislav Fofanov | Pronin Alexander |
+|  |  | Romanenkov Andrey |
+|  |  | Saenko Anna |
+|  |  | Saydumarov Valery |
+|  |  | Shakirov Anvar |
+|  |  | Sidorov Alexey |
+|  |  | Tvere Mikhail |
 
-**2013/2014**
-  1. Anton Mitrokhin
-  1. Aleksei Gusarov
-  1. Petr Kurapov
-  1. Fofanov Vladislav
-  1. Andrey Alehin
-  1. Valery Konychev
-  1. Sergey Isupov
-  1. Aleksandr Kayda
-  1. Nikita Grevcev
-  1. Stephan Rybakov 
-  1. Alex Khatskevich
-  1. Ilya Solomatin
-  1. Pavel Lysenko
-
-**2014/2015**
-  1. Shakirov Anvar
-  1. Belikov Ilya
-  1. Romanenkov Andrey
-  1. Panov Vladimir
-  1. Sidorov Alexey
-  1. Korolev Kirill
-  1. Lyubogoschev Mikhail
-  1. Saenko Anna
-  1. Prokopenko Denis
-  1. Nasonov Andrey
-  1. Abramov Semyon
-  1. Goncharov Ilya
-  1. Tvere Mikhail
-  1. Dmitry Ermilov
-  1. Pronin Alexander
-  1. Ladin Oleg
-  1. Kunakhov Ivan
-  1. Saydumarov Valery
-  1. Matveev Igor
 
 ### Contact info
 
