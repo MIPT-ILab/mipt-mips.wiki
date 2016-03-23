@@ -82,5 +82,5 @@ And, finally, we thank all the students participated in MIPT-MIPS through these 
 
 ### Contact info
 
-Pavel Kryukov: pavel.kryukov@phystech.edu
+Pavel Kryukov: pavel.kryukov@phystech.edu  
 Igor Smirnov: igor.smirnov@phystech.edu
