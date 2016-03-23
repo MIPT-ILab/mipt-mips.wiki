@@ -60,18 +60,18 @@ And, finally, we thank all the students participated in MIPT-MIPS through these 
 | 2012/2013 | 2013/2014 | 2014/2015 |
 | :----: | :----: | :----: |
 | Borody Dmitry | Alehin Andrey | Abramov Semyon |
-| Kochetygov Andrey | Grevcev Nikita | Belikov Ilya |
-| Kravtcov Alexander | Gusarov Aleksei | Dmitry Ermilov |
-| Limonova Elena | Isupov Sergey | Goncharov Ilya |
-| Mullayanov Timur | Kayda Aleksandr | Korolev Kirill |
-| Neufeld Erwin | Khatskevich Alex | Kunakhov Ivan |
-| Patushin Alexander | Konychev Valery | Ladin Oleg |
-| Perepechkin Ilya | Kurapov Petr | Lyubogoschev Mikhail |
-| Poroshin Pavel | Lysenko Pavel | Matveev Igor |
-| Rozhnyov Alexander | Mitrokhin Anton | Nasonov Andrey |
-| Samarin Yuri | Rybakov Stephan | Panov Vladimir |
-|  | Solomatin Ilya | Prokopenko Denis |
-|  | Vladislav Fofanov | Pronin Alexander |
+| Kochetygov Andrey | Vladislav Fofanov | Belikov Ilya |
+| Kravtcov Alexander | Grevcev Nikita | Dmitry Ermilov |
+| Limonova Elena | Gusarov Aleksei | Goncharov Ilya |
+| Mullayanov Timur | Isupov Sergey | Korolev Kirill |
+| Neufeld Erwin | Kayda Aleksandr | Kunakhov Ivan |
+| Patushin Alexander | Khatskevich Alex | Ladin Oleg |
+| Perepechkin Ilya | Konychev Valery| Lyubogoschev Mikhail |
+| Poroshin Pavel | Kurapov Petr | Matveev Igor |
+| Rozhnyov Alexander |  Lysenko Pavel | Nasonov Andrey |
+| Samarin Yuri | Mitrokhin Anton | Panov Vladimir |
+|  | Rybakov Stephan | Prokopenko Denis |
+|  | Solomatin Ilya | Pronin Alexander |
 |  |  | Romanenkov Andrey |
 |  |  | Saenko Anna |
 |  |  | Saydumarov Valery |
