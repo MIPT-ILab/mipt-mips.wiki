@@ -2,11 +2,11 @@
 
 In this assignment you will implement the main interfaces of the functional memory. They include initialization from a MIPS executable file in the [ELF format](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format), reading/writing data and others.
 
-For this assignment you should create a **fork** of our repo as it is described in [this wiki page](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet#forking-on-github) and work only there.
+For this assignment you should create a **fork** of our repo as it is described in [this wiki page](https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet#forking-on-github) and work only there.
 
 #### Notes
 
-* You should work in **forked** repository. See [Git&GitHub cheat sheet](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet) for instructions.
+* You should work in **forked** repository. See [Git&GitHub cheat sheet](https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet) for instructions.
 * In forked repository create **branch** _task_1_: `git branch task_1`. See [Pro Git](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) about branching in Git
 * Switch to your new branch with `git checkout task_1` command. Your **Assignment 1** should be done in this branch.
 * Use `assert` macro from `assert.h` to handle wrong parameters and to protect your code from hidden errors. For more information about `assert` usage visit [this page](http://www.cplusplus.com/reference/clibrary/cassert/assert/).
@@ -103,12 +103,12 @@ There are three levels in our implementation of the functional memory:
 * The highest level is an **array of sets**.
 
 The hierarchy is shown on the following picture:  
-![Functional memory heirarchy](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/assigment%201/functional_memory_heirarchy.png)
+![Functional memory heirarchy](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/assigment%201/functional_memory_heirarchy.png)
 
 `NULL` means that this `set` or `page` has not been written yet and the memory for it is not allocated in the simulator.
 
 The values of `set number`, `page number` and `offset` can be extracted directly from the memory address. The following picture shows the address separating:  
-![Address separating](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/assigment%201/address_separating.png)
+![Address separating](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/assigment%201/address_separating.png)
 
 #### Simplified Hierarchy of Functional Memory
 

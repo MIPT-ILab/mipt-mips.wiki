@@ -4,7 +4,7 @@ Some presentations contain recorded audio from the seminar (narrations). Usually
 
 To start playing select the following values in the checkboxes on _Slide Show_ tab (point 1):
 
-![](https://raw.githubusercontent.com/MIPT-ILab/mipt-mips/master/pictures/how_to_play_narrations_in_powerpoint.png)
+![](https://raw.githubusercontent.com/MIPT-ILab/ca-lectures/master/pictures/how_to_play_narrations_in_powerpoint.png)
 
 Then click _From Beginning_ button (point 2), which starts the presentation with audio and automatic animations from the first foil. You also can start this mode from any slide, pause it and so on. If you want to look the presentation without animations and audio just deselect the checkboxes.
 

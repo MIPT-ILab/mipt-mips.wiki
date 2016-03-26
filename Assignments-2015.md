@@ -1,8 +1,8 @@
 #### Before you start
 
-  * It's recommended to run your code on our server. Here is an [instruction](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/How-to-connect-to-ILab-servers) how to connect.
-  * We're using Git for version control. Our [Git cheat sheet](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet) will help you with Git usage.
-  * You have to follow our [code guidelines](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Code-guidelines). Don't violate them!
+  * It's recommended to run your code on our server. Here is an [instruction](How-to-connect-to-ILab-servers) how to connect.
+  * We're using Git for version control. Our [Git cheat sheet](Git-&-GitHub-cheat-sheet) will help you with Git usage.
+  * You have to follow our [code guidelines](Code-guidelines). Don't violate them!
   * We suggest you to read [literature](UsefulBooks) to improve your skills. You are free to use any other source of information, not only presented by us.
 
 #### List of assignments
@@ -15,7 +15,7 @@
 </blockquote></tr>
 <tr>
 <td align='center'>1 Oct — 17 Oct</td>
-<td><font size='3'><b>A1:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-1'>Implementation of functional memory model</a></blockquote></blockquote>
+<td><font size='3'><b>A1:</b> <a href='https://github.com/MIPT-ILab/mipt-mips/wiki/Assignment-1'>Implementation of functional memory model</a></blockquote></blockquote>
 
 In this assignment you will implement the main interfaces of the functional memory. They include initialization from a MIPS executable file in the ELF format, reading/writing data and others. </font></td>
 <td><b>Programming technology:</b><br />
@@ -52,7 +52,7 @@ Read next chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C
 <blockquote></tr>
 <tr>
 <td align='center'>19 Dec — 29 Jan</td>
-<td><font size='3'><b>A3:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-3'>Single-cycle implementation</a></blockquote></blockquote>
+<td><font size='3'><b>A3:</b> <a href='https://github.com/MIPT-ILab/mipt-mips/wiki/Assignment-3'>Single-cycle implementation</a></blockquote></blockquote>
 
 In this assignment you will implement a simpliest simulator of MIPS CPU. Instructions are read from memory model same as you made in A1, and decoded by disassembler same to A2. </font></td>
 <blockquote><td>
@@ -63,33 +63,33 @@ In this assignment you will implement a simpliest simulator of MIPS CPU. Instruc
 <b>Programming technology skills:</b><br />
 
 <ul><li>Revise C-style pointers to functions from <a href='http://lib.mipt.ru/book/266005'>classic K&amp;R book</a>
-</li><li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/CPP-Build-And-Make'>Makefiles</a>.<br>
+</li><li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips/wiki/CPP-Build-And-Make'>Makefiles</a>.<br>
 <blockquote></td>
 </blockquote></li></ul><blockquote></tr>
 <tr>
 <td align='center'>21 Feb — 13 Mar</td>
-<td><font size='3'><b>A4:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-4'>Pipelined implementation</a></blockquote></blockquote>
+<td><font size='3'><b>A4:</b> <a href='https://github.com/MIPT-ILab/mipt-mips/wiki/Assignment-4'>Pipelined implementation</a></blockquote></blockquote>
 
 In this assignment you will upgrade our single-cycle implementation to scalar MIPS simulator with constant latency for instruction execution.</font></td>
 <blockquote><td>
 <b>Theory:</b></blockquote>
 
-<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/mipt-mips/blob/master/2015/Lecture_08__21_Nov__Pipelining__Eng_text__No_audio.pptx?raw=true'>L8 lecture</a> and P3 practicum</a>
+<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Lecture_08__21_Nov__Pipelining__Eng_text__No_audio.pptx?raw=true'>L8 lecture</a> and P3 practicum</a>
 <hr /></li></ul>
 <b>Programming technology skills:</b><br />
 
-<li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Communication-between-modules-through-ports'>ports library</a>.<br>
+<li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips/wiki/Communication-between-modules-through-ports'>ports library</a>.<br>
 <blockquote></td>
 </blockquote></li></ul>
 <tr>
 <td align='center'>5 Mar — 21 Mar</td>
-<td><font size='3'><b>A5:</b> <a href='https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Assignment-5'>Cache implementation and Misses study</a></blockquote></blockquote>
+<td><font size='3'><b>A5:</b> <a href='https://github.com/MIPT-ILab/mipt-mips/wiki/Assignment-5'>Cache implementation and Misses study</a></blockquote></blockquote>
 
 In this assignment you will implement a configurable model of a cache with initial interfaces and will carry out a small performance study.</font></td>
 <blockquote><td>
 <b>Theory:</b></blockquote>
 
-<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/mipt-mips/blob/master/2015/Lecture_12__13_Feb__Caches_Part_I__Eng_text__No_audio.pptx?raw=true'>L12 lecture</a>
+<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Lecture_12__13_Feb__Caches_Part_I__Eng_text__No_audio.pptx?raw=true'>L12 lecture</a>
 <hr /></li></ul>
 <b>Programming technology skills:</b><br />
 

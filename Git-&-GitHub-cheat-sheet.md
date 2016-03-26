@@ -35,7 +35,7 @@ It’s as simple as signing up for any other social network. Please, use **\<nam
 |Please, send notification to <igor.smirnov@phystech.edu> - I will add your account to project collaborators list.|
 |--------|
 
-![GitHub profile example](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/github_profile_example.png)
+![GitHub profile example](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/github_profile_example.png)
 
 You could stop there and GitHub would work fine. But if you want to work on your project on your local computer, you need to have Git installed. In fact, GitHub won’t work on your local computer if you don’t install Git. Below you will see receipts for Linux and Windows (_source: <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>_)
 
@@ -122,7 +122,7 @@ Cloning is operation of copying a repository on local drive
 `git clone <repository-url> [<local-folder>]`
 
 For example, to clone our project repository to your harddrive type in command line:  
-`git clone git@github.com:MIPT-ILab/mipt-mips-2015.git my_ilab_project`  
+`git clone git@github.com:MIPT-ILab/mipt-mips.git my_ilab_project`  
 and you will get the latest version of the repository (called _HEAD_) in _my_ilab_project_ folder. This will be a **full copy** of repository, hosted on GitHub.
 ___
 
@@ -130,22 +130,22 @@ ___
 
 For practice, do a tiny exercise: add your name in members.txt file. It can be made by following flow:
 
-1. Sign up on [[GitHub|https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet#-sign-up-on-github]]
+1. Sign up on [[GitHub|https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet#-sign-up-on-github]]
 
-2. Install [Git](http://git-scm.com/downloads) / [GitHub application](https://desktop.github.com/) (see [[wiki|https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet#-installing-on-linux]])
+2. Install [Git](http://git-scm.com/downloads) / [GitHub application](https://desktop.github.com/) (see [[wiki|https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet#-installing-on-linux]])
 
 3. In terminal/Git Shell clone our repo using this command:  
-`git clone git@github.com:MIPT-ILab/mipt-mips-2015.git`
+`git clone git@github.com:MIPT-ILab/mipt-mips.git`
 
 4. Open _members.txt_ in text editor. Enter your credentials as follows: `№. Name Surname - e-mail` (e.g. `3. Igor Smirnov - igor.smirnov@phystech.edu`)
 
 5. Check how your repo status changed using `git status` command. Note, that git identified changes in _members.txt_ file and suggest you either **add** this changes to _staging area_ or **dismiss** them (using `git checkout -- members.txt`). Add changes to staging area and commit your changes using `git commit -m`. **Don't forget to add nice descriptions of your changes!**
 
-6. You successfully commit your first changes to local repository, but they are still not visible to others (You can verify this by visiting [project's GitHub page](https://github.com/MIPT-ILab/mipt-mips-2015)). To change this use `git push` command.
+6. You successfully commit your first changes to local repository, but they are still not visible to others (You can verify this by visiting [project's GitHub page](https://github.com/MIPT-ILab/mipt-mips)). To change this use `git push` command.
 
     a. If you faced with merge conflit this means that someone else pushed his changes before you - you don't have latest revision of repo and can't proceed fast-forward commit to it! Check documentation on how to deal with that.
 
-    b. If you successfully pushed your changes visit [GitHub project page](https://github.com/MIPT-ILab/mipt-mips-2015) to verify this (you may need to wait for a minute or two to see your changes)
+    b. If you successfully pushed your changes visit [GitHub project page](https://github.com/MIPT-ILab/mipt-mips) to verify this (you may need to wait for a minute or two to see your changes)
 
 ___
 
@@ -156,27 +156,27 @@ _source: [Fork a repo](https://help.github.com/articles/fork-a-repo/), [Syncing 
 A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project.
 
 To fork our project simply follow this steps:  
-1. On GitHub, navigate to [our repo](https://github.com/MIPT-ILab/mipt-mips-2015/)  
+1. On GitHub, navigate to [our repo](https://github.com/MIPT-ILab/mipt-mips/)  
 2. In the top-right corner of the page, click **Fork**. ![Fork button](https://help.github.com/assets/images/help/repository/fork_button.jpg)
 
-That's it! Now, you have a fork of the original _mipt-mips-2015_ repository.
+That's it! Now, you have a fork of the original _mipt-mips_ repository.
 
 #### Keep your fork synced
 
 In order to keep your repo up to date, it's good practice to regularly sync your fork with the _upstream_ (original) repository, since during our course we will update main repo with **Assignments** (practical tasks). To do this, you'll need to use Git on the command line. Follow this steps to keep your fork synced:
 
-1. [Set up Git](https://github.com/MIPT-ILab/mipt-mips-2015/wiki/Git-&-GitHub-cheat-sheet#-installing-on-linux)
+1. [Set up Git](https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet#-installing-on-linux)
 
 2. Create a local clone of your fork: in your terminal/Git Shell use command (Note that you should use path to **your** repo):  
 `git clone https://github.com/YOUR-USERNAME/NAME-OF-FORKED-REPO`
 
 3. In your repo's directory type `git remote -v`. You'll see the current configured remote repository for your fork:
-![](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/remote_example_1.png)
+![](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/remote_example_1.png)
 
-4. Now add our _mipt-mips-2015_ repository to remotes:  
-`git remote add upstream https://github.com/MIPT-ILab/mipt-mips-2015.git`
+4. Now add our _mipt-mips_ repository to remotes:  
+`git remote add upstream https://github.com/MIPT-ILab/mipt-mips.git`
 
 5. To verify the new upstream repository you've specified for your fork, type `git remote -v` again. You should see the URL for your fork as `origin`, and the URL for the original repository as `upstream`.
-![](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/remote_example_2.png)
+![](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/remote_example_2.png)
 
 6. Follow this [link](https://help.github.com/articles/syncing-a-fork/) when you want to sync two repositories.

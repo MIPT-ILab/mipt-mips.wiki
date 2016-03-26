@@ -12,7 +12,7 @@ As you know, all instructions are just sets of bits. In MIPS, it is 4-byte words
 
 Although formatted 4-bytes opcodes are compact and fully readable by processor, for programmer it is very complicated. That's why people use **assembler language** — a language with translates understandable and standardized statement. Every statement can be converted to 4-byte instruction — it is called **assembling**. Vice versa, every 4-byte instruction can be converted to statement of assembler language — **disassembling**.
 
-![Disassembler workflow](https://github.com/MIPT-ILab/mipt-mips/blob/master/pictures/assigment%202/disassembler_workflow.png)
+![Disassembler workflow](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/assigment%202/disassembler_workflow.png)
 
 So, disassembler is a program that converts assembled program back to human-understandable view. It is extremely useful during development of any simulator, architectual or micro-architectual, functional or performance.
 
@@ -20,7 +20,7 @@ So, disassembler is a program that converts assembled program back to human-unde
 
 ### Task ###
 
-Update your repo with latest materials (reference realization of `func_memory`), available in our [main repo](https://github.com/MIPT-ILab/mipt-mips-2015). You should create new branch `task_2` and create three new files:
+Update your repo with latest materials (reference realization of `func_memory`), available in our [main repo](https://github.com/MIPT-ILab/mipt-mips). You should create new branch `task_2` and create three new files:
 ```
     func_sim/func_instr/func_instr.h
     func_sim/func_instr/func_instr.cpp
