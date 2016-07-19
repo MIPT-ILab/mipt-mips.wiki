@@ -14,8 +14,6 @@ Many sources of information have been used to develop the course. We are gratefu
 
 **[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
 
-**[Digital Circuits and Computer Architecture](http://www.hse.ru/ba/ami/optional#rrr)** course is a fork of MIPT-MIPS lectures for [HSE](http://www.hse.ru/en/) CS Department made by [Alexander Titov](https://github.com/alexander-titov). Classes are expected to start in January 2016.
-
 ### Brief changes history
 
  * **2012:** Alexander and [Pavel](https://github.com/pavelkryukov) replaced MDSP project with new project "uArchSim". More common MIPS became target ISA instead of complicated MDSP, focus was moved from simulation to computer architecture theory.
