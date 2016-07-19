@@ -57,27 +57,27 @@ Our special thanks are dedicated to MIPT-Intel laboratory staff who makes our wo
 
 And, finally, we thank all the students participated in MIPT-MIPS through these years:
 
-| 2012/2013 | 2013/2014 | 2014/2015 |
-| :----: | :----: | :----: |
-| Borody Dmitry | Alehin Andrey | Abramov Semyon |
-| Kochetygov Andrey | Vladislav Fofanov | Belikov Ilya |
-| Kravtcov Alexander | Grevcev Nikita | Dmitry Ermilov |
-| Limonova Elena | Gusarov Aleksei | Goncharov Ilya |
-| Mullayanov Timur | Isupov Sergey | Korolev Kirill |
-| Neufeld Erwin | Kayda Aleksandr | Kunakhov Ivan |
-| Patushin Alexander | Khatskevich Alex | Ladin Oleg |
-| Perepechkin Ilya | Konychev Valery| Lyubogoschev Mikhail |
-| Poroshin Pavel | Kurapov Petr | Matveev Igor |
-| Rozhnyov Alexander |  Lysenko Pavel | Nasonov Andrey |
-| Samarin Yuri | Mitrokhin Anton | Panov Vladimir |
-|  | Rybakov Stephan | Prokopenko Denis |
-|  | Solomatin Ilya | Pronin Alexander |
-|  |  | Romanenkov Andrey |
-|  |  | Saenko Anna |
-|  |  | Saydumarov Valery |
-|  |  | Shakirov Anvar |
-|  |  | Sidorov Alexey |
-|  |  | Tvere Mikhail |
+| 2012/2013 | 2013/2014 | 2014/2015 | 2015/2016 |
+| :----: | :----: | :----: | :----: |
+| Borody Dmitry | Alehin Andrey | Abramov Semyon | Chirkov Grigoriy |
+| Kochetygov Andrey | Vladislav Fofanov | Belikov Ilya | Gaynullin Dmitriy |
+| Kravtcov Alexander | Grevcev Nikita | Dmitry Ermilov | Khakhulin Taras |
+| Limonova Elena | Gusarov Aleksei | Goncharov Ilya | Kiseleva Diana |
+| Mullayanov Timur | Isupov Sergey | Korolev Kirill | Koposov Denis |
+| Neufeld Erwin | Kayda Aleksandr | Kunakhov Ivan | Krotov Ilya |
+| Patushin Alexander | Khatskevich Alex | Ladin Oleg | Kuzmin Igor |
+| Perepechkin Ilya | Konychev Valery| Lyubogoschev Mikhail | Levitskiy Ilya |
+| Poroshin Pavel | Kurapov Petr | Matveev Igor | Melnikov Grigoriy |
+| Rozhnyov Alexander |  Lysenko Pavel | Nasonov Andrey | Nagapetyan Albert |
+| Samarin Yuri | Mitrokhin Anton | Panov Vladimir | Paramonov Aleksandr |
+|  | Rybakov Stephan | Prokopenko Denis | Prutyanov Viktor |
+|  | Solomatin Ilya | Pronin Alexander | Shashev Aleksandr |
+|  |  | Romanenkov Andrey | Tvelov Rafael |
+|  |  | Saenko Anna | Yarmuhametov Vadim |
+|  |  | Saydumarov Valery | Zavodskikh Roman |
+|  |  | Shakirov Anvar | |
+|  |  | Sidorov Alexey | |
+|  |  | Tvere Mikhail | |
 
 
 ### Contact info
