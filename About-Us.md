@@ -53,7 +53,7 @@ Our special thanks are dedicated to MIPT-Intel laboratory staff who makes our wo
 
   * Ivan Sidorenko (2009 — 2010)
   * Evgeny Paramonov (2010 — 2014)
-  * [Oksana Gareeva](https://github.com/miptilab) (since 2014)
+  * Oksana Gareeva (2014 — 2016)
 
 And, finally, we thank all the students participated in MIPT-MIPS through these years:
 
