@@ -20,6 +20,7 @@ Many sources of information have been used to develop the course. We are gratefu
  * **2013:** Project got new pun name "MIPT-MIPS". Mentors attempted to use FPGA for modeling, but the idea was postponed due to external circumstances.
  * **2014:** Alexander and Pavel continued MIPT-MIPS project, adding new lectures material and assignments.
  * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander has started HSE course, the new mentors team consists of Pavel Kryukov and Igor Smirnov.
+ * **2016:** Project takes a hiatus.
 
 ### Current mentors
 
