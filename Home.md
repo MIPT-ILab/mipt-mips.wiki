@@ -1,6 +1,10 @@
-### [2016](Lectures-on-the-computer-architecture-in-2016)
-* Archive: [Lectures 2015](Lectures-on-the-computer-architecture-in-2015), [2014](Lectures on the computer architecture in 2014), [2013](Lectures on the computer architecture in 2013), [2012](Lectures on the computer architecture in 2012)
-* [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
+### [Lectures 2017](Lectures-on-the-computer-architecture-in-2016)
+### Lectures archive:
+* [2015/2016](Lectures-on-the-computer-architecture-in-2015)
+* [2014/2015](Lectures on the computer architecture in 2014)
+* [2013/2014](Lectures on the computer architecture in 2013)
+* [2012/2013](Lectures on the computer architecture in 2012)
+### [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
 
 ### Assignments
 
