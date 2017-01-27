@@ -4,6 +4,7 @@
 * [2014/2015](Lectures on the computer architecture in 2014)
 * [2013/2014](Lectures on the computer architecture in 2013)
 * [2012/2013](Lectures on the computer architecture in 2012)
+
 ### [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
 
 ### Assignments
