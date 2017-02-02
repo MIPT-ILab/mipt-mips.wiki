@@ -20,13 +20,13 @@ Many sources of information have been used to develop the course. We are gratefu
  * **2013:** Project got new pun name "MIPT-MIPS". Mentors attempted to use FPGA for modeling, but the idea was postponed due to external circumstances.
  * **2014:** Alexander and Pavel continued MIPT-MIPS project, adding new lectures material and assignments.
  * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander has started HSE course, the new mentors team consists of Pavel Kryukov and Igor Smirnov.
- * **2016:** Project takes a hiatus.
+ * **2016:** Project takes a half-year hiatus and starts on February 2017.
 
 ### Current mentors
 
 | [Pavel Kryukov](https://github.com/pavelkryukov) | [Igor Smirnov](https://github.com/igorsmir-ilab) | [Alexandr Titov](https://github.com/alexander-titov) |
 | :----: | :----: | :----: |
-| _lectures_ | _assignments_ | _supervising_ |
+| _lectures_ | _assignments_ | _consultant_ |
 | ![](https://avatars3.githubusercontent.com/u/11466405?s=150) | ![](https://avatars3.githubusercontent.com/u/13997956?s=150) | _no photo_ |
 
 ### Legal information
@@ -52,7 +52,7 @@ Our special thanks are dedicated to MIPT-Intel laboratory staff who makes our wo
 
   * Ivan Sidorenko (2009 — 2010)
   * Evgeny Paramonov (2010 — 2014)
-  * Oksana Gareeva (2014 — 2016)
+  * Oksana Gareeva (since 2014)
 
 And, finally, we thank all the students participated in MIPT-MIPS through these years:
 
