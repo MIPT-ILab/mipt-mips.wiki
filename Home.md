@@ -1,4 +1,4 @@
-### [Lectures (2016/)2017](Lectures-on-the-computer-architecture-in-2016)
+### [Lectures (2016/)2017](https://mipt-ilab.github.io/mipt-mips/)
 ### Lectures archive:
 * [2015/2016](Lectures-on-the-computer-architecture-in-2015)
 * [2014/2015](Lectures on the computer architecture in 2014)
@@ -9,7 +9,8 @@
 
 ### Assignments
 
-* All assignments are available on [Assignments 2015 page](Assignments-2015)
+* All ongoing assignments are available on [issues page](https://github.com/MIPT-ILab/mipt-mips/issues)
+* Assignments of 2012-2016 are available on [Assignments 2015 page](Assignments-2015)
 
 ---
 
