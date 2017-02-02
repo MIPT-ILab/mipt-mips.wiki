@@ -32,7 +32,16 @@
 * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
 * [C++ build and Make](Cpp-Build-and-Make): short introduction into C++ project build organization and Make utility.
 * [Code guidelines](Code-guidelines): code style that we use in our project.
-* Communication between modules through ports.
+
+#### Simulator internals
+
+* [Functional memory model assignment](Assignment-1)
+* [MIPS disassembler](Assignment-2)
+* [Functional Simulator](Assignment-3)
+* [Performance Simulator](Assignment-4)
+* [Cache Simulator](Assignment-5)
+* [Communication between modules through ports](Communication-between-modules-through-ports).
+
 
 ## [Useful books](Useful-Books)
 
