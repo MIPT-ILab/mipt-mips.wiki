@@ -5,12 +5,6 @@
     * [Lectures 2013](Lectures-on-the-computer-architecture-in-2013)
     * [Lectures 2012](Lectures-on-the-computer-architecture-in-2012)
     * [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
-  * [Assignments](Assignments-2015)
-    * [Assignment 1](Assignment-1)
-    * [Assignment 2](Assignment-2)
-    * [Assignment 3](Assignment-3)
-    * [Assignment 4](Assignment-4)
-    * [Assignment 5](Assignment-5)
   * Manuals
     * Environment
       * [Server connection](How-to-connect-to-ILab-servers)
@@ -24,5 +18,6 @@
       * [C++ build and Make](Cpp-Build-and-Make)
       * [Code guidelines](Code-guidelines)
       * [Communication through ports](Communication-between-modules-through-ports)
+      * [Assignments of previous years](Assignments-2015)
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
