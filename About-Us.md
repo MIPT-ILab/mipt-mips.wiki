@@ -57,7 +57,7 @@ Our special thanks are dedicated to MIPT-Intel laboratory staff who makes our wo
 And, finally, we thank all the students participated in MIPT-MIPS through these years:
 
 | 2012/2013 | 2013/2014 | 2014/2015 | 2015/2016 | 2016/2017 |
-| :----: | :----: | :----: | :----: | |
+| :----: | :----: | :----: | :----: | :----: |
 | Borody Dmitry | Alehin Andrey | Abramov Semyon | Chirkov Grigoriy | |
 | Kochetygov Andrey | Vladislav Fofanov | Belikov Ilya | Gaynullin Dmitriy | |
 | Kravtcov Alexander | Grevcev Nikita | Dmitry Ermilov | Khakhulin Taras | |
