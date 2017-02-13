@@ -1,3 +1,6 @@
+|Note: MIPT-ILab server is no longer supported|
+|:-----------------------------------------------------------------------------------------------------:|
+
 ### Introduction
 
 [ILab](http://ilab.mipt.ru/) provides to the MIPT-MIPS project remote server. You can use it for code editing, compiling, testing, running. In fact, it is allowed to develop code on any other platform (for example, on Windows using MS Visual Studio), but you have to check that it is compiled and works correctly on iLab servers.
