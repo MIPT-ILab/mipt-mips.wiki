@@ -7,7 +7,6 @@
     * [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
   * Manuals
     * Environment
-      * [Server connection](How-to-connect-to-ILab-servers)
       * [MIPS binutils](MIPS-binutils)
     * MIPS
       * [Instruction set](MIPS-Instruction-Set)
