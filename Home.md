@@ -35,7 +35,7 @@
 
 #### Simulator internals
 
-* [Functional memory model assignment](Assignment-1)
+* [Functional memory model](Assignment-1)
 * [MIPS disassembler](Assignment-2)
 * [Functional Simulator](Assignment-3)
 * [Performance Simulator](Assignment-4)
