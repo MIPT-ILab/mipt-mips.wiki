@@ -137,7 +137,7 @@ For practice, do a tiny exercise: add your name in members.txt file. It can be m
 3. In terminal/Git Shell clone our repo using this command:  
 `git clone git@github.com:MIPT-ILab/mipt-mips.git`
 
-4. Open _members.txt_ in text editor. Enter your credentials as follows: `№. Name Surname - e-mail` (e.g. `3. Igor Smirnov - igor.smirnov@phystech.edu`)
+4. Open _members.txt_ in text editor. Enter your credentials as follows: `№. Name Surname` (e.g. `3. Igor Smirnov`)
 
 5. Check how your repo status changed using `git status` command. Note, that git identified changes in _members.txt_ file and suggest you either **add** this changes to _staging area_ or **dismiss** them (using `git checkout -- members.txt`). Add changes to staging area and commit your changes using `git commit -m`. **Don't forget to add nice descriptions of your changes!**
 
