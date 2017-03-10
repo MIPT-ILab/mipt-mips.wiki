@@ -9,14 +9,14 @@ This cheat-sheet is based on this following instruction: <http://www.linux-mips.
 
 ### Getting binutils sources
 
-* The following command will download the required sources (`binutils-2.24.tar.bz2`) from the FTP server into `/tmp/` directory:  
+* The following command will download the required sources (`binutils-2.28.tar.bz2`) from the FTP server into `/tmp/` directory:  
 ```bash
 cd /tmp
-wget http://ftp.gnu.org/gnu/binutils/binutils-2.24.tar.bz2
+wget http://ftp.gnu.org/gnu/binutils/binutils-2.28.tar.bz2
 ```
 * Then, unpacked the sources:  
 ```bash
-tar xjf binutils-2.24.tar.bz2
+tar xjf binutils-2.28.tar.bz2
 ```
 
 ---
@@ -34,7 +34,7 @@ mkdir build-binutils && cd build-binutils
 ```  
 * Configure build (can dump a lot of info):  
 ```bash
-../binutils-2.24/configure --target=mipsel-unknown-linux-gnu --prefix=/opt/cross
+../binutils-2.28/configure --target=mipsel-unknown-linux-gnu --prefix=/opt/cross
 ```  
 * Make sources (can dump a lot of info):  
 ```bash
