@@ -60,3 +60,9 @@ ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-as mips-as
 ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-ld mips-ld
 ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-objdump mips-objdump
 ```
+
+#### Install LibELF
+
+```bash
+apt-get install libelf-dev
+```
