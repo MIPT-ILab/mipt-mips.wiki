@@ -4,7 +4,7 @@ These lectures were prepared by Pavel Kryukov and Igor Smirnov.
 |:---------------------------------------------------------------------------------------------------------------------------------------------|
 
 w | Date | Event
-:-: | :--: | ------------------------------ | --------------------------
+:-: | :--: | ------------------------------ 
 1 | 19 Sep | **Term 1: _CS Basics and Components_**<br/>**L1: Project intro**<br/> • [Rus text, Rus audio, 23 MB](https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Lecture_01__19_Sep__Project_Introduction__Rus_text__Rus_audio.pptx?raw=true) <br/> • [Rus text, No audio, 0.3 MB](https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Lecture_01__19_Sep__Project_Introduction__Rus_text__No_audio.pptx?raw=true) |
 2 | 26 Sep | **P1: Basics of Simulator Development** <br/> • [Eng text, No audio, 0.6 MB](https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Practice_1__26_Sep__Basics_of_Simulator_Development__Eng_text__No_audio.pptx?raw=true) |
 3 | 03 Oct | **L2: Layers of Computer Science, ISA and uArch**<br/> • [Eng text, Rus audio, 77 MB](https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Lecture_02__20_Sep__Layers_of_Computer_Science__ISA_and_uArch___Eng_text__Rus_audio.pptx?raw=true)<br/> • [Eng text, No audio, 9.2 MB](https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Lecture_02__20_Sep__Layers_of_Computer_Science__ISA_and_uArch___Eng_text__No_audio.pptx?raw=true) |
