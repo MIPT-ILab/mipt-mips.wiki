@@ -51,45 +51,45 @@ MIPS supports 3 main types of instruction format: R, I and J.
 
 #### Add/subtract
 
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| add | `add $d, $s, $t` | `d = t + s` | `PC += 4` | R | 0x20 | `000000ss sssttttt ddddd--- --100000` |
-| add unsigned | `addu $d, $s, $t` | `d = t + s` | `PC += 4` | R | 0x21 | `000000ss sssttttt ddddd--- --100001` |
-| substract | `sub $d, $s, $t` | `d = t - s` | `PC += 4` | R | 0x22 | `000000ss sssttttt ddddd--- --100010` |
-| substract unsigned | `subu $d, $s, $t` | `d = t - s` | `PC += 4` | R | 0x23 | `000000ss sssttttt ddddd--- --100011` |
-| add immediate | `addi $t, $s, C` | `t = s + C` | `PC += 4` | I | 0x8 | `001000ss sssttttt CCCCCCCC CCCCCCCC` |
-| add immediate unsigned | `addiu $t, $s, C` | `t = s + C` | `PC += 4` | I | 0x9 | `001001ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| add | `add $d, $s, $t` | `d = t + s` | R | 0x20 | `000000ss sssttttt ddddd--- --100000` |
+| add unsigned | `addu $d, $s, $t` | `d = t + s` | R | 0x21 | `000000ss sssttttt ddddd--- --100001` |
+| substract | `sub $d, $s, $t` | `d = t - s` | R | 0x22 | `000000ss sssttttt ddddd--- --100010` |
+| substract unsigned | `subu $d, $s, $t` | `d = t - s` | R | 0x23 | `000000ss sssttttt ddddd--- --100011` |
+| add immediate | `addi $t, $s, C` | `t = s + C` | I | 0x8 | `001000ss sssttttt CCCCCCCC CCCCCCCC` |
+| add immediate unsigned | `addiu $t, $s, C` | `t = s + C` | I | 0x9 | `001001ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
 
 #### Multiplication/division
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| multiply | `mult $s, $t` | `LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20` | `PC += 4` | R | 0x18 | `000000ss sssttttt -------- --011000` | -- |
-| multiply unsigned | `multu $s, $t` | `LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20` | `PC += 4` | R | 0x19 | `000000ss sssttttt -------- --011001` | -- |
-| divide | `div $s, $t` | `LO = s / t; HI = s % t` | `PC += 4` | R | 0x1A | `000000ss sssttttt -------- --011010` | -- |
-| divide unsigned | `divu $s, $t` | `LO = s / t; HI = s % t` | `PC += 4` | R | 0x1B | `000000ss sssttttt -------- --011011` | -- |
-| move from HI | `mfhi $d` | `d = HI` | `PC += 4` | R | 0x10 | `000000-- -------- ddddd--- --010000` | -- |
-| move to HI | `mthi $s` | `HI = s` | `PC += 4` | R | 0x11 | `000000ss sss----- -------- --010001` | -- |
-| move from LO | `mflo $d` | `d = LO` | `PC += 4` | R | 0x12 | `000000-- -------- ddddd--- --010010` | -- |
-| move to LO | `mtlo $s` | `LO = s` | `PC += 4` | R | 0x13 | `000000ss sss----- -------- --010011` | -- |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| multiply | `mult $s, $t` | `LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20` | R | 0x18 | `000000ss sssttttt -------- --011000` | -- |
+| multiply unsigned | `multu $s, $t` | `LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20` | R | 0x19 | `000000ss sssttttt -------- --011001` | -- |
+| divide | `div $s, $t` | `LO = s / t; HI = s % t` | R | 0x1A | `000000ss sssttttt -------- --011010` | -- |
+| divide unsigned | `divu $s, $t` | `LO = s / t; HI = s % t` | R | 0x1B | `000000ss sssttttt -------- --011011` | -- |
+| move from HI | `mfhi $d` | `d = HI` | R | 0x10 | `000000-- -------- ddddd--- --010000` | -- |
+| move to HI | `mthi $s` | `HI = s` | R | 0x11 | `000000ss sss----- -------- --010001` | -- |
+| move from LO | `mflo $d` | `d = LO` | R | 0x12 | `000000-- -------- ddddd--- --010010` | -- |
+| move to LO | `mtlo $s` | `LO = s` | R | 0x13 | `000000ss sss----- -------- --010011` | -- |
 
 #### Shifts
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| shift left logical immediate | `sll $d, $t, S` | `d = t << S` | `PC += 4` | R | 0x0 | `000000-- ---ttttt dddddSSS SS000000` | A2 |
-| shift right logical immediate | `srl $d, $t, S` | `d = t >> S` | `PC += 4` | R | 0x2 | `000000-- ---ttttt dddddSSS SS000010` | A2 |
-| shift right arithmetic immediate | `sra $d, $t, S` | `d = t ~>> S` | `PC += 4` | R | 0x3 | `000000-- ---ttttt dddddSSS SS000011` | -- |
-| shift left logical | `sllv $d, $t, $s` | `d = t << s` | `PC += 4` | R | 0x4 | `000000ss sssttttt ddddd--- --000100` | -- |
-| shift right logical | `srlv $d, $t, $s` | `d = t >> s` | `PC += 4` | R | 0x6 | `000000ss sssttttt ddddd--- --000110` | -- |
-| shift right arithmetic | `srav $d, $t, $s` | `d = t ~>> s` | `PC += 4` | R | 0x7 | `000000ss sssttttt ddddd--- --000111` | -- |
-| load upper immediate | `lui $t, C` | `t = C << 16` | `PC += 4` | I | 0xF | `001111-- ---ttttt CCCCCCCC CCCCCCCC` | A3 |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| shift left logical immediate | `sll $d, $t, S` | `d = t << S` | R | 0x0 | `000000-- ---ttttt dddddSSS SS000000` |
+| shift right logical immediate | `srl $d, $t, S` | `d = t >> S` | R | 0x2 | `000000-- ---ttttt dddddSSS SS000010` |
+| shift right arithmetic immediate | `sra $d, $t, S` | `d = t ~>> S` | R | 0x3 | `000000-- ---ttttt dddddSSS SS000011` |
+| shift left logical | `sllv $d, $t, $s` | `d = t << s` | R | 0x4 | `000000ss sssttttt ddddd--- --000100` |
+| shift right logical | `srlv $d, $t, $s` | `d = t >> s` | R | 0x6 | `000000ss sssttttt ddddd--- --000110` |
+| shift right arithmetic | `srav $d, $t, $s` | `d = t ~>> s` | R | 0x7 | `000000ss sssttttt ddddd--- --000111` |
+| load upper immediate | `lui $t, C` | `t = C << 16` | I | 0xF | `001111-- ---ttttt CCCCCCCC CCCCCCCC` |
 
 #### Comparisons
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| set on less than | `slt $d, $t, $s` | `d = (s < t)` | `PC += 4` | R | 0x2A | `000000ss sssttttt ddddd--- --101010` | -- |
-| set on less than unsigned | `sltu $d, $t, $s` | `d = (s < t)` | `PC += 4` | R | 0x2B | `000000ss sssttttt ddddd--- --101011` | -- |
-| set on less than immediate | `slti $s, $t, C` | `t = (s < C)` | `PC += 4` | I | 0xA | `001010ss sssttttt CCCCCCCC CCCCCCCC` | -- |
-| set on less than immediate unsigned | `sltiu $s, $t, C` | `t = (s < C)` | `PC += 4` | I | 0xB | `001011ss sssttttt CCCCCCCC CCCCCCCC` | -- |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| set on less than | `slt $d, $t, $s` | `d = (s < t)` | R | 0x2A | `000000ss sssttttt ddddd--- --101010` |
+| set on less than unsigned | `sltu $d, $t, $s` | `d = (s < t)` | R | 0x2B | `000000ss sssttttt ddddd--- --101011` |
+| set on less than immediate | `slti $s, $t, C` | `t = (s < C)` | I | 0xA | `001010ss sssttttt CCCCCCCC CCCCCCCC` |
+| set on less than immediate unsigned | `sltiu $s, $t, C` | `t = (s < C)` | I | 0xB | `001011ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Logical operations
 | **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
