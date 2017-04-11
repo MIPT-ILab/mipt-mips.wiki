@@ -120,14 +120,18 @@ All I-type
 All J-type
 
 | **Name** | **Syntax** | **C code** | **PC advance** | **Opcode** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------|:-----------------|
-| jump | `j A` | | `PC = (PC & 0xf0000000) | (A << 2)` | 0x2 | `000010AA AAAAAAAA AAAAAAAA AAAAAAAA` | A2 |
-| jump and link | `jal A` | `ra = PC + 4` | `PC = (PC & 0xf0000000) | (A << 2)` | 0x3 | `000011AA AAAAAAAA AAAAAAAA AAAAAAAA` | -- |
+|:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
+| jump | `j A` | | `PC = (PC & 0xf0000000) | (A << 2)` | 0x2 | `000010AA AAAAAAAA AAAAAAAA AAAAAAAA` |
+| jump and link | `jal A` | `ra = PC + 4` | `PC = (PC & 0xf0000000) | (A << 2)` | 0x3 | `000011AA AAAAAAAA AAAAAAAA AAAAAAAA` |
 
 #### Indirect jumps
 
-| jump register | `jr $s` | | `PC = s` | R | 0x8 | `000000ss sss----- -------- --001000` | A2 |
-| jump and link register | `jalr $s` | `ra = PC + 4` | `PC = s` | R | 0x9 | `000000ss sss----- -------- --001001` | -- |
+All R-type
+
+| **Name** | **Syntax** | **C code** | **PC advance** | **Opcode** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
+| jump register | `jr $s` | | `PC = s` | 0x8 | `000000ss sss----- -------- --001000` |
+| jump and link register | `jalr $s` | `ra = PC + 4` | `PC = s` | 0x9 | `000000ss sss----- -------- --001001` |
 
 #### Loads
 
@@ -137,9 +141,9 @@ All I-type
 |:---------|:--------------------|:-------------------|:---------|:-----------------|
 | load byte | `lb $t, C($s)` | `t = *(int8*)(s + C)`| 0x20 | `100000ss sssttttt CCCCCCCC CCCCCCCC` |
 | load half word | `lh $t, C($s)` | `t = *(int16*)(s + C)` | 0x21 | `100001ss sssttttt CCCCCCCC CCCCCCCC` |
-| load word | `lw $t, C($s)` | `t = *(int32*)(s + C)` | `PC += 4` | I | 0x23 | `100011ss sssttttt CCCCCCCC CCCCCCCC` |
-| load byte unsigned | `lbu $t, C($s)` | `t = *(uint8*)(s + C)`| `PC += 4` | I | 0x24 | `100100ss sssttttt CCCCCCCC CCCCCCCC` |
-| load half word unsigned | `lhu $t, C($s)` | `t = *(uint16*)(s + C)`| `PC += 4` | I | 0x25 | `100101ss sssttttt CCCCCCCC CCCCCCCC` |
+| load word | `lw $t, C($s)` | `t = *(int32*)(s + C)` | `PC += 4` | 0x23 | `100011ss sssttttt CCCCCCCC CCCCCCCC` |
+| load byte unsigned | `lbu $t, C($s)` | `t = *(uint8*)(s + C)`| `PC += 4` | 0x24 | `100100ss sssttttt CCCCCCCC CCCCCCCC` |
+| load half word unsigned | `lhu $t, C($s)` | `t = *(uint16*)(s + C)`| `PC += 4` | 0x25 | `100101ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Stores
 
@@ -152,8 +156,9 @@ All I-type
 | store word | `sw $t, C($s)` | `*(uint32*)(s + C) = t` | 0x2b | `101011ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Special instructions
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
+
+| **Name** | **Syntax** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| system call | `syscall` | `syscall()` | `PC += 4` | R | 0xC | `000000-- -------- -------- --001100` | -- |
-| breakpoint | `break` | `break()` | `PC += 4` | R | 0xD | `000000-- -------- -------- --001101` | -- |
-| trap | `trap A` | `trap(A)` | `PC += 4` | J | 0x1A | `011010AA AAAAAAAA AAAAAAAA AAAAAAAA` | -- |
+| system call | `syscall` | `PC += 4` | R | 0xC | `000000-- -------- -------- --001100` | -- |
+| breakpoint | `break` | `PC += 4` | R | 0xD | `000000-- -------- -------- --001101` | -- |
+| trap | `trap A` | `PC += 4` | J | 0x1A | `011010AA AAAAAAAA AAAAAAAA AAAAAAAA` | -- |
