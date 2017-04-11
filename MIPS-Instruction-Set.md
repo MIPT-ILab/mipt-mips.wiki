@@ -69,7 +69,7 @@ All R-type
 | multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` |
 | multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` |
 | divide | div $s, $t | LO = s / t; HI = s % t | 0x1A | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011010` |
-| divide unsigned | divu $s, $t | LO = s / t; HI = s % t | R | 0x1B | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011011` |
+| divide unsigned | divu $s, $t | LO = s / t; HI = s % t | 0x1B | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011011` |
 | move from HI | mfhi $d | d = HI | 0x10 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010000` |
 | move to HI | mthi $s | HI = s | 0x11 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010001` |
 | move from LO | mflo $d | d = LO | 0x12 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010010` |
@@ -134,7 +134,7 @@ All R-type
 | **Name** | **Syntax** | **C code** | **PC advance** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
 | jump register | jr $s | | PC = s | 0x8 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001000` |
-| jump and link register | jalr $s | ra = PC + 4 | PC = s | 0x9 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001001` |
+| jump register and link | jalr $s | ra = PC + 4 | PC = s | 0x9 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001001` |
 
 #### Loads
 
