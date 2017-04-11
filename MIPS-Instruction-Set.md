@@ -91,9 +91,9 @@ All R-type
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | set on less than | slt $d, $t, $s | d = (s < t) | R | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
-| set on less than unsigned | sltu $d, $t, $s | d = (s < t) | R | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
-| set on less than immediate | slti $s, $t, C | t = (s < C) | I | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| set on less than immediate unsigned | sltiu $s, $t, C | t = (s < C) | I | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| set on<br/>less than<br/>unsigned | sltu $d, $t, $s | d = (s < t) | R | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
+| set on<br/>less than<br/>immediate | slti $s, $t, C | t = (s < C) | I | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| set on<br/>less than<br/>immediate unsigned | sltiu $s, $t, C | t = (s < C) | I | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Logical operations
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
