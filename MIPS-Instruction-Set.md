@@ -65,8 +65,8 @@ MIPS supports 3 main types of instruction format: R, I and J.
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | R | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` | -- |
 | multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | R | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` | -- |
-| divide | div $s, $t | LO = s / t; HI = s % t | R | 0x1A | `000000ss`<br/>`sssttttt `--------`<br/>`--011010` | -- |
-| divide unsigned | divu $s, $t | LO = s / t; HI = s % t | R | 0x1B | `000000ss`<br/>`sssttttt `--------`<br/>`--011011` | -- |
+| divide | div $s, $t | LO = s / t; HI = s % t | R | 0x1A | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011010` | -- |
+| divide unsigned | divu $s, $t | LO = s / t; HI = s % t | R | 0x1B | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011011` | -- |
 | move from HI | mfhi $d | d = HI | R | 0x10 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010000` | -- |
 | move to HI | mthi $s | HI = s | R | 0x11 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010001` | -- |
 | move from LO | mflo $d | d = LO | R | 0x12 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010010` | -- |
@@ -98,9 +98,9 @@ All R-type
 | and | and $d, $t, $s | d = s & t | R | 0x24 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100100` |
 | or | or $d, $t, $s | d = s or t | R | 0x25 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101` |
 | xor | xor $d, $t, $s | d = s ^ t | R | 0x26 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100110` |
-| nor | nor $d, $t, $s | d = ~ (s or t) | R | 0x27 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100111` |
+| nor | nor $d, $t, $s | d = ~ (s l t) | R | 0x27 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100111` |
 | and with immediate | andi $s, $t, C | t = s & C | I | 0xC | `001100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| or with immediate | ori $s, $t, C | t = s | C | I | 0xD | `001101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| or with immediate | ori $s, $t, C | t = s l C | I | 0xD | `001101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | xor with immediate | xori $s, $t, C | t = s ^ C |  I | 0xE | `001110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load upper immediate | lui $t, C | t = C << 16 | I | 0xF | `001111--`<br/>`---ttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
@@ -139,11 +139,11 @@ All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|
-| load byte | lb $t, C($s) | t = *(int8*)(s + C)`| 0x20 | `100000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load half word | lh $t, C($s) | t = *(int16*)(s + C) | 0x21 | `100001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load word | lw $t, C($s) | t = *(int32*)(s + C) | PC += 4 | 0x23 | `100011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load byte unsigned | lbu $t, C($s) | t = *(uint8*)(s + C)`| PC += 4 | 0x24 | `100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load half word unsigned | lhu $t, C($s) | t = *(uint16*)(s + C)`| PC += 4 | 0x25 | `100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load byte | lb $t, C($s) | `t = *(int8*)(s + C)`| 0x20 | `100000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load half word | lh $t, C($s) | `t = *(int16*)(s + C)` | 0x21 | `100001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load word | lw $t, C($s) | `t = *(int32*)(s + C)` | PC += 4 | 0x23 | `100011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load byte unsigned | lbu $t, C($s) | `t = *(uint8*)(s + C)` | PC += 4 | 0x24 | `100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load half word unsigned | lhu $t, C($s) | `t = *(uint16*)(s + C)` | PC += 4 | 0x25 | `100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Stores
 
