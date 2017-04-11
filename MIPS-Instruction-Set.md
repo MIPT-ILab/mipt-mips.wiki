@@ -113,10 +113,10 @@ All I-type
 
 | **Name** | **Syntax** | **PC advance** | **Opcode** | **Full format** |
 |:---------|:--------------------|:---------------|:---------|:-----------------|
-| branch on equal | beq $s, $t, C | PC += 4;<br/> if (s == t) PC += (C << 2) | 0x4 | `000100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch on not equal | bne $s, $t, C | PC += 4;<br/> if (s != t) PC += (C << 2) | 0x5 | `000101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch less than zero or equal | blez $s, C | PC += 4;<br/> if (s <= 0) PC += (C << 2) | 0x6 | `000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch greater than zero | bgtz $s, C | PC += 4;<br/> if (s > 0) PC += (C << 2) | 0x7 | `000111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on equal | beq $s, $t, C | PC += 4;<br/> if (s == t)<br/> PC += (C << 2) | 0x4 | `000100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on not equal | bne $s, $t, C | PC += 4;<br/> if (s != t)<br/> PC += (C << 2) | 0x5 | `000101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch less than zero or equal | blez $s, C | PC += 4;<br/> if (s <= 0)<br/> PC += (C << 2) | 0x6 | `000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch greater than zero | bgtz $s, C | PC += 4;<br/> if (s > 0)<br/> PC += (C << 2) | 0x7 | `000111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Unconditional jumps
 
@@ -144,9 +144,9 @@ All I-type
 |:---------|:--------------------|:-------------------|:---------|:-----------------|
 | load byte | lb $t, C($s) | `t = *(int8*)(s + C)`| 0x20 | `100000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load half word | lh $t, C($s) | `t = *(int16*)(s + C)` | 0x21 | `100001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load word | lw $t, C($s) | `t = *(int32*)(s + C)` | PC += 4 | 0x23 | `100011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load byte unsigned | lbu $t, C($s) | `t = *(uint8*)(s + C)` | PC += 4 | 0x24 | `100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load half word unsigned | lhu $t, C($s) | `t = *(uint16*)(s + C)` | PC += 4 | 0x25 | `100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load word | lw $t, C($s) | `t = *(int32*)(s + C)` | 0x23 | `100011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load byte unsigned | lbu $t, C($s) | `t = *(uint8*)(s + C)` | 0x24 | `100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load half word unsigned | lhu $t, C($s) | `t = *(uint16*)(s + C)` | 0x25 | `100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Stores
 
@@ -154,9 +154,9 @@ All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------------|:----------------|
-| store byte | sb $t, C($s) | *(uint8*)(s + C) = (t & 0xff) | 0x28 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| store half | sh $t, C($s) | *(uint16*)(s + C) = (t & 0xffff)`| 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| store word | sw $t, C($s) | *(uint32*)(s + C) = t | 0x2b | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store byte | sb $t, C($s) | `*(uint8*)(s + C) = (t & 0xff)` | 0x28 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store half | sh $t, C($s) | `*(uint16*)(s + C) = (t & 0xffff)` | 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store word | sw $t, C($s) | `*(uint32*)(s + C) = t` | 0x2b | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Special instructions
 
