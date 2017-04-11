@@ -58,7 +58,7 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | substract | `sub $d, $s, $t` | `d = t - s` | R | 0x22 | `000000ss sssttttt ddddd--- --100010` |
 | substract unsigned | `subu $d, $s, $t` | `d = t - s` | R | 0x23 | `000000ss sssttttt ddddd--- --100011` |
 | add immediate | `addi $t, $s, C` | `t = s + C` | I | 0x8 | `001000ss sssttttt CCCCCCCC CCCCCCCC` |
-| add immediate unsigned | `addiu $t, $s, C` | `t = s + C` | I | 0x9 | `001001ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
+| add immediate unsigned | `addiu $t, $s, C` | `t = s + C` | I | 0x9 | `001001ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Multiplication/division
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
@@ -110,10 +110,10 @@ All I-type
 
 | **Name** | **Syntax** | **PC advance** | **Opcode** | **Full format** |
 |:---------|:--------------------|:---------------|:---------|:-----------------|
-| branch on equal | `beq $s, $t, C` | `PC += 4; if (s == t) PC += (C << 2)` | 0x4 | `000100ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
-| branch on not equal | `bne $s, $t, C` | `PC += 4; if (s != t) PC += (C << 2)` | 0x5 | `000101ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
-| branch less than zero or equal | `blez $s, C` | `PC += 4; if (s <= 0) PC += (C << 2)` | 0x6 | `000110ss sss----- CCCCCCCC CCCCCCCC` | -- |
-| branch greater than zero | `bgtz $s, C` | `PC += 4; if (s > 0) PC += (C << 2)` | 0x7 | `000111ss sss----- CCCCCCCC CCCCCCCC` | -- |
+| branch on equal | `beq $s, $t, C` | `PC += 4; if (s == t) PC += (C << 2)` | 0x4 | `000100ss sssttttt CCCCCCCC CCCCCCCC` |
+| branch on not equal | `bne $s, $t, C` | `PC += 4; if (s != t) PC += (C << 2)` | 0x5 | `000101ss sssttttt CCCCCCCC CCCCCCCC` |
+| branch less than zero or equal | `blez $s, C` | `PC += 4; if (s <= 0) PC += (C << 2)` | 0x6 | `000110ss sss----- CCCCCCCC CCCCCCCC` |
+| branch greater than zero | `bgtz $s, C` | `PC += 4; if (s > 0) PC += (C << 2)` | 0x7 | `000111ss sss----- CCCCCCCC CCCCCCCC` |
 
 #### Unconditional jumps
 
@@ -158,7 +158,7 @@ All I-type
 #### Special instructions
 
 | **Name** | **Syntax** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| system call | `syscall` | `PC += 4` | R | 0xC | `000000-- -------- -------- --001100` | -- |
-| breakpoint | `break` | `PC += 4` | R | 0xD | `000000-- -------- -------- --001101` | -- |
-| trap | `trap A` | `PC += 4` | J | 0x1A | `011010AA AAAAAAAA AAAAAAAA AAAAAAAA` | -- |
+|:---------|:--------------------|:---------------|:---------|:-----------------|:----------------|
+| system call | `syscall` | `PC += 4` | R | 0xC | `000000-- -------- -------- --001100` |
+| breakpoint | `break` | `PC += 4` | R | 0xD | `000000-- -------- -------- --001101` |
+| trap | `trap A` | `PC += 4` | J | 0x1A | `011010AA AAAAAAAA AAAAAAAA AAAAAAAA` |
