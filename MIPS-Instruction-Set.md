@@ -92,23 +92,26 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | set on less than immediate unsigned | `sltiu $s, $t, C` | `t = (s < C)` | I | 0xB | `001011ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Logical operations
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| and | `and $d, $t, $s` | `d = s & t` | `PC += 4` | R | 0x24 | `000000ss sssttttt ddddd--- --100100` | A3 |
-| or | `or $d, $t, $s` | `d = s | t` | `PC += 4` | R | 0x25 | `000000ss sssttttt ddddd--- --100101` | A3 |
-| xor | `xor $d, $t, $s` | `d = s ^ t` | `PC += 4` | R | 0x26 | `000000ss sssttttt ddddd--- --100110` | A3 |
-| nor | `nor $d, $t, $s` | `d = ~ (s | t)` | `PC += 4` | R | 0x27 | `000000ss sssttttt ddddd--- --100111` | -- |
-| and with immediate | `andi $s, $t, C` | `t = s & C` | `PC += 4` | I | 0xC | `001100ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| or with immediate | `ori $s, $t, C` | `t = s | C` | `PC += 4` | I | 0xD | `001101ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| xor with immediate | `xori $s, $t, C` | `t = s ^ C` | `PC += 4` | I | 0xE | `001110ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| and | `and $d, $t, $s` | `d = s & t` | R | 0x24 | `000000ss sssttttt ddddd--- --100100` |
+| or | `or $d, $t, $s` | `d = s | t` | R | 0x25 | `000000ss sssttttt ddddd--- --100101` |
+| xor | `xor $d, $t, $s` | `d = s ^ t` | R | 0x26 | `000000ss sssttttt ddddd--- --100110` |
+| nor | `nor $d, $t, $s` | `d = ~ (s | t)` | R | 0x27 | `000000ss sssttttt ddddd--- --100111` |
+| and with immediate | `andi $s, $t, C` | `t = s & C` | I | 0xC | `001100ss sssttttt CCCCCCCC CCCCCCCC` |
+| or with immediate | `ori $s, $t, C` | `t = s | C` | I | 0xD | `001101ss sssttttt CCCCCCCC CCCCCCCC` |
+| xor with immediate | `xori $s, $t, C` | `t = s ^ C` |  I | 0xE | `001110ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Conditional branches
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| branch on equal | `beq $s, $t, C` | | `PC += 4; if (s == t) PC += (C << 2)` | I | 0x4 | `000100ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
-| branch on not equal | `bne $s, $t, C` | | `PC += 4; if (s != t) PC += (C << 2)` | I | 0x5 | `000101ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
-| branch less than zero or equal | `blez $s, C` | | `PC += 4; if (s <= 0) PC += (C << 2)` | I | 0x6 | `000110ss sss----- CCCCCCCC CCCCCCCC` | -- |
-| branch greater than zero | `bgtz $s, C` | | `PC += 4; if (s > 0) PC += (C << 2)` | I | 0x7 | `000111ss sss----- CCCCCCCC CCCCCCCC` | -- |
+
+All I-type
+
+| **Name** | **Syntax** | **PC advance** | **Opcode** | **Full format** |
+|:---------|:--------------------|:---------------|:---------|:-----------------|:----------------|
+| branch on equal | `beq $s, $t, C` | `PC += 4; if (s == t) PC += (C << 2)` | 0x4 | `000100ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
+| branch on not equal | `bne $s, $t, C` | `PC += 4; if (s != t) PC += (C << 2)` | 0x5 | `000101ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
+| branch less than zero or equal | `blez $s, C` | `PC += 4; if (s <= 0) PC += (C << 2)` | 0x6 | `000110ss sss----- CCCCCCCC CCCCCCCC` | -- |
+| branch greater than zero | `bgtz $s, C` | `PC += 4; if (s > 0) PC += (C << 2)` | 0x7 | `000111ss sss----- CCCCCCCC CCCCCCCC` | -- |
 
 #### Unconditional jump
 | **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
@@ -128,11 +131,11 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | load half word unsigned | `lhu $t, C($s)` | `t = *(uint16*)(s + C)`| `PC += 4` | I | 0x25 | `100101ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
 
 #### Stores
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| store byte | `sb $t, C($s)` | `*(uint8*)(s + C) = (t & 0xff)` | `PC += 4` | I | 0x28 | `101000ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| store half | `sh $t, C($s)` | `*(uint16*)(s + C) = (t & 0xffff)`| `PC += 4` | I | 0x29 | `101000ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| store word | `sw $t, C($s)` | `*(uint32*)(s + C) = t` | `PC += 4` | I | 0x2b | `101011ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
+| store byte | `sb $t, C($s)` | `*(uint8*)(s + C) = (t & 0xff)` | I | 0x28 | `101000ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
+| store half | `sh $t, C($s)` | `*(uint16*)(s + C) = (t & 0xffff)`| I | 0x29 | `101000ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
+| store word | `sw $t, C($s)` | `*(uint32*)(s + C) = t` | I | 0x2b | `101011ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
 
 #### Special instructions
 | **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
