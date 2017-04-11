@@ -65,7 +65,7 @@ MIPS supports 3 main types of instruction format: R, I and J.
 All R-type
 
 | **Name** | **Syntax** | **C code** | **Opcode/<br/>Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
 | multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` |
 | multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` |
 | divide | div $s, $t | LO = s / t; HI = s % t | 0x1A | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011010` |
