@@ -131,7 +131,7 @@ All J-type
 
 All R-type
 
-| **Name** | **Syntax** | **C code** | **PC advance** | **Opcode** | **Full format** |
+| **Name** | **Syntax** | **C code** | **PC advance** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
 | jump register | jr $s | | PC = s | 0x8 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001000` |
 | jump and link register | jalr $s | ra = PC + 4 | PC = s | 0x9 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001001` |
@@ -140,7 +140,7 @@ All R-type
 
 All I-type
 
-| **Name** | **Syntax** | **C code** | **Opcode/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|
 | load byte | lb $t, C($s) | `t = *(int8*)(s + C)`| 0x20 | `100000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load half word | lh $t, C($s) | `t = *(int16*)(s + C)` | 0x21 | `100001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
