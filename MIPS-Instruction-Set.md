@@ -99,7 +99,7 @@ All R-type
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | and | and $d, $t, $s | d = s & t | R | 0x24 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100100` |
-| or | or $d, $t, $s | d = s or t | R | 0x25 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101` |
+| or | or $d, $t, $s | d = s l t | R | 0x25 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101` |
 | xor | xor $d, $t, $s | d = s ^ t | R | 0x26 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100110` |
 | nor | nor $d, $t, $s | d = ~ (s l t) | R | 0x27 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100111` |
 | and with immediate | andi $s, $t, C | t = s & C | I | 0xC | `001100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
@@ -124,8 +124,8 @@ All J-type
 
 | **Name** | **Syntax** | **C code** | **PC advance** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
-| jump | j A | | PC = (PC & 0xf0000000) or (A << 2) | 0x2 | `000010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
-| jump and link | jal A | ra = PC + 4 | PC = (PC & 0xf0000000) or (A << 2) | 0x3 | `000011AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
+| jump | j A | | PC = (PC & 0xf0000000) l (A << 2) | 0x2 | `000010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
+| jump and link | jal A | ra = PC + 4 | PC = (PC & 0xf0000000) l (A << 2) | 0x3 | `000011AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
 
 #### Indirect jumps
 
