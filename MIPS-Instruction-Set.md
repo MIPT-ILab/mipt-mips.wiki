@@ -115,29 +115,41 @@ All I-type
 | branch less than zero or equal | `blez $s, C` | `PC += 4; if (s <= 0) PC += (C << 2)` | 0x6 | `000110ss sss----- CCCCCCCC CCCCCCCC` | -- |
 | branch greater than zero | `bgtz $s, C` | `PC += 4; if (s > 0) PC += (C << 2)` | 0x7 | `000111ss sss----- CCCCCCCC CCCCCCCC` | -- |
 
-#### Unconditional jump
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| jump | `j A` | | `PC = (PC & 0xf0000000) | (A << 2)` | J | 0x2 | `000010AA AAAAAAAA AAAAAAAA AAAAAAAA` | A2 |
-| jump and link | `jal A` | `ra = PC + 4` | `PC = (PC & 0xf0000000) | (A << 2)` | J | 0x3 | `000011AA AAAAAAAA AAAAAAAA AAAAAAAA` | -- |
+#### Unconditional jumps
+
+All J-type
+
+| **Name** | **Syntax** | **C code** | **PC advance** | **Opcode** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|
+| jump | `j A` | | `PC = (PC & 0xf0000000) | (A << 2)` | 0x2 | `000010AA AAAAAAAA AAAAAAAA AAAAAAAA` | A2 |
+| jump and link | `jal A` | `ra = PC + 4` | `PC = (PC & 0xf0000000) | (A << 2)` | 0x3 | `000011AA AAAAAAAA AAAAAAAA AAAAAAAA` | -- |
+
+#### Indirect jumps
+
 | jump register | `jr $s` | | `PC = s` | R | 0x8 | `000000ss sss----- -------- --001000` | A2 |
 | jump and link register | `jalr $s` | `ra = PC + 4` | `PC = s` | R | 0x9 | `000000ss sss----- -------- --001001` | -- |
 
 #### Loads
-| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| load byte | `lb $t, C($s)` | `t = *(int8*)(s + C)`| `PC += 4` | I | 0x20 | `100000ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| load half word | `lh $t, C($s)` | `t = *(int16*)(s + C)` | `PC += 4` | I | 0x21 | `100001ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| load word | `lw $t, C($s)` | `t = *(int32*)(s + C)` | `PC += 4` | I | 0x23 | `100011ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| load byte unsigned | `lbu $t, C($s)` | `t = *(uint8*)(s + C)`| `PC += 4` | I | 0x24 | `100100ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| load half word unsigned | `lhu $t, C($s)` | `t = *(uint16*)(s + C)`| `PC += 4` | I | 0x25 | `100101ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
+
+All I-type
+
+| **Name** | **Syntax** | **C code** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|
+| load byte | `lb $t, C($s)` | `t = *(int8*)(s + C)`| 0x20 | `100000ss sssttttt CCCCCCCC CCCCCCCC` |
+| load half word | `lh $t, C($s)` | `t = *(int16*)(s + C)` | 0x21 | `100001ss sssttttt CCCCCCCC CCCCCCCC` |
+| load word | `lw $t, C($s)` | `t = *(int32*)(s + C)` | `PC += 4` | I | 0x23 | `100011ss sssttttt CCCCCCCC CCCCCCCC` |
+| load byte unsigned | `lbu $t, C($s)` | `t = *(uint8*)(s + C)`| `PC += 4` | I | 0x24 | `100100ss sssttttt CCCCCCCC CCCCCCCC` |
+| load half word unsigned | `lhu $t, C($s)` | `t = *(uint16*)(s + C)`| `PC += 4` | I | 0x25 | `100101ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Stores
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
-| store byte | `sb $t, C($s)` | `*(uint8*)(s + C) = (t & 0xff)` | I | 0x28 | `101000ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| store half | `sh $t, C($s)` | `*(uint16*)(s + C) = (t & 0xffff)`| I | 0x29 | `101000ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
-| store word | `sw $t, C($s)` | `*(uint32*)(s + C) = t` | I | 0x2b | `101011ss sssttttt CCCCCCCC CCCCCCCC` | A3 |
+
+All I-type
+
+| **Name** | **Syntax** | **C code** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------------|:----------------|
+| store byte | `sb $t, C($s)` | `*(uint8*)(s + C) = (t & 0xff)` | 0x28 | `101000ss sssttttt CCCCCCCC CCCCCCCC` |
+| store half | `sh $t, C($s)` | `*(uint16*)(s + C) = (t & 0xffff)`| 0x29 | `101000ss sssttttt CCCCCCCC CCCCCCCC` |
+| store word | `sw $t, C($s)` | `*(uint32*)(s + C) = t` | 0x2b | `101011ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Special instructions
 | **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
