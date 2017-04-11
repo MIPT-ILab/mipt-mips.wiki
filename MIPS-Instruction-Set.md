@@ -51,7 +51,7 @@ MIPS supports 3 main types of instruction format: R, I and J.
 
 #### Add/subtract
 
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode<br/>/Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | add | `add $d, $s, $t` | `d = t + s` | R | 0x20 | `000000ss sssttttt ddddd--- --100000` |
 | add unsigned | `addu $d, $s, $t` | `d = t + s` | R | 0x21 | `000000ss sssttttt ddddd--- --100001` |
