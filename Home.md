@@ -18,7 +18,7 @@
 
 #### Environment and infrastructure
 
-* [MIPS-binutils](MIPS binutils) installation guide: how to install MIPS binutils to your own Linux machine.
+* [MIPS-binutils](MIPS-binutils) installation guide: how to install MIPS binutils to your own Linux machine.
 
 #### MIPS
 
