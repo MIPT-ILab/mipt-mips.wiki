@@ -53,56 +53,56 @@ MIPS supports 3 main types of instruction format: R, I and J.
 
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| add | add $d, $s, $t | d = t + s | R | 0x20 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100000 |
-| add unsigned | addu $d, $s, $t | d = t + s | R | 0x21 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100001 |
-| substract | sub $d, $s, $t | d = t - s | R | 0x22 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100010 |
-| substract unsigned | subu $d, $s, $t | d = t - s | R | 0x23 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100011 |
-| add immediate | addi $t, $s, C | t = s + C | I | 0x8 | 001000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| add immediate unsigned | addiu $t, $s, C | t = s + C | I | 0x9 | 001001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
+| add | add $d, $s, $t | d = t + s | R | 0x20 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100000` |
+| add unsigned | addu $d, $s, $t | d = t + s | R | 0x21 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100001` |
+| substract | sub $d, $s, $t | d = t - s | R | 0x22 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100010` |
+| substract unsigned | subu $d, $s, $t | d = t - s | R | 0x23 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100011` |
+| add immediate | addi $t, $s, C | t = s + C | I | 0x8 | `001000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| add immediate unsigned | addiu $t, $s, C | t = s + C | I | 0x9 | `001001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Multiplication/division
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20 | R | 0x18 | 000000ss`<br/>`sssttttt --------`<br/>`--011000 | -- |
-| multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20 | R | 0x19 | 000000ss`<br/>`sssttttt --------`<br/>`--011001 | -- |
-| divide | div $s, $t | LO = s / t; HI = s % t | R | 0x1A | 000000ss`<br/>`sssttttt --------`<br/>`--011010 | -- |
-| divide unsigned | divu $s, $t | LO = s / t; HI = s % t | R | 0x1B | 000000ss`<br/>`sssttttt --------`<br/>`--011011 | -- |
-| move from HI | mfhi $d | d = HI | R | 0x10 | 000000--`<br/>`-------- ddddd---`<br/>`--010000 | -- |
-| move to HI | mthi $s | HI = s | R | 0x11 | 000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010001 | -- |
-| move from LO | mflo $d | d = LO | R | 0x12 | 000000--`<br/>`-------- ddddd---`<br/>`--010010 | -- |
-| move to LO | mtlo $s | LO = s | R | 0x13 | 000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010011 | -- |
+| multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20 | R | 0x18 | `000000ss`<br/>`sssttttt `--------`<br/>`--011000` | -- |
+| multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20 | R | 0x19 | `000000ss`<br/>`sssttttt `--------`<br/>`--011001` | -- |
+| divide | div $s, $t | LO = s / t; HI = s % t | R | 0x1A | `000000ss`<br/>`sssttttt `--------`<br/>`--011010` | -- |
+| divide unsigned | divu $s, $t | LO = s / t; HI = s % t | R | 0x1B | `000000ss`<br/>`sssttttt `--------`<br/>`--011011` | -- |
+| move from HI | mfhi $d | d = HI | R | 0x10 | `000000--`<br/>`--------` ddddd---`<br/>`--010000` | -- |
+| move to HI | mthi $s | HI = s | R | 0x11 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010001` | -- |
+| move from LO | mflo $d | d = LO | R | 0x12 | `000000--`<br/>`--------` ddddd---`<br/>`--010010` | -- |
+| move to LO | mtlo $s | LO = s | R | 0x13 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010011` | -- |
 
 #### Shifts
 All R-type
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
-| shift left logical immediate | sll $d, $t, S | d = t << S | 0x0 | 000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000000 |
-| shift right logical immediate | srl $d, $t, S | d = t >> S | 0x2 | 000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000010 |
-| shift right arithmetic immediate | sra $d, $t, S | d = t ~>> S | 0x3 | 000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000011 |
-| shift left logical | sllv $d, $t, $s | d = t << s | 0x4 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000100 |
-| shift right logical | srlv $d, $t, $s | d = t >> s |  0x6 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000110 |
-| shift right arithmetic | srav $d, $t, $s | d = t ~>> s | 0x7 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000111 |
+| shift left logical immediate | sll $d, $t, S | d = t << S | 0x0 | `000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000000` |
+| shift right logical immediate | srl $d, $t, S | d = t >> S | 0x2 | `000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000010` |
+| shift right arithmetic immediate | sra $d, $t, S | d = t ~>> S | 0x3 | `000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000011` |
+| shift left logical | sllv $d, $t, $s | d = t << s | 0x4 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000100` |
+| shift right logical | srlv $d, $t, $s | d = t >> s |  0x6 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000110` |
+| shift right arithmetic | srav $d, $t, $s | d = t ~>> s | 0x7 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000111` |
 
 #### Comparisons
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| set on less than | slt $d, $t, $s | d = (s < t) | R | 0x2A | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010 |
-| set on less than unsigned | sltu $d, $t, $s | d = (s < t) | R | 0x2B | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011 |
-| set on less than immediate | slti $s, $t, C | t = (s < C) | I | 0xA | 001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| set on less than immediate unsigned | sltiu $s, $t, C | t = (s < C) | I | 0xB | 001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
+| set on less than | slt $d, $t, $s | d = (s < t) | R | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
+| set on less than unsigned | sltu $d, $t, $s | d = (s < t) | R | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
+| set on less than immediate | slti $s, $t, C | t = (s < C) | I | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| set on less than immediate unsigned | sltiu $s, $t, C | t = (s < C) | I | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Logical operations
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| and | and $d, $t, $s | d = s & t | R | 0x24 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100100 |
-| or | or $d, $t, $s | d = s | t | R | 0x25 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101 |
-| xor | xor $d, $t, $s | d = s ^ t | R | 0x26 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100110 |
-| nor | nor $d, $t, $s | d = ~ (s | t) | R | 0x27 | 000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100111 |
-| and with immediate | andi $s, $t, C | t = s & C | I | 0xC | 001100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| or with immediate | ori $s, $t, C | t = s | C | I | 0xD | 001101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| xor with immediate | xori $s, $t, C | t = s ^ C |  I | 0xE | 001110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| load upper immediate | lui $t, C | t = C << 16 | I | 0xF | 001111-- ---ttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
+| and | and $d, $t, $s | d = s & t | R | 0x24 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100100` |
+| or | or $d, $t, $s | d = s | t | R | 0x25 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101` |
+| xor | xor $d, $t, $s | d = s ^ t | R | 0x26 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100110` |
+| nor | nor $d, $t, $s | d = ~ (s | t) | R | 0x27 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100111` |
+| and with immediate | andi $s, $t, C | t = s & C | I | 0xC | `001100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| or with immediate | ori $s, $t, C | t = s | C | I | 0xD | `001101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| xor with immediate | xori $s, $t, C | t = s ^ C |  I | 0xE | `001110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load upper immediate | lui $t, C | t = C << 16 | I | 0xF | 001111-- ---ttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Conditional branches
 
@@ -110,10 +110,10 @@ All I-type
 
 | **Name** | **Syntax** | **PC advance** | **Opcode** | **Full format** |
 |:---------|:--------------------|:---------------|:---------|:-----------------|
-| branch on equal | beq $s, $t, C | PC += 4; if (s == t) PC += (C << 2) | 0x4 | 000100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| branch on not equal | bne $s, $t, C | PC += 4; if (s != t) PC += (C << 2) | 0x5 | 000101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| branch less than zero or equal | blez $s, C | PC += 4; if (s <= 0) PC += (C << 2) | 0x6 | 000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| branch greater than zero | bgtz $s, C | PC += 4; if (s > 0) PC += (C << 2) | 0x7 | 000111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
+| branch on equal | beq $s, $t, C | PC += 4; if (s == t) PC += (C << 2) | 0x4 | `000100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on not equal | bne $s, $t, C | PC += 4; if (s != t) PC += (C << 2) | 0x5 | `000101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch less than zero or equal | blez $s, C | PC += 4; if (s <= 0) PC += (C << 2) | 0x6 | `000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch greater than zero | bgtz $s, C | PC += 4; if (s > 0) PC += (C << 2) | 0x7 | `000111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Unconditional jumps
 
@@ -121,8 +121,8 @@ All J-type
 
 | **Name** | **Syntax** | **C code** | **PC advance** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
-| jump | j A | | PC = (PC & 0xf0000000) | (A << 2) | 0x2 | 000010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA |
-| jump and link | jal A | ra = PC + 4 | PC = (PC & 0xf0000000) | (A << 2) | 0x3 | 000011AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA |
+| jump | j A | | PC = (PC & 0xf0000000) | (A << 2) | 0x2 | `000010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
+| jump and link | jal A | ra = PC + 4 | PC = (PC & 0xf0000000) | (A << 2) | 0x3 | `000011AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
 
 #### Indirect jumps
 
@@ -130,8 +130,8 @@ All R-type
 
 | **Name** | **Syntax** | **C code** | **PC advance** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
-| jump register | jr $s | | PC = s | 0x8 | 000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001000 |
-| jump and link register | jalr $s | ra = PC + 4 | PC = s | 0x9 | 000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001001 |
+| jump register | jr $s | | PC = s | 0x8 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001000` |
+| jump and link register | jalr $s | ra = PC + 4 | PC = s | 0x9 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001001` |
 
 #### Loads
 
@@ -139,11 +139,11 @@ All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|
-| load byte | lb $t, C($s) | t = *(int8*)(s + C)`| 0x20 | 100000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| load half word | lh $t, C($s) | t = *(int16*)(s + C) | 0x21 | 100001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| load word | lw $t, C($s) | t = *(int32*)(s + C) | PC += 4 | 0x23 | 100011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| load byte unsigned | lbu $t, C($s) | t = *(uint8*)(s + C)`| PC += 4 | 0x24 | 100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| load half word unsigned | lhu $t, C($s) | t = *(uint16*)(s + C)`| PC += 4 | 0x25 | 100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
+| load byte | lb $t, C($s) | t = *(int8*)(s + C)`| 0x20 | `100000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load half word | lh $t, C($s) | t = *(int16*)(s + C) | 0x21 | `100001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load word | lw $t, C($s) | t = *(int32*)(s + C) | PC += 4 | 0x23 | `100011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load byte unsigned | lbu $t, C($s) | t = *(uint8*)(s + C)`| PC += 4 | 0x24 | `100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load half word unsigned | lhu $t, C($s) | t = *(uint16*)(s + C)`| PC += 4 | 0x25 | `100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Stores
 
@@ -151,14 +151,14 @@ All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------------|:----------------|
-| store byte | sb $t, C($s) | *(uint8*)(s + C) = (t & 0xff) | 0x28 | 101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| store half | sh $t, C($s) | *(uint16*)(s + C) = (t & 0xffff)`| 0x29 | 101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
-| store word | sw $t, C($s) | *(uint32*)(s + C) = t | 0x2b | 101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC |
+| store byte | sb $t, C($s) | *(uint8*)(s + C) = (t & 0xff) | 0x28 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store half | sh $t, C($s) | *(uint16*)(s + C) = (t & 0xffff)`| 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store word | sw $t, C($s) | *(uint32*)(s + C) = t | 0x2b | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Special instructions
 
 | **Name** | **Syntax** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:---------------|:---------|:-----------------|:----------------|
-| system call | syscall | PC += 4 | R | 0xC | 000000--`<br/>`--------`<br/>`--------`<br/>`--001100 |
-| breakpoint | break | PC += 4 | R | 0xD | 000000--`<br/>`--------`<br/>`--------`<br/>`--001101 |
-| trap | trap A | PC += 4 | J | 0x1A | 011010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA |
+| system call | syscall | PC += 4 | R | 0xC | `000000--`<br/>`--------`<br/>`--------`<br/>`--001100` |
+| breakpoint | break | PC += 4 | R | 0xD | `000000--`<br/>`--------`<br/>`--------`<br/>`--001101` |
+| trap | trap A | PC += 4 | J | 0x1A | `011010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
