@@ -63,8 +63,8 @@ MIPS supports 3 main types of instruction format: R, I and J.
 #### Multiplication/division
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20 | R | 0x18 | `000000ss`<br/>`sssttttt `--------`<br/>`--011000` | -- |
-| multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20 | R | 0x19 | `000000ss`<br/>`sssttttt `--------`<br/>`--011001` | -- |
+| multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | R | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` | -- |
+| multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | R | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` | -- |
 | divide | div $s, $t | LO = s / t; HI = s % t | R | 0x1A | `000000ss`<br/>`sssttttt `--------`<br/>`--011010` | -- |
 | divide unsigned | divu $s, $t | LO = s / t; HI = s % t | R | 0x1B | `000000ss`<br/>`sssttttt `--------`<br/>`--011011` | -- |
 | move from HI | mfhi $d | d = HI | R | 0x10 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010000` | -- |
@@ -110,10 +110,10 @@ All I-type
 
 | **Name** | **Syntax** | **PC advance** | **Opcode** | **Full format** |
 |:---------|:--------------------|:---------------|:---------|:-----------------|
-| branch on equal | beq $s, $t, C | PC += 4; if (s == t) PC += (C << 2) | 0x4 | `000100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch on not equal | bne $s, $t, C | PC += 4; if (s != t) PC += (C << 2) | 0x5 | `000101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch less than zero or equal | blez $s, C | PC += 4; if (s <= 0) PC += (C << 2) | 0x6 | `000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch greater than zero | bgtz $s, C | PC += 4; if (s > 0) PC += (C << 2) | 0x7 | `000111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on equal | beq $s, $t, C | PC += 4;<br/> if (s == t) PC += (C << 2) | 0x4 | `000100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on not equal | bne $s, $t, C | PC += 4;<br/> if (s != t) PC += (C << 2) | 0x5 | `000101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch less than zero or equal | blez $s, C | PC += 4;<br/> if (s <= 0) PC += (C << 2) | 0x6 | `000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch greater than zero | bgtz $s, C | PC += 4;<br/> if (s > 0) PC += (C << 2) | 0x7 | `000111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Unconditional jumps
 
@@ -121,8 +121,8 @@ All J-type
 
 | **Name** | **Syntax** | **C code** | **PC advance** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
-| jump | j A | | PC = (PC & 0xf0000000) | (A << 2) | 0x2 | `000010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
-| jump and link | jal A | ra = PC + 4 | PC = (PC & 0xf0000000) | (A << 2) | 0x3 | `000011AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
+| jump | j A | | PC = (PC & 0xf0000000) or (A << 2) | 0x2 | `000010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
+| jump and link | jal A | ra = PC + 4 | PC = (PC & 0xf0000000) or (A << 2) | 0x3 | `000011AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
 
 #### Indirect jumps
 
