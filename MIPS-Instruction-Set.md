@@ -49,7 +49,7 @@ MIPS supports 3 main types of instruction format: R, I and J.
   * `0|1` — plain bit values
   * `-` — ignored values
 
-| **Name** | **Assembly syntax** | **Operation in C** | **PC advance** | **Type** | **Opcode/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------------|:---------|:-----------------|:----------------|
 | **_Add/subtract_** |
 | add      | `add $d, $s, $t`    |  `d = t + s`       | `PC += 4`      | R        | 0x20             | `000000ss sssttttt ddddd--- --100000` |
