@@ -64,7 +64,7 @@ MIPS supports 3 main types of instruction format: R, I and J.
 
 All R-type
 
-| **Name** | **Syntax** | **C code** | **Opcode/<br/>Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
 | multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` |
 | multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` |
@@ -152,7 +152,7 @@ All I-type
 
 All I-type
 
-| **Name** | **Syntax** | **C code** | **Opcode/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------------|:----------------|
 | store byte | sb $t, C($s) | `*(uint8*)(s + C) = (t & 0xff)` | 0x28 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | store half | sh $t, C($s) | `*(uint16*)(s + C) = (t & 0xffff)` | 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
