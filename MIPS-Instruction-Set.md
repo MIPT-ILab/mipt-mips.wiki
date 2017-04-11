@@ -61,16 +61,19 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | add immediate unsigned | addiu $t, $s, C | t = s + C | I | 0x9 | `001001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Multiplication/division
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
+
+All R-type
+
+| **Name** | **Syntax** | **C code** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | R | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` | -- |
-| multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | R | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` | -- |
-| divide | div $s, $t | LO = s / t; HI = s % t | R | 0x1A | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011010` | -- |
-| divide unsigned | divu $s, $t | LO = s / t; HI = s % t | R | 0x1B | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011011` | -- |
-| move from HI | mfhi $d | d = HI | R | 0x10 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010000` | -- |
-| move to HI | mthi $s | HI = s | R | 0x11 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010001` | -- |
-| move from LO | mflo $d | d = LO | R | 0x12 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010010` | -- |
-| move to LO | mtlo $s | LO = s | R | 0x13 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010011` | -- |
+| multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` |
+| multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` |
+| divide | div $s, $t | LO = s / t; HI = s % t | 0x1A | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011010` |
+| divide unsigned | divu $s, $t | LO = s / t; HI = s % t | R | 0x1B | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011011` |
+| move from HI | mfhi $d | d = HI | 0x10 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010000` |
+| move to HI | mthi $s | HI = s | 0x11 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010001` |
+| move from LO | mflo $d | d = LO | 0x12 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010010` |
+| move to LO | mtlo $s | LO = s |  0x13 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010011` |
 
 #### Shifts
 All R-type
