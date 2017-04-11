@@ -51,7 +51,7 @@ MIPS supports 3 main types of instruction format: R, I and J.
 
 #### Add/subtract
 
-| **Name** | **Syntax** | **C code** | **T** | **Opcode<br/>/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | add | `add $d, $s, $t` | `d = t + s` | R | 0x20 | `000000ss sssttttt ddddd--- --100000` |
 | add unsigned | `addu $d, $s, $t` | `d = t + s` | R | 0x21 | `000000ss sssttttt ddddd--- --100001` |
@@ -61,7 +61,7 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | add immediate unsigned | `addiu $t, $s, C` | `t = s + C` | I | 0x9 | `001001ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
 
 #### Multiplication/division
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | multiply | `mult $s, $t` | `LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20` | R | 0x18 | `000000ss sssttttt -------- --011000` | -- |
 | multiply unsigned | `multu $s, $t` | `LO = (s * t) & 0xFFFFFFFF; HI = (s * t) >> 0x20` | R | 0x19 | `000000ss sssttttt -------- --011001` | -- |
@@ -73,18 +73,19 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | move to LO | `mtlo $s` | `LO = s` | R | 0x13 | `000000ss sss----- -------- --010011` | -- |
 
 #### Shifts
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| shift left logical immediate | `sll $d, $t, S` | `d = t << S` | R | 0x0 | `000000-- ---ttttt dddddSSS SS000000` |
-| shift right logical immediate | `srl $d, $t, S` | `d = t >> S` | R | 0x2 | `000000-- ---ttttt dddddSSS SS000010` |
-| shift right arithmetic immediate | `sra $d, $t, S` | `d = t ~>> S` | R | 0x3 | `000000-- ---ttttt dddddSSS SS000011` |
-| shift left logical | `sllv $d, $t, $s` | `d = t << s` | R | 0x4 | `000000ss sssttttt ddddd--- --000100` |
-| shift right logical | `srlv $d, $t, $s` | `d = t >> s` | R | 0x6 | `000000ss sssttttt ddddd--- --000110` |
-| shift right arithmetic | `srav $d, $t, $s` | `d = t ~>> s` | R | 0x7 | `000000ss sssttttt ddddd--- --000111` |
-| load upper immediate | `lui $t, C` | `t = C << 16` | I | 0xF | `001111-- ---ttttt CCCCCCCC CCCCCCCC` |
+All R-type
+
+| **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
+| shift left logical immediate | `sll $d, $t, S` | `d = t << S` | 0x0 | `000000-- ---ttttt dddddSSS SS000000` |
+| shift right logical immediate | `srl $d, $t, S` | `d = t >> S` | 0x2 | `000000-- ---ttttt dddddSSS SS000010` |
+| shift right arithmetic immediate | `sra $d, $t, S` | `d = t ~>> S` | 0x3 | `000000-- ---ttttt dddddSSS SS000011` |
+| shift left logical | `sllv $d, $t, $s` | `d = t << s` | 0x4 | `000000ss sssttttt ddddd--- --000100` |
+| shift right logical | `srlv $d, $t, $s` | `d = t >> s` |  0x6 | `000000ss sssttttt ddddd--- --000110` |
+| shift right arithmetic | `srav $d, $t, $s` | `d = t ~>> s` | 0x7 | `000000ss sssttttt ddddd--- --000111` |
 
 #### Comparisons
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | set on less than | `slt $d, $t, $s` | `d = (s < t)` | R | 0x2A | `000000ss sssttttt ddddd--- --101010` |
 | set on less than unsigned | `sltu $d, $t, $s` | `d = (s < t)` | R | 0x2B | `000000ss sssttttt ddddd--- --101011` |
@@ -92,7 +93,7 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | set on less than immediate unsigned | `sltiu $s, $t, C` | `t = (s < C)` | I | 0xB | `001011ss sssttttt CCCCCCCC CCCCCCCC` |
 
 #### Logical operations
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/Funct** | **Full format** |
+| **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | and | `and $d, $t, $s` | `d = s & t` | R | 0x24 | `000000ss sssttttt ddddd--- --100100` |
 | or | `or $d, $t, $s` | `d = s | t` | R | 0x25 | `000000ss sssttttt ddddd--- --100101` |
@@ -101,13 +102,14 @@ MIPS supports 3 main types of instruction format: R, I and J.
 | and with immediate | `andi $s, $t, C` | `t = s & C` | I | 0xC | `001100ss sssttttt CCCCCCCC CCCCCCCC` |
 | or with immediate | `ori $s, $t, C` | `t = s | C` | I | 0xD | `001101ss sssttttt CCCCCCCC CCCCCCCC` |
 | xor with immediate | `xori $s, $t, C` | `t = s ^ C` |  I | 0xE | `001110ss sssttttt CCCCCCCC CCCCCCCC` |
+| load upper immediate | `lui $t, C` | `t = C << 16` | I | 0xF | `001111-- ---ttttt CCCCCCCC CCCCCCCC` |
 
 #### Conditional branches
 
 All I-type
 
 | **Name** | **Syntax** | **PC advance** | **Opcode** | **Full format** |
-|:---------|:--------------------|:---------------|:---------|:-----------------|:----------------|
+|:---------|:--------------------|:---------------|:---------|:-----------------|
 | branch on equal | `beq $s, $t, C` | `PC += 4; if (s == t) PC += (C << 2)` | 0x4 | `000100ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
 | branch on not equal | `bne $s, $t, C` | `PC += 4; if (s != t) PC += (C << 2)` | 0x5 | `000101ss sssttttt CCCCCCCC CCCCCCCC` | A2 |
 | branch less than zero or equal | `blez $s, C` | `PC += 4; if (s <= 0) PC += (C << 2)` | 0x6 | `000110ss sss----- CCCCCCCC CCCCCCCC` | -- |
