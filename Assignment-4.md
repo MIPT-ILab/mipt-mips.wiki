@@ -1,3 +1,6 @@
+|** Note: this assignment is finished.** |
+|:--------------------------------------:|
+
 ### Introduction ###
 
 In this assignment you will upgrade our single-cycle implementation to scalar MIPS simulator with constant latency for instruction execution.
