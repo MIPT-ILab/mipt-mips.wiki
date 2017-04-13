@@ -1,3 +1,6 @@
+|** Note: this assignment is finished.** |
+|:--------------------------------------:|
+
 ### Introduction ###
 
 In this assignment you will implement the instruction decoder and disassembler.
