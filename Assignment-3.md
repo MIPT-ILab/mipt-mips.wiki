@@ -1,3 +1,6 @@
+|** Note: this assignment is finished.** |
+|:--------------------------------------:|
+
 ### Introduction ###
 
 In this assignment you will implement 1st simulator — single-cycle implementation.
