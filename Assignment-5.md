@@ -1,3 +1,6 @@
+|** Note: this assignment is finished.** |
+|:--------------------------------------:|
+
 # Introduction #
 
 In this assignment you will implement a configurable model of a cache with initial interfaces and will carry out a small performance study.
