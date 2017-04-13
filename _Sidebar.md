@@ -20,5 +20,6 @@
      * [MIPS Disassembler](MIPS-disassembler)
      * [Functional simulator](Functional-simulator)
      * [Performance simulator](Performance-simulator)
+     * [Cache model](Cache-model)
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
