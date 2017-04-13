@@ -35,11 +35,11 @@
 
 #### Simulator internals
 
-* [Functional memory model](Assignment-1)
-* [MIPS disassembler](Assignment-2)
-* [Functional Simulator](Assignment-3)
-* [Performance Simulator](Assignment-4)
-* [Cache Simulator](Assignment-5)
+* [Functional memory model](Functional-memory-model)
+* [MIPS disassembler](MIPS-disassembler)
+* [Functional Simulator](Functional-Simulator)
+* [Performance Simulator](Performance-Simulator)
+* [Cache Simulator](Cache-Simulator)
 * [Communication between modules through ports](Communication-between-modules-through-ports).
 
 
