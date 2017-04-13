@@ -39,9 +39,11 @@
 * [MIPS disassembler](MIPS-disassembler)
 * [Functional Simulator](Functional-Simulator)
 * [Performance Simulator](Performance-Simulator)
-* [Cache Simulator](Cache-Simulator)
+* [Cache Model](Cache-model)
 * [Communication between modules through ports](Communication-between-modules-through-ports).
 
+#### Studies
+* [Cache associativity](Cache-associativiy-studies)
 
 ## [Useful books](Useful-Books)
 
