@@ -14,11 +14,12 @@
     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [C++ build and Make](Cpp-Build-and-Make)
     * [Code guidelines](Code-guidelines)
-  * Simulator internals
-     * [Communication through ports](Communication-between-modules-through-ports)
+  * Functional simulator internals
      * [Functional memory model](Functional-memory-model)
      * [MIPS Disassembler](MIPS-disassembler)
      * [Functional simulator](Functional-simulator)
+  * Performance simulator internals
+     * [Ports](Communication-between-modules-through-ports)
      * [Performance simulator](Performance-simulator)
      * [Cache model](Cache-model)
   * [Useful Books](UsefulBooks)
