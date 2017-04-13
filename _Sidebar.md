@@ -18,5 +18,7 @@
      * [Communication through ports](Communication-between-modules-through-ports)
      * [Functional memory model](Functional-memory-model)
      * [MIPS Disassembler](MIPS-disassembler)
+     * [Functional simulator](Functional-simulator)
+     * [Performance simulator](Performance-simulator)
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
