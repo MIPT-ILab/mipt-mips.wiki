@@ -8,6 +8,7 @@
   * Manuals
     * Environment
       * [MIPS binutils](MIPS-binutils)
+      * [Required libraries](Required-libraries)
     * MIPS
       * [Instruction set](MIPS-Instruction-Set)
       * [Registers](MIPS-registers)
