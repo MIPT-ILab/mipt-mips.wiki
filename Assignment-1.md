@@ -1,3 +1,6 @@
+|** Note: this assignment is finished.** |
+|:--------------------------------------:|
+
 ###  Introduction
 
 In this assignment you will implement the main interfaces of the functional memory. They include initialization from a MIPS executable file in the [ELF format](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format), reading/writing data and others.
