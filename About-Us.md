@@ -58,13 +58,13 @@ And, finally, we thank all the students participated in MIPT-MIPS through these 
 
 | 2012/2013 | 2013/2014 | 2014/2015 | 2015/2016 | 2016/2017 |
 | :----: | :----: | :----: | :----: | :----: |
-| Borody Dmitry | Alehin Andrey | Abramov Semyon | Chirkov Grigoriy | |
-| Kochetygov Andrey | Vladislav Fofanov | Belikov Ilya | Gaynullin Dmitriy | |
-| Kravtcov Alexander | Grevcev Nikita | Dmitry Ermilov | Khakhulin Taras | |
-| Limonova Elena | Gusarov Aleksei | Goncharov Ilya | Kiseleva Diana | |
-| Mullayanov Timur | Isupov Sergey | Korolev Kirill | Koposov Denis | |
-| Neufeld Erwin | Kayda Aleksandr | Kunakhov Ivan | Krotov Ilya | |
-| Patushin Alexander | Khatskevich Alex | Ladin Oleg | Kuzmin Igor | |
+| Borody Dmitry | Alehin Andrey | Abramov Semyon | Chirkov Grigoriy | Karasev Ivan |
+| Kochetygov Andrey | Vladislav Fofanov | Belikov Ilya | Gaynullin Dmitriy | Korepanov Georgiy |
+| Kravtcov Alexander | Grevcev Nikita | Dmitry Ermilov | Khakhulin Taras | Piskunov Aleksey |
+| Limonova Elena | Gusarov Aleksei | Goncharov Ilya | Kiseleva Diana | Selnitsky Ilya |
+| Mullayanov Timur | Isupov Sergey | Korolev Kirill | Koposov Denis | Seppar Aleksandr |
+| Neufeld Erwin | Kayda Aleksandr | Kunakhov Ivan | Krotov Ilya | Sidorenko Anton |
+| Patushin Alexander | Khatskevich Alex | Ladin Oleg | Kuzmin Igor | Smirnov Vladislav |
 | Perepechkin Ilya | Konychev Valery| Lyubogoschev Mikhail | Levitskiy Ilya | |
 | Poroshin Pavel | Kurapov Petr | Matveev Igor | Melnikov Grigoriy | |
 | Rozhnyov Alexander |  Lysenko Pavel | Nasonov Andrey | Nagapetyan Albert | |
