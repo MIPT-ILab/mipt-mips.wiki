@@ -154,17 +154,19 @@ If you have objects that take a lot of space, you can **save** some of this **sp
 
 
 
-# Smart Pointers In The Boost Library #
+# Smart Pointers In The STL And Boost Libraries #
 
-Boost provides the following smart pointer implementations:
+Since C++11, STL provides the following smart pointer implementations. Analogs of them can be found in Boost.
 
 | **shared\_ptr`<T>`** | a pointer to **T** using a reference count to determine when the object is no longer needed. **shared\_ptr** is the generic, most versatile smart pointer offered by boost |
 |:---------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **scoped\_ptr`<T>`** | a pointer automatically deleted when it goes out of scope. No assignment possible, but no performance penalties compared to "raw" pointers |
-| **intrusive\_ptr`<T>`** | another reference counting pointer. It provides better performance than **shared\_ptr**, but requires the type **T** to provide its own reference counting mechanism |
 | **weak\_ptr`<T>`** | a weak pointer, working in conjunction with **shared\_ptr** to avoid circular references |
-| **shared\_array`<T>`** | like **shared\_ptr**, but access syntax is for an Array of **T** |
-| **scoped\_array`<T>`** | like **scoped\_ptr**, but access syntax is for an Array of **T** |
+
+Boost provides the following smart pointer implementations:
+
+| **scoped\_ptr`<T>`** | a pointer automatically deleted when it goes out of scope. No assignment possible, but no performance penalties compared to "raw" pointers |
+|:---------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **intrusive\_ptr`<T>`** | another reference counting pointer. It provides better performance than **shared\_ptr**, but requires the type **T** to provide its own reference counting mechanism |
 
 ## boost::scoped\_ptr`<T>` ##
 
@@ -197,7 +199,7 @@ void Sample1_ScopedPtr()
 
 ## Reference counting pointers ##
 
-The "normal" reference counted pointer provided by boost is **shared\_ptr** (the name indicates that multiple pointers can share the same object). Sample:
+The "normal" reference counted pointer provided by STL is **shared\_ptr** (the name indicates that multiple pointers can share the same object). Sample:
 
 ```
 void Sample2_Shared()
@@ -230,11 +232,11 @@ Here are some use cases for a **shared\_ptr**:
   * Resource-Acquisition-Is-Initialization idiom [(RAII)](http://www.hackcraft.net/raii/)
   * Separating Interface from Implementation
 
-### Important features of boost::shared\_ptr ###
+### Important features of std::shared\_ptr ###
 
   * **shared\_ptr`<T>` works with an incomplete type:** when declaring or using a **shared\_ptr`<T>`**, **T** may be an "incomplete type". E.g., you do only a forward declaration using `class T;` but do not yet define how **T** really looks like. Only where you dereference the pointer, the compiler needs to know "everything".
   * **shared\_ptr`<T>` works with any type:** there are virtually **no** requirements towards **T** (such as deriving from a base class).
-  * **shared\_ptr`<T>` supports a custom deleter:** so you can store objects that need a different cleanup than `delete p`. For more information, see [the boost documentation](http://www.boost.org/doc/libs/1_46_1/libs/smart_ptr/smart_ptr.htm).
+  * **shared\_ptr`<T>` supports a custom deleter:** so you can store objects that need a different cleanup than `delete p`. For more information, see [the std documentation](http://en.cppreference.com/w/cpp/memory/shared_ptr).
   * **Implicit conversion:** if a type **`U*`** can be implicitly converted to **`T*`** (e.g., because **T** is base class of **U**), a **shared\_ptr`<U>`** can also be converted to **shared\_ptr`<T>`** implicitly.
   * **shared\_ptr is thread safe:** this is a design choice rather than an advantage, however, it is a necessity in multithreaded programs, and the overhead is low.
   * **Works on many platforms, proven and peer-reviewed,** the usual things.
@@ -244,7 +246,7 @@ Here are some use cases for a **shared\_ptr**:
 Many container classes, including the STL containers, require **copy operations** (e.g., when inserting an existing element into a list, vector, or container). However, when this copy operations are **expensive** (or are even unavailable), the typical solution is to use a **container of pointers**. Sample with the **shared\_ptr**:
 
 ```
-typedef boost::shared_ptr<CMyLargeClass>  CMyLargeClassPtr;
+typedef std::shared_ptr<CMyLargeClass>  CMyLargeClassPtr;
 std::vector<CMyLargeClassPtr> vec;
 vec.push_back( CMyLargeClassPtr(new CMyLargeClass("bigString")) );
 ```
@@ -254,7 +256,7 @@ If you use **shared\_ptr**, the elements get destroyed automatically when the ve
 ```
 void Sample3_Container()
 {
-  typedef boost::shared_ptr<CSample> CSamplePtr;
+  typedef std::shared_ptr<CSample> CSamplePtr;
 
   // (A) create a container of CSample pointers:
 
@@ -283,7 +285,7 @@ void Sample3_Container()
 }
 ```
 
-## What you absolutely must know to use boost smart pointers correctly ##
+## What you absolutely must know to use smart pointers correctly ##
 
 A few things can go wrong with smart pointers (most prominent is an invalid reference count, which deletes the object too early, or not at all). The boost implementation promotes safety, making all **potentially dangerous** operations **explicit**. So, with a few **rules** to remember, you are **safe**.
 
@@ -308,11 +310,11 @@ A few things can go wrong with smart pointers (most prominent is an invalid refe
 ### Strong vs. Weak References ###
 
 
-A **strong reference keeps the referenced object alive** (i.e., as long as there is at least one strong reference to the object, it is not deleted). **boost::shared\_ptr** acts as a **strong reference**. In contrast, a **weak reference does not keep the object alive**, it merely references it as long as it lives.
+A **strong reference keeps the referenced object alive** (i.e., as long as there is at least one strong reference to the object, it is not deleted). **std::shared\_ptr** acts as a **strong reference**. In contrast, a **weak reference does not keep the object alive**, it merely references it as long as it lives.
 
 Note that a **raw C++ pointer** in this sense is a **weak reference**. However, if you have just the pointer, you have no ability to detect whether the object still lives.
 
-**boost::weak\_ptr`<T>`** is a smart pointer acting as **weak reference**. When you need it, you can request a strong (shared) pointer from it. (This can be NULL if the object was already deleted.) Of course, the strong pointer should be released immediately after use.
+**std::weak\_ptr`<T>`** is a smart pointer acting as **weak reference**. When you need it, you can request a strong (shared) pointer from it. (This can be NULL if the object was already deleted.) Of course, the strong pointer should be released immediately after use.
 
 ## intrusive\_ptr - lightweight shared pointer ##
 
@@ -374,9 +376,9 @@ namespace boost
 } // namespace boost
 ```
 
-## scoped\_array and shared\_array ##
+## Array pointers ##
 
-They are almost identical to **scoped\_ptr** and **shared\_ptr** - only they act like pointers to arrays, i.e., like pointers that were allocated using `operator new[]`. They provide an overloaded `operator[]`. Note that neither of them knows the length initially allocated.
+**scoped\_ptr<T[]>** and **shared\_ptr<T[]>** are almost identical to **scoped\_ptr** and **shared\_ptr** - only they act like pointers to arrays, i.e., like pointers that were allocated using `operator new[]`. They provide an overloaded `operator[]`. Note that neither of them knows the length initially allocated.
 
 
 ---
