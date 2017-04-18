@@ -129,9 +129,9 @@ Reference counting might be:
   * **Intrusive** - the pointed object itself contains the count.
   * **Non-intrusive** - requires an allocation of a count for each counted object.
 
-![http://mdsp.googlecode.com/svn/wiki/images/intrusive_pointers.gif](http://mdsp.googlecode.com/svn/wiki/images/intrusive_pointers.gif)
-![http://mdsp.googlecode.com/svn/wiki/images/non-intrusive_pointers.gif](http://mdsp.googlecode.com/svn/wiki/images/non-intrusive_pointers.gif)
-![http://mdsp.googlecode.com/svn/wiki/images/linked_pointers.gif](http://mdsp.googlecode.com/svn/wiki/images/linked_pointers.gif)
+[[intrusive_pointers.gif]]
+[[non-intrusive_pointers.gif]]
+[[linked_pointers.gif]]
 
 **Reference linking** **does not require** any changes to be made to the pointed objects, nor does it require any additional allocations. A reference linked pointer takes **a little more space** than a **reference counted** pointer - just enough to store one or two more pointers.
 

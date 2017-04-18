@@ -106,12 +106,12 @@ There are three levels in our implementation of the functional memory:
 * The highest level is an **array of sets**.
 
 The hierarchy is shown on the following picture:  
-![Functional memory heirarchy](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/assigment%201/functional_memory_heirarchy.png)
+[[functional_memory_heirarchy.png]]
 
 `NULL` means that this `set` or `page` has not been written yet and the memory for it is not allocated in the simulator.
 
 The values of `set number`, `page number` and `offset` can be extracted directly from the memory address. The following picture shows the address separating:  
-![Address separating](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/assigment%201/address_separating.png)
+[[address_separating.png]]
 
 #### Simplified Hierarchy of Functional Memory
 

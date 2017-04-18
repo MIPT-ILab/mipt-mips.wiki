@@ -183,7 +183,7 @@ In more details it works in the following order:
 
 The next picture presents the ports connection scheme:
 
-![Port usage example](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/ports/port_usage_example.png)
+[[port_usage_example.png]]
 
 Note if the **DATA_LIMIT** value isn't exceeded for the certain number of cycles (**CLOCK_LIMIT**) the calculation is finished. It allows to avoid an endless loop in case of an error.
 
@@ -418,4 +418,4 @@ Add a separate `class C` and move **DATA\_LIMIT** control into it.
 
 The port connection scheme is presented in the next picture:
 
-![Ports usage - exercise 1](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/ports/port_usage_exercise_1.png)
+[[port_usage_exercise_1.png]]

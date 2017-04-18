@@ -35,7 +35,7 @@ It’s as simple as signing up for any other social network. Please, use **\<nam
 |Please, send notification to <igor.smirnov@phystech.edu> - I will add your account to project collaborators list.|
 |--------|
 
-![GitHub profile example](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/github_profile_example.png)
+[[github_profile_example.png]]
 
 You could stop there and GitHub would work fine. But if you want to work on your project on your local computer, you need to have Git installed. In fact, GitHub won’t work on your local computer if you don’t install Git. Below you will see receipts for Linux and Windows (_source: <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>_)
 
@@ -171,12 +171,12 @@ In order to keep your repo up to date, it's good practice to regularly sync your
 `git clone https://github.com/YOUR-USERNAME/NAME-OF-FORKED-REPO`
 
 3. In your repo's directory type `git remote -v`. You'll see the current configured remote repository for your fork:
-![](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/remote_example_1.png)
+[[remote_example_1.png]]
 
 4. Now add our _mipt-mips_ repository to remotes:  
 `git remote add upstream https://github.com/MIPT-ILab/mipt-mips.git`
 
 5. To verify the new upstream repository you've specified for your fork, type `git remote -v` again. You should see the URL for your fork as `origin`, and the URL for the original repository as `upstream`.
-![](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/remote_example_2.png)
+[[remote_example_2.png]]
 
 6. Follow this [link](https://help.github.com/articles/syncing-a-fork/) when you want to sync two repositories.

@@ -68,7 +68,7 @@ More information about our servers and network resources you find in this [http:
   1. Next time you're not required to fill all these setting, just double click on your session name.
   1. Press 'Open' button, enter you login and password.
 
-![PuTTY connection settings](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/putty_connection_settings.png)
+[[putty_connection_settings.png]]
 
 #### PuTTY (CUI) Setting
 

@@ -85,7 +85,7 @@ You are free to add as many additional methods and classes as you want, but you 
 
 Your target is to receive miss rates on different cache configurations using a real memory request trace as a input workload. Changing the cache size and associativity (number of ways) you will obtain a chart like the following one:
 
-![miss_rate_chart_example.png](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/assignment%205/miss_rate_chart_example.png)
+[[miss_rate_chart_example.png]]
 
 |<font color='green'><b>Note</b></font> that the form of your curves can be different from ones on the picture, as you have another workload.|
 |:------------------------------------------------------------------------------------------------------------------------------------------|
@@ -98,7 +98,7 @@ To measure the miss rate you have to go through this sequence, check each addres
 
 It this study you investigate only the different combinations of cache size (`size_in_bytes`) and associativity (`ways`). All of them are specified in the following table:
 
-![configuration_table_for_cache_exercise.png](https://github.com/MIPT-ILab/ca-lectures/blob/master/pictures/assignment%205/configuration_table_for_cache_exercise.png)
+[[configuration_table_for_cache_exercise.png]]
 
 You should gather the miss rate for each cell of this table for each workload (i.e. address sequence).
 
