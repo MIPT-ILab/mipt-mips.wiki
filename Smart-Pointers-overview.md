@@ -164,20 +164,18 @@ Since C++11, STL provides the following smart pointer implementations. Analogs o
 
 Boost provides the following smart pointer implementations:
 
-| **scoped\_ptr`<T>`** | a pointer automatically deleted when it goes out of scope. No assignment possible, but no performance penalties compared to "raw" pointers |
-|:---------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **intrusive\_ptr`<T>`** | another reference counting pointer. It provides better performance than **shared\_ptr**, but requires the type **T** to provide its own reference counting mechanism |
 
-## boost::scoped\_ptr`<T>` ##
+## std::unique\_ptr`<T>` ##
 
-**scoped\_ptr** is the simplest smart pointer provided by boost. It guarantees automatic deletion when the pointer goes out of scope. Sample:
+**scoped\_ptr** is the simplest smart pointer provided by STL. It guarantees automatic deletion when the pointer goes out of scope. Sample:
 
 ```
-#include "boost/smart_ptr.h"
+#include <memory>
 
 void Sample1_ScopedPtr()
 {
-  boost::scoped_ptr<CSample> 
+  std::unique_ptr<CSample> 
              samplePtr(new CSample);
 
   if (!samplePtr->Query() )
@@ -193,7 +191,7 @@ void Sample1_ScopedPtr()
 | **use for** | automatic deletion of local objects or class members<sup>1</sup>, Delayed Instantiation, implementing PIMPL and RAII (see below) |
 |:------------|:---------------------------------------------------------------------------------------------------------------------------------|
 | **not good for** | element in an STL container, multiple pointers to the same object |
-| **performance** | **scoped\_ptr** adds little (if any) overhead to a "plain" pointer, it performs |
+| **performance** | **unique\_ptr** adds little (if any) overhead to a "plain" pointer, it performs |
 
 <sup>1</sup>For this purpose, using **scoped\_ptr** is more expressive than the (easy to misuse and more complex) **std::unique\_ptr**; using **scoped\_ptr** you indicate that ownership transfer is not intended or allowed.
 
@@ -206,12 +204,12 @@ void Sample2_Shared()
 {
   // (A) create a new CSample instance with one reference
 
-  boost::shared_ptr<CSample> mySample(new CSample); 
+  std::shared_ptr<CSample> mySample(new CSample); 
   printf("The Sample now has %i references\n", mySample.use_count()); // should be 1
 
   // (B) assign a second pointer to it:
 
-  boost::shared_ptr<CSample> mySample2 = mySample; // should be 2 refs by now
+  std::shared_ptr<CSample> mySample2 = mySample; // should be 2 refs by now
 
   printf("The Sample now has %i references\n", mySample.use_count());
 
@@ -378,7 +376,7 @@ namespace boost
 
 ## Array pointers ##
 
-**scoped\_ptr<T[]>** and **shared\_ptr<T[]>** are almost identical to **scoped\_ptr** and **shared\_ptr** - only they act like pointers to arrays, i.e., like pointers that were allocated using `operator new[]`. They provide an overloaded `operator[]`. Note that neither of them knows the length initially allocated.
+**unique\_ptr<T[]>** and **shared\_ptr<T[]>** are almost identical to **unique\_ptr** and **shared\_ptr** - only they act like pointers to arrays, i.e., like pointers that were allocated using `operator new[]`. They provide an overloaded `operator[]`. Note that neither of them knows the length initially allocated.
 
 
 ---
