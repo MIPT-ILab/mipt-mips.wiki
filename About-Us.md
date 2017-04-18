@@ -19,7 +19,7 @@ Many sources of information have been used to develop the course. We are gratefu
  * **2012:** Alexander and [Pavel](https://github.com/pavelkryukov) replaced MDSP project with new project "uArchSim". More common MIPS became target ISA instead of complicated MDSP, focus was moved from simulation to computer architecture theory.
  * **2013:** Project got new pun name "MIPT-MIPS". Mentors attempted to use FPGA for modeling, but the idea was postponed due to external circumstances.
  * **2014:** Alexander and Pavel continued MIPT-MIPS project, adding new lectures material and assignments.
- * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander has started HSE course, the new mentors team consists of Pavel Kryukov and Igor Smirnov.
+ * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander decided to start HSE course, the new mentors team consists of Pavel Kryukov and Igor Smirnov.
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
 
 ### Current mentors
