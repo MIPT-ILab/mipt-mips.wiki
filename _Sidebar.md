@@ -14,7 +14,7 @@
     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [C++ build and Make](Cpp-Build-and-Make)
     * [Code guidelines](Code-guidelines)
-    * [Smart Pointers overview)(Smart-Pointers-overview)
+    * [Smart Pointers overview](Smart-Pointers-overview)
   * Functional simulator internals
      * [Functional memory model](Functional-memory-model)
      * [MIPS Disassembler](MIPS-disassembler)
