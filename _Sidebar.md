@@ -1,6 +1,6 @@
   * [Main Page](Home)
   * Most actual lectures
-    * [Lectures 2016]
+    * [Lectures 2016](http://mipt-ilab.github.io/mipt-mips/)
     * [Lectures 2015](Lectures-on-the-computer-architecture-in-2015)
     * [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
   * Environment
