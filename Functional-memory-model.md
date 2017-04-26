@@ -8,13 +8,13 @@ Functionality for parsing ELF executable files of the MIPS architecture is alrea
 
 ```cpp
 static void getAllElfSections( const char* elf_file_name,
-                               vector<ElfSection>& sections_array /*used as output*/);
+                               std::list<ElfSection>& sections_array /*used as output*/);
 ```
 
 with the following parameters:
 
 * **`elf_file_name`** - name of a MIPS executable file (e.g. `mips_bin_exmpl.out`). You can find examples of such files in `trunk/tests/samples/` or even create your own files (for more information see `README.txt` in that folder).
-* **`sections_array`** - [STL vector](http://www.cplusplus.com/reference/vector/vector/) that is used as output container (don't worry you will be able to complete this task even if you don't know STL).
+* **`sections_array`** - [STL list](http://www.cplusplus.com/reference/list/list) that is used as output container
 
 You can see how it works in `trunk/func_sim/elf_parser/main.cpp`. This file implements `elf_parser` program that downloads and prints all the sections from the executable file given as the only parameter (e.g. `./elf_parser mips_bin_exmpl.out`). The output will be something like the following:
 ```bash
@@ -112,7 +112,7 @@ with the following parameters:
 * **`page_num_size`** - the number of bits in the memory address that represent the page number inside the set.
 * **`offset_size`** - the number of bits in the memory address that represent the byte number inside the page.
 
-You can see how it should work in `trunk/func_sim/func_memory/main.cpp`. This file implements `func_memory` program that downloads sections from an executable file given as the only parameter (e.g. `./elf_parser mips_bin_exmpl.out`) and prints the contents of the functional memory. To build `func_memory` just type `make` in `trunk/func_sim/func_memory/`.
+You can see how it works in `trunk/func_sim/func_memory/main.cpp`. This file implements `func_memory` program that downloads sections from an executable file given as the only parameter (e.g. `./elf_parser mips_bin_exmpl.out`) and prints the contents of the functional memory. To build `func_memory` just type `make` in `trunk/func_sim/func_memory/`.
 
 ---
 
