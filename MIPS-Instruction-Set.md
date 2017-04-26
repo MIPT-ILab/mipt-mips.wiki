@@ -6,11 +6,11 @@ MIPS is a RISC processor, so every instruction has the same length — 32 bits (
 |:---------|:---------|:-----------|:-------------|
 | Opcode   | 6  | `E`        | Specification of instruction |
 | Register specifications | 5 | `s`,`t`,`d` | _see below_  |
-| Register-immediate  | 5 | `R` | Second part of opcode is used by instructions with 0x1 1st part |
+| Register-immediate  | 5 | `R` | Second part of opcode is used by instructions with 0x1 opcode |
 | Shamt    | 5    | `S`        | Constant value for shifts |
 | Immediate constant value | 16  | `C`        | Immediate value for arithmetic and logical (AL) operations |
 | Address  | 26    | `A`        | Address for jumps and procedure calls |
-| Funct    | 6     | `f`        | Second part of opcode is used by instructions with 0x0 1st part |
+| Funct    | 6     | `f`        | Second part of opcode is used by instructions with 0x0 opcode |
 
 |Note: Even 26-bit field is called Address, it is never used for loads and stores! |
 |:--------------------------------------------------------------------------------:|
