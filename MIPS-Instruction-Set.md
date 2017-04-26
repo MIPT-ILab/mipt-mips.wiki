@@ -4,7 +4,7 @@ MIPS is a RISC processor, so every instruction has the same length — 32 bits (
 
 | **Name** | **Size** | **Symbol** | **Used for** |
 |:---------|:---------|:-----------|:-------------|
-| Opcode   | 6 bits   | `O`        | Specification of instruction |
+| Opcode   | 6 bits   | `E`        | Specification of instruction |
 | Register specifications | 5 bits   | `s`,`t`,`d` | _see below_  |
 | Register-immediate  | 5 bits | `R` | Second part of opcode is used by instructions with 0x1 1st part |
 | Shamt    | 5 bit    | `S`        | Constant value for shifts |
@@ -40,8 +40,8 @@ MIPS supports 4 main types of instruction format: R, I, RI, and J.
 |:--------------|:----------------------------|:-------------------|:---------------------|:-------------|
 | R             | 3                           | 5 bits             |`000000ss sssttttt dddddSSS SSffffff` | AL and shift operations on registers |
 | RI            | 1                           | 16 bits            | `000001ss sssRRRRR CCCCCCCC CCCCCCCC` | Branches|
-| I             | 2                           | 16 bits            | `OOOOOOss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
-| J             | 0                           | 26 bits            | `OOOOOOAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
+| I             | 2                           | 16 bits            | `EEEEEEss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
+| J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
 
 ---
 
