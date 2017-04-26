@@ -23,6 +23,8 @@ The most common operations are unified in **pseudo-instructions** — they can b
 | multiplicate and return 32 bits | `mul $d, $s, $t`    | `mult $s, $t`<br />`mflo $d` | `d = (s * t) & 0xFFFFFFFF` |
 | quotient | `div $d, $s, $t`    | `div $s, $t`<br />`mflo $d` | `d = s / t`        |
 | remainder | `rem $d, $s, $t`    | `div $s, $t`<br />`mfhi $d` | `d = s % t`        |
+| **Jumps** |
+| jump register and link to ra | `jalr $s`        | `jalr $s, $ra` | `ra = PC + 4; goto s;` |
 | **Logical operations** |
 | not      | `not $t, $s`        | `nor $t, $s, $zero` | `t = ~s`           |
 | **No-operations** |
