@@ -145,7 +145,7 @@ All R-type
 | **Name** | **Syntax** | **C code** | **PC advance** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:---------|:-----------------|
 | jump register | jr $s | | PC = s | 0x8 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001000` |
-| jump register and link | jalr $s | ra = PC + 4 | PC = s | 0x9 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001001` |
+| jump register and link | jalr $s, $d | d = PC + 4 | PC = s | 0x9 | `000000ss`<br/>`sss-----`<br/>`ddddd---`<br/>`--001001` |
 
 #### Conditional moves (MIPS IV)
 
