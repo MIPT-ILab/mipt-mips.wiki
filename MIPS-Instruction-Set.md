@@ -124,9 +124,9 @@ All RI-type
 | **Name** | **Syntax** | **PC advance** | **REGIMM** | **Full format** |
 |:---------|:--------------------|:---------------|:---------|:-----------------|
 | branch on less than zero | bltz $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2) | 0x0 | `000001ss`<br/>`sss00000`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch on greater than or equal to zero | bgez $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2) | 0x1 | `000001ss`<br/>`sss00001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch on less than zero and link | bltzal $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2) | 0x10 | `000001ss`<br/>`sss10000`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch on greater than or equal to zero and link | bgezal $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2) | 0x11 | `000001ss`<br/>`sss10001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on greater than<br/>or equal to zero | bgez $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2) | 0x1 | `000001ss`<br/>`sss00001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on less than<br/>zero and link | bltzal $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2) | 0x10 | `000001ss`<br/>`sss10000`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on greater than<br/>or equal to zero and link | bgezal $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2) | 0x11 | `000001ss`<br/>`sss10001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Unconditional jumps
 
