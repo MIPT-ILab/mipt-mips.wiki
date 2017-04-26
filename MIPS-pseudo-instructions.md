@@ -9,7 +9,7 @@ The most common operations are unified in **pseudo-instructions** — they can b
 | move     | `move $t, $s`       | `addiu $t, $s, 0` | `t = s`            |
 | clear    | `clear $t`          | `addu $t, $zero, $zero` | `t = 0`            |
 | load 32-bit immediate | `li $t, C`          | `lui $t, C_hi`<br />`ori $t, $t, C_lo` | `t = C`            |
-| load address | `la $t, C`          | `lui $at, 0x1001`<br />`ori $t, $at, C` | `t = 0x10010000 I C` |
+| load address | `la $t, C`          | `lui $at, 0x1001`<br />`ori $t, $at, C` | t = 0x10010000 I C |
 | **Branches** |
 | branch unconditionally | `b C`               | `beq $zero, $zero, C` | `goto PC + 4 + (C << 2)` |
 | branch unconditionally and link | `bal C`             | `bgezal $zero, C` | `ra = PC + 8; goto PC + 4 + (C << 2)` |
