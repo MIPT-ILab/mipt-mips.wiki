@@ -33,11 +33,12 @@ Address of register consists of 5 bits, so there can be 32 usable logical regist
 
 ### Types of format ###
 
-MIPS supports 3 main types of instruction format: R, I and J.
+MIPS supports 4 main types of instruction format: R, I, RI, and J.
 
 | **Type name** | **Max amount of registers** | **Immediate size** | **Instruction bits** | **Used for** |
 |:--------------|:----------------------------|:-------------------|:---------------------|:-------------|
 | R             | 3                           | 5 bits             |`000000ss sssttttt dddddSSS SSffffff` | AL and shift operations on registers |
+| RI            | 1                           | 16 bits            | `000001ss sssRRRRR CCCCCCCC CCCCCCCC` | Branches|
 | I             | 2                           | 16 bits            | `OOOOOOss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
 | J             | 0                           | 26 bits            | `OOOOOOAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
 
@@ -117,6 +118,15 @@ All I-type
 | branch on not equal | bne $s, $t, C | PC += 4;<br/> if (s != t)<br/> PC += (C << 2) | 0x5 | `000101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | branch less than zero or equal | blez $s, C | PC += 4;<br/> if (s <= 0)<br/> PC += (C << 2) | 0x6 | `000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | branch greater than zero | bgtz $s, C | PC += 4;<br/> if (s > 0)<br/> PC += (C << 2) | 0x7 | `000111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
+All RI-type
+
+| **Name** | **Syntax** | **PC advance** | **REGIMM** | **Full format** |
+|:---------|:--------------------|:---------------|:---------|:-----------------|
+| branch on less than zero | bltz $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2) | 0x0 | `000001ss`<br/>`sss00000`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on greater than or equal to zero | bgez $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2) | 0x1 | `000001ss`<br/>`sss00001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on less than zero and link | bltzal $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2) | 0x10 | `000001ss`<br/>`sss10000`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on greater than or equal to zero and link | bgezal $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2) | 0x11 | `000001ss`<br/>`sss10001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 #### Unconditional jumps
 
