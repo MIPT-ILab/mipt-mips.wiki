@@ -1,7 +1,7 @@
 ### [Web site](https://mipt-ilab.github.io/mipt-mips/)
 ---
-### Lectures archive:
-* [2016/2017](Lectures-on-the-computer-architecture-in-2016)
+### Lectures:
+* [2016/2017](Lectures-on-the-computer-architecture-in-2016) — the most actual set
 * [2015/2016](Lectures-on-the-computer-architecture-in-2015) — the most complete set
 * [2014/2015](Lectures-on-the-computer-architecture-in-2014)
 * [2013/2014](Lectures-on-the-computer-architecture-in-2013)
