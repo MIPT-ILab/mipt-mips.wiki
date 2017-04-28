@@ -3,6 +3,8 @@ These lectures were prepared by Pavel Kryukov.
 |Please, read [the instructions](LecturesInstructions) before downloading media materials and presentations.|
 |:---------------------------------------------------------------------------------------------------------------------------------------------|
 
+_Due to external circumstances all the lectures were given in 2017. However, we keep '2016' year to distinguish them from the lectures which we are going to start in September 2017_
+
 n | Date | Event
 :-: | :----: | ------------------------------ 
 L1 | 11 Feb | **Introduction** <br/> **Levels of Computer Science** <br/> • [Rus and Eng text, No audio, 16 MB](https://github.com/MIPT-ILab/ca-lectures/blob/master/2016/Lecture_01__11_Feb__Introduction__Layers_of_CS_Eng_text__No_audio.pptx?raw=true)  |
