@@ -3,7 +3,11 @@ These lectures were prepared by Pavel Kryukov.
 |Please, read [the instructions](LecturesInstructions) before downloading media materials and presentations.|
 |:---------------------------------------------------------------------------------------------------------------------------------------------|
 
-_Due to external circumstances all the lectures were given in 2017. However, we keep '2016' year to distinguish them from the lectures which we are going to start in September 2017_
+|Due to external circumstances all the lectures were given in 2017. We use '2016' label to distinguish them from the lectures which we are going to start in September 2017.|
+|:---------------------------------------------------------------------------------------------------------------------------------------------|
+
+|Since we were able to deliver only 10 lectures in 2016/2017 season, they contain less information than *[2015/2016](Lectures-on-the-computer-architecture-in-2015)*|
+|:---------------------------------------------------------------------------------------------------------------------------------------------|
 
 n | Date | Event
 :-: | :----: | ------------------------------ 
