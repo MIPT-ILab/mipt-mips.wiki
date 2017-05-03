@@ -31,7 +31,7 @@ public:
      *
      * Note that his method updates the LRU information.
      */
-    std::pair<bool, uint32> read( uint64 addr);
+    std::pair<bool, uint32> read( Addr addr);
 
     /**
      * Return true if the byte with the given address is stored in the cache,
@@ -39,7 +39,7 @@ public:
      *
      * Note that his method updates the LRU information.
      */
-    std::pair<bool, uint32> read_no_lru( uint64 addr) const;
+    std::pair<bool, uint32> read_no_lru( Addr addr) const;
     
     /**
      * Mark that the block containing the byte with the given address
@@ -52,7 +52,7 @@ public:
      *
      * Returns # of updated way
      */
-    uint32 write( uint64 addr);
+    uint32 write( Addr addr);
 };
 ```
 
