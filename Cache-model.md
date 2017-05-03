@@ -21,17 +21,25 @@ public:
      *
      * 4) addr_size_in_bit is a number of bits in the physical address.
      */
-    CacheTagArray( unsigned int size_in_bytes,
-                   unsigned int ways,
-                   unsigned short block_size_in_bytes, 
-                   unsigned short addr_size_in_bits);
+    CacheTagArray( uint32 size_in_bytes,
+                   uint32 ways,
+                   uint32 block_size_in_bytes, 
+                   uint32 addr_size_in_bits);
+    /**
+     * Return true and way if the byte with the given address is stored in the cache,
+     * otherwise, return false.
+     *
+     * Note that his method updates the LRU information.
+     */
+    std::pair<bool, uint32> read( uint64 addr);
+
     /**
      * Return true if the byte with the given address is stored in the cache,
      * otherwise, return false.
      *
      * Note that his method updates the LRU information.
      */
-    bool read( uint64 addr);
+    std::pair<bool, uint32> read_no_lru( uint64 addr) const;
     
     /**
      * Mark that the block containing the byte with the given address
@@ -41,8 +49,10 @@ public:
      * to select a way where it will be written in.
      * This selection is being done according to LRU (Least Recently Used)
      * policy.
+     *
+     * Returns # of updated way
      */
-    void write( uint64 addr);
+    uint32 write( uint64 addr);
 };
 ```
 
