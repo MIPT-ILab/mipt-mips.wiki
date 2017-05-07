@@ -84,10 +84,10 @@ All R-type
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
 | shift left logical immediate | sll $d, $t, S | d = t << S | 0x0 | `000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000000` |
 | shift right logical immediate | srl $d, $t, S | d = t >> S | 0x2 | `000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000010` |
-| shift right arithmetic immediate | sra $d, $t, S | d = t ~>> S | 0x3 | `000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000011` |
+| shift right arithmetic immediate | sra $d, $t, S | d = (int32)t >> S | 0x3 | `000000--`<br/>`---ttttt`<br/>`dddddSSS`<br/>`SS000011` |
 | shift left logical | sllv $d, $t, $s | d = t << s | 0x4 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000100` |
 | shift right logical | srlv $d, $t, $s | d = t >> s |  0x6 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000110` |
-| shift right arithmetic | srav $d, $t, $s | d = t ~>> s | 0x7 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000111` |
+| shift right arithmetic | srav $d, $t, $s | d = (int32)t >> s | 0x7 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000111` |
 
 #### Comparisons
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
