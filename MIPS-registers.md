@@ -18,20 +18,20 @@ Some registers stores stack pointer, frame pointer, program counter etc.; they a
 
 MIPS instruction uses 5 bits for register addressing, so there can be 2^5 = 32 registers. They are not equal.
 
-| **Number** | **Name** | **Use** | **Preserved across function calls?** | **Used in project?**|
-|:----------:|:--------:|:-------:|:------------------------------------:|:-------------------:|
-| 0          | `$zero`  | constant 0 | —                                    | yes |
-| 1          | `$at`    | assembler temporary | no                                   | yes |
-| 2, 3       | `$v0, $v1` | function return values | no                                   | no |
-| 4 - 7      | `$a0 - $a3` | function arguments | no                                   | no |
-| 8 - 15     | `$t0 - $t7` | temporaries | no                                   |  yes |
-| 16 - 23    | `$s0 - $s7` | temporaries | yes                                  | yes |
-| 24, 25     | `$t8, $t9` | temporaries | no                                   | yes |
-| 26, 27     | `$k0, $k1` | reserved for OS kernel | —                                    | no |
-| 28         | `$gp`    | global pointer| —                                    | no |
-| 29         | `$sp`    | stack pointer | —                                    | no |
-| 30         | `$s8`    | temporaries | yes                                  |  yes |
-| 31         | `$ra`    | return address | —                                    | no |
+| **Number** | **Name** | **Use** | **Preserved across function calls?** |
+|:----------:|:--------:|:-------:|:------------------------------------:|
+| 0          | `$zero`  | constant 0 | —                                    |
+| 1          | `$at`    | assembler temporary | no                                   |
+| 2, 3       | `$v0, $v1` | function return values | no                                   |
+| 4 - 7      | `$a0 - $a3` | function arguments | no                                   |
+| 8 - 15     | `$t0 - $t7` | temporaries | no                                   |
+| 16 - 23    | `$s0 - $s7` | temporaries | yes                                  |
+| 24, 25     | `$t8, $t9` | temporaries | no                                   |
+| 26, 27     | `$k0, $k1` | reserved for OS kernel | —                                    |
+| 28         | `$gp`    | global pointer| —                                    |
+| 29         | `$sp`    | stack pointer | —                                    |
+| 30         | `$s8`    | temporaries | yes                                  |
+| 31         | `$ra`    | return address | —                                    |
 
 Registers marked as _not used_ are not used in our simulator now.
 
