@@ -52,4 +52,6 @@ You can always use _find and replace_ feature of editors or regular expression: 
 
 We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed with [Google Code Style opinion on exceptions](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Exceptions).
 
-For error handling please use C-style `assert()` and `warning()` macros, `exit()` function with output messages in `stderr`.
+We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros
+
+External errors are errors caused by incorrect user input, like unsupported instruction or invalid cache size setting. They must be reported to output with `serr << ... << critical` idiom.
