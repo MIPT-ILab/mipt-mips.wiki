@@ -22,7 +22,12 @@ Many sources of information have been used to develop the course. We are gratefu
  * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander decided to start HSE course, the new mentors team consists of Pavel Kryukov and Igor Smirnov.
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
 
-### [Simulator changelist](https://github.com/MIPT-ILab/mipt-mips/releases).
+### [Simulator changelist](https://github.com/MIPT-ILab/mipt-mips/releases)
+
+* **2013:** Elf parser, functional model
+* **2015:** MIPS disassembler, functional model
+* **2016:** Performance model, standalone cache simulator
+* **2017:** Branch prediction
 
 ### Current mentors
 
