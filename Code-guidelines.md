@@ -11,10 +11,14 @@ It is available on [this external page](https://github.com/MIPT-ILab/mipt-vis/wi
 
 ### Integer types
 
-We do not use predefined C++ types as they have bad-defined sizes. Instead, we use <infra/types.h> types:
+We do not use predefined C++ types as they have bad-defined sizes. Instead, we use `<infra/types.h>` types:
 * `int8, int16, int32, int64`
 * `uint8, uint16, uint32, uint64`
 * `Addr` — to represent guest machine address and derived types like address masks, BPU targets etc.
+
+For the most of the cases you have to use `uint32`. Smaller types must be used only in two cases:
+* when they are explicitly required — like keeping an array of bytes or performing sign extension.
+* when you have to keep the data really dense — so far there are no such needs.
 
 ### Namespaces
 
