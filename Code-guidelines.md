@@ -1,17 +1,26 @@
-### Code style
-
 A common code style is very important aspect of a team code development. Our project uses the code style of [MIPT-VIS](https://github.com/MIPT-ILab/mipt-vis) project with some complements.
 
-#### Main conventions
+## Main conventions
 
 It is available on [this external page](https://github.com/MIPT-ILab/mipt-vis/wiki/CodingStyle). Please, read it carefully and follow these rules when you commit any code into the project repository.
 
-#### Additional rules
+## Additional rules
 
 |Note: All statements described it this paragraph have higher priority than rules of MIPT-VIS!|
 |:-------------------------------------------------------------------------------------------:|
 
-##### Indentation
+### Integer types
+
+We do not use predefined C++ types as they have bad-defined sizes. Instead, we use <infra/types.h> types:
+* `int8, int16, int32, int64`
+* `uint8, uint16, uint32, uint64`
+* `Addr` — to represent guest machine address and derived types like address masks, BPU targets etc.
+
+### Namespaces
+
+To avoid namespace pollution and possible interference between libraries (e.g. Boost and STL) constructions like `using namespace std` are strictly prohibited.
+
+### Indentation
 
 Every indentation blank spaces is multiplier of 4 spaces.
 We use **only** spaces for indentation. Tabs are not allowed!
@@ -48,7 +57,7 @@ Tools\Options\Text Editor\C/C++\Tabs\Tab size: 4, Indent size 4:, Insert spaces 
 
 You can always use _find and replace_ feature of editors or regular expression: `%s/\t/    /g`
 
-##### Exceptions and error handling
+## Exceptions and error handling
 
 We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed with [Google Code Style opinion on exceptions](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Exceptions).
 
