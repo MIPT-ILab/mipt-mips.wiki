@@ -10,6 +10,7 @@
     * [Instruction set](MIPS-Instruction-Set)
     * [Registers](MIPS-registers)
     * [Pseudo-instructions](MIPS-pseudo-instructions)
+    * [MARS syscalls](MARS-syscalls)
   * Simulator development
     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [C++ build and Make](Cpp-Build-and-Make)
