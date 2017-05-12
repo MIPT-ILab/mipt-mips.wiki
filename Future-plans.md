@@ -1,8 +1,9 @@
 The nearest objective is to create performance model of classical 5-stage MIPS CPU using most of the features described by Hennessy and Patterson:
 
-* Branch prediction
+* <s>Branch prediction</s>
 * Data and Instruction caches
 * Data bypassing and non-unified pipelines
+* Interrupts and system calls
 
  Then, possible main directions are:
 
@@ -10,3 +11,4 @@ The nearest objective is to create performance model of classical 5-stage MIPS C
 * Verilog model of 5-stage MIPS CPU aligned with performance model.
 * Multicore/Multithread modeling support with cache coherence models.
 * Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, and ARM.
+* Integration with existing simulation environment
