@@ -68,3 +68,19 @@ We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed w
 We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros
 
 External errors are errors caused by incorrect user input, like unsupported instruction or invalid cache size setting. They must be reported to output with `serr << ... << critical` idiom.
+
+## Passing arguments
+
+We agreed with Google Convention:
+* Input objects are passed by const-reference
+* Returned objects are passed by pointer
+
+Motivation by an example:
+
+```c++
+void copy_object( const Object& source, Object* destination);
+
+Object source;
+Object destination;
+copy_object( source, &destination); // Mutating destination is explicitly demonstrated
+```
