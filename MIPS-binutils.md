@@ -9,14 +9,11 @@ This cheat-sheet is based on this following instruction: <http://www.linux-mips.
 
 ### Getting binutils sources
 
-* The following command will download the required sources (`binutils-2.28.tar.bz2`) from the FTP server into `/tmp/` directory:  
+* Binutils are available as submodule in MIPT-MIPS:  
 ```bash
-cd /tmp
-wget http://ftp.gnu.org/gnu/binutils/binutils-2.28.tar.bz2
-```
-* Then, unpacked the sources:  
-```bash
-tar xjf binutils-2.28.tar.bz2
+git submodule init
+git submodule update
+cd binutils
 ```
 
 ---
