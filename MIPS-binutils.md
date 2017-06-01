@@ -31,7 +31,7 @@ mkdir build-binutils && cd build-binutils
 ```  
 * Configure build (can dump a lot of info):  
 ```bash
-../binutils-2.28/configure --target=mipsel-unknown-linux-gnu --prefix=/opt/cross
+/path/to/binutils/configure --target=mipsel-unknown-linux-gnu --prefix=/opt/cross
 ```  
 * Make sources (can dump a lot of info):  
 ```bash
