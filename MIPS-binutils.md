@@ -1,5 +1,7 @@
 ### Introduction
 
+For creating MIPS test traces we use GNU binutils: assembler, linker, and objdump. Usually they are provided for the same architecture as a host machine, but we can build them for cross-compiling, ie generating MIPS programs on x86 machines.
+
 This cheat-sheet is based on this following instruction: <http://www.linux-mips.org/wiki/Toolchains#Roll-your-own>. See it if you have any problem or need more information.
 
 |Note: this instruction works only for Linux machines. It was verified on `Ubuntu 12.04.1 LTS (GNU/Linux 2.6.32-042stab084.26 x86_64)`.|
@@ -29,10 +31,12 @@ mkdir /opt/cross
 cd /tmp
 mkdir build-binutils && cd build-binutils
 ```  
-* Configure build (can dump a lot of info):  
+* Configure build (can dump a lot of info):
 ```bash
-/path/to/binutils/configure --target=mipsel-unknown-linux-gnu --prefix=/opt/cross
-```  
+/path/to/binutils/configure --target=mipsel-unknown-linux-gnu --prefix=/opt/cross --disable-gprof --disable-gdb
+```
+Note that we disabled build of `gprof` and `gdb` as we do not use them.
+
 * Make sources (can dump a lot of info):  
 ```bash
 make
