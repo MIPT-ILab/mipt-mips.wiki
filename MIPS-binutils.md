@@ -11,7 +11,7 @@ This cheat-sheet is based on this following instruction: <http://www.linux-mips.
 
 ### Getting binutils sources
 
-* Binutils are available as submodule in MIPT-MIPS:  
+* Binutils sources are available as submodule in MIPT-MIPS:  
 ```bash
 git submodule init
 git submodule update
