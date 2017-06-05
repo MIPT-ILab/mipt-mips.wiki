@@ -9,7 +9,7 @@ apt-get install libelf-dev
 
 ### MSYS2
 ```bash
-pacman --needed --noconfirm -S mingw-w64-x86-libelf # 64-bit
+pacman --needed --noconfirm -S mingw-w64-x86_64-libelf # 64-bit
 pacman --needed --noconfirm -S mingw-w64-i686-libelf # 32-bit
 ```
 
@@ -44,7 +44,8 @@ apt-get install libboost-all-dev
 ### MSYS2
 
 ```
-pacman --needed --noconfirm -S mingw-w64-%MINGW_ARCH%-boost
+pacman --needed --noconfirm -S mingw-w64-i686-boost # 32-bit
+pacman --needed --noconfirm -S mingw-w64-x86_64-boost # 64 bit
 ```
 
 ### MS Visual Studio
