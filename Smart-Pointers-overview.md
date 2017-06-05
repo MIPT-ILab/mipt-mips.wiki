@@ -14,7 +14,7 @@ The first part of this article named **General Overview** answers three question
 
 The simplest example of a smart pointer is **`unique_ptr`**, which is included in the standard C++ library. You can find it in the header `<memory>`. Here is part of unique\_ptr's implementation, to illustrate what it does:
 
-```
+```cpp
 template <class T> class unique_ptr
 {
     T* ptr;
@@ -31,7 +31,7 @@ As you can see, **`unique_ptr`** is a simple wrapper around a regular pointer. I
 
 For the user of **`unique_ptr`**, this means that instead of writing:
 
-```
+```cpp
 void foo()
 {
     MyClass* p(new MyClass);
@@ -42,7 +42,7 @@ void foo()
 
 You can write:
 
-```
+```cpp
 void foo()
 {
     unique_ptr<MyClass> p(new MyClass);
@@ -73,7 +73,7 @@ There are some possible strategies for handling the statement **q = p**, where *
 
 Let's take another look at this simple example:
 
-```
+```cpp
 void foo()
 {
     MyClass* p(new MyClass);
@@ -94,7 +94,7 @@ The simplest garbage collection scheme is **reference counting** or **reference 
 
 A common strategy for using memory more efficiently is **copy on write (COW)**. This means that the same **object** is **shared** by many COW pointers as long as it is only **read** and not modified. When some part of the program tries to modify the object ("write"), the COW pointer creates a **new copy** of the object and **modifies** this copy instead of the original object. The standard string class is commonly implemented using COW semantics (see the `<string>` header).
 
-```
+```cpp
 string s("Hello");
 
 string t = s;       // t and s point to the same buffer of characters
@@ -158,19 +158,22 @@ If you have objects that take a lot of space, you can **save** some of this **sp
 
 Since C++11, STL provides the following smart pointer implementations. Analogs of them can be found in Boost.
 
+| Pointer type: | Details: |
+|:--------------|:---------|
 | **shared\_ptr`<T>`** | a pointer to **T** using a reference count to determine when the object is no longer needed. **shared\_ptr** is the generic, most versatile smart pointer offered by boost |
-|:---------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **weak\_ptr`<T>`** | a weak pointer, working in conjunction with **shared\_ptr** to avoid circular references |
 
 Boost provides the following smart pointer implementations:
 
+| Pointer type: | Details: |
+|:--------------|:---------|
 | **intrusive\_ptr`<T>`** | another reference counting pointer. It provides better performance than **shared\_ptr**, but requires the type **T** to provide its own reference counting mechanism |
 
 ## std::unique\_ptr`<T>` ##
 
 **scoped\_ptr** is the simplest smart pointer provided by STL. It guarantees automatic deletion when the pointer goes out of scope. Sample:
 
-```
+```cpp
 #include <memory>
 
 void Sample1_ScopedPtr()
@@ -199,7 +202,7 @@ void Sample1_ScopedPtr()
 
 The "normal" reference counted pointer provided by STL is **shared\_ptr** (the name indicates that multiple pointers can share the same object). Sample:
 
-```
+```cpp
 void Sample2_Shared()
 {
   // (A) create a new CSample instance with one reference
@@ -243,7 +246,7 @@ Here are some use cases for a **shared\_ptr**:
 
 Many container classes, including the STL containers, require **copy operations** (e.g., when inserting an existing element into a list, vector, or container). However, when this copy operations are **expensive** (or are even unavailable), the typical solution is to use a **container of pointers**. Sample with the **shared\_ptr**:
 
-```
+```cpp
 typedef std::shared_ptr<CMyLargeClass>  CMyLargeClassPtr;
 std::vector<CMyLargeClassPtr> vec;
 vec.push_back( CMyLargeClassPtr(new CMyLargeClass("bigString")) );
@@ -251,7 +254,7 @@ vec.push_back( CMyLargeClassPtr(new CMyLargeClass("bigString")) );
 
 If you use **shared\_ptr**, the elements get destroyed automatically when the vector is destroyed - unless, of course, there's another smart pointer still holding a reference. Let's have a look at sample 3:
 
-```
+```cpp
 void Sample3_Container()
 {
   typedef std::shared_ptr<CSample> CSamplePtr;
@@ -322,7 +325,7 @@ Note that a **raw C++ pointer** in this sense is a **weak reference**. However, 
 
 To use a type **T** with **intrusive\_ptr**, you need to define two functions: **intrusive\_ptr\_add\_ref** and **intrusive\_ptr\_release**. The following sample shows how to do that for a custom class:
 
-```
+```cpp
 #include "boost/intrusive_ptr.hpp"
 
 // forward declarations
@@ -378,11 +381,7 @@ namespace boost
 
 **unique\_ptr<T[]>** and **shared\_ptr<T[]>** are almost identical to **unique\_ptr** and **shared\_ptr** - only they act like pointers to arrays, i.e., like pointers that were allocated using `operator new[]`. They provide an overloaded `operator[]`. Note that neither of them knows the length initially allocated.
 
-
 ---
-
-
-
 
 # Conclusion #
 
