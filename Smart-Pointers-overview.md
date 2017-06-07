@@ -171,12 +171,12 @@ Boost provides the following smart pointer implementations:
 
 ## std::unique\_ptr`<T>` ##
 
-**scoped\_ptr** is the simplest smart pointer provided by STL. It guarantees automatic deletion when the pointer goes out of scope. Sample:
+**unique\_ptr** is the simplest smart pointer provided by STL. It guarantees automatic deletion when the pointer goes out of scope. Sample:
 
 ```cpp
 #include <memory>
 
-void Sample1_ScopedPtr()
+void Sample1_UniquePtr()
 {
   std::unique_ptr<CSample> 
              samplePtr(new CSample);
@@ -191,12 +191,10 @@ void Sample1_ScopedPtr()
 }
 ```
 
-| **use for** | automatic deletion of local objects or class members<sup>1</sup>, Delayed Instantiation, implementing PIMPL and RAII (see below) |
+| **use for** | automatic deletion of local objects or class members, Delayed Instantiation, implementing PIMPL and RAII (see below) |
 |:------------|:---------------------------------------------------------------------------------------------------------------------------------|
 | **not good for** | element in an STL container, multiple pointers to the same object |
 | **performance** | **unique\_ptr** adds little (if any) overhead to a "plain" pointer, it performs |
-
-<sup>1</sup>For this purpose, using **scoped\_ptr** is more expressive than the (easy to misuse and more complex) **std::unique\_ptr**; using **scoped\_ptr** you indicate that ownership transfer is not intended or allowed.
 
 ## Reference counting pointers ##
 
