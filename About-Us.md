@@ -31,10 +31,10 @@ Many sources of information have been used to develop the course. We are gratefu
 
 ### Current mentors
 
-| [Pavel Kryukov](https://github.com/pavelkryukov) | [Igor Smirnov](https://github.com/igorsmir-ilab) | [Alexandr Titov](https://github.com/alexander-titov) |
-| :----: | :----: | :----: |
-| _lectures_ | _assignments_ | _consultant_ |
-| ![](https://avatars3.githubusercontent.com/u/11466405?s=150) | ![](https://avatars3.githubusercontent.com/u/13997956?s=150) | _no photo_ |
+| [Pavel Kryukov](https://github.com/pavelkryukov) | [Igor Smirnov](https://github.com/igorsmir-ilab) |
+| :----: | :----: |
+| _lectures_ | _assignments_ |
+| ![](https://avatars3.githubusercontent.com/u/11466405?s=150) | ![](https://avatars3.githubusercontent.com/u/13997956?s=150) |
 
 ### Legal information
 
