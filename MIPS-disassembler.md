@@ -183,4 +183,4 @@ std::ostream& operator<< ( std::ostream& out, const FuncInstr& instr)
 
 #### Disassembler ####
 
-Stand-alone MIPS disassembler is deprecated. Please, use 'mips-objdump' tool provided by [GNU Binutils](MIPS binutils)
+Stand-alone MIPS disassembler is deprecated. Please, use 'mips-objdump' tool provided by [GNU Binutils](MIPS-binutils)
