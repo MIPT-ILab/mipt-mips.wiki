@@ -28,7 +28,7 @@ class FuncInstr
     // ...
     public:
         FuncInstr( uint32 bytes);
-        std::string Dump( std::string indent = " ") const;
+        const std::string& Dump() const;
 };
 
 std::ostream& operator<<( std::ostream& out, const FuncInstr& instr);
@@ -39,7 +39,7 @@ You are free to create your own internal variables and methods.
 ##### Internal variables #####
 
 FuncInstr specifies:
-  * Format type (R, I or J)
+  * Format type (R, I, or J)
   * Registers addresses
   * Type of instruction
 
@@ -172,15 +172,15 @@ Constants are printed in hexadecimal format.
 
 ##### Output operator #####
 
-Output operator calls `Dump` method with empty indent string.
+Output operator calls `Dump` method.
 
 ```cpp
 std::ostream& operator<< ( std::ostream& out, const FuncInstr& instr)
 {
-     return instr->Dump("");
+     return instr->Dump();
 }
 ```
 
 #### Disassembler ####
 
-Disassembler should be stored in `disasm.cpp` file. This file has `main` function taking two arguments — *elf filename* and *section name*. After it launches `ElfParser`, reads every 32-bit word in this section and print its disassembler on standard output with four space indentation.
+Stand-alone MIPS disassembler is deprecated. Please, use 'mips-objdump' tool provided by [GNU Binutils](MIPS binutils)
