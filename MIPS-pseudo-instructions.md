@@ -14,16 +14,16 @@ The most common operations are unified in **pseudo-instructions** — they can b
 
 ### Branches ###
 
-| **Name** | **Assembly syntax** | **Expansion** | **Operation in C** |
-|:---------|:--------------------|:--------------|:-------------------|
-| branch unconditionally | `b C`               | `beq $zero, $zero, C` | `goto PC + 4 + (C << 2)` |
-| branch unconditionally<br/>and link | `bal C`             | `bgezal $zero, C` | `ra = PC + 8;`<br/>`goto PC + 4 + (C << 2)` |
-| branch if greater than | `bgt $s, $t, C`     | `slt $at, $t, $s`<br />`bne $at, $zero, C`| `if (s > t)`<br/>`goto PC + 4 + (C << 2)` |
-| branch if less than | `blt $s, $t, C`     | `slt $at, $s, $t`<br />`bne $at, $zero, C`| `if (s < t)`<br/>`goto PC + 4 + (C << 2)` |
-| branch if greater than<br/>or equal | `bge $s, $t, C`     | `slt $at, $s, $t`<br />`beq $at, $zero, C`| `if (s >= t)`<br/>`goto PC + 4 + (C << 2)` |
-| branch if less than<br/>or equal | `ble $s, $t, C`     | `slt $at, $t, $s`<br />`beq $at, $zero, C`| `if (s <= t)`<br/>`goto PC + 4 + (C << 2)` |
-| branch if greater than<br/>unsigned | `bgtu $s, $t, C`    | `sltu $at, $t, $s`<br />`bne $at, $zero, C`| `if (s > t)`<br/>`goto PC + 4 + (C << 2)` |
-| branch if zero | `beqz $s, C`        | `beq $s, $zero, C`| `if (s == 0)`<br/>`goto PC + 4 + (C << 2)` |
+| **Name** | **Assembly syntax** | **Expansion** |
+|:---------|:--------------------|:--------------|
+| branch unconditionally | `b C`               | `beq $zero, $zero, C` |
+| branch unconditionally<br/>and link | `bal C`             | `bgezal $zero, C` |
+| branch if greater than | `bgt $s, $t, C`     | `slt $at, $t, $s`<br />`bne $at, $zero, C`|
+| branch if less than | `blt $s, $t, C`     | `slt $at, $s, $t`<br />`bne $at, $zero, C`|
+| branch if greater than<br/>or equal | `bge $s, $t, C`     | `slt $at, $s, $t`<br />`beq $at, $zero, C`|
+| branch if less than<br/>or equal | `ble $s, $t, C`     | `slt $at, $t, $s`<br />`beq $at, $zero, C`|
+| branch if greater than<br/>unsigned | `bgtu $s, $t, C`    | `sltu $at, $t, $s`<br />`bne $at, $zero, C`|
+| branch if zero | `beqz $s, C`        | `beq $s, $zero, C`|
 
 ### Multiplication/Division ###
 
