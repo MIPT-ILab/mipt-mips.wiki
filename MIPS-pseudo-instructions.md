@@ -29,7 +29,7 @@ The most common operations are unified in **pseudo-instructions** — they can b
 
 | **Name** | **Assembly syntax** | **Expansion** | **Operation in C** |
 |:---------|:--------------------|:--------------|:-------------------|
-| multiplicate and return 32 bits | `mul $d, $s, $t`    | `mult $s, $t`<br />`mflo $d` | `d = (s * t) & 0xFFFFFFFF` |
+| multiplicate<br/>and return 32 bits | `mul $d, $s, $t`    | `mult $s, $t`<br />`mflo $d` | `d = (s * t) & 0xFFFFFFFF` |
 | quotient | `div $d, $s, $t`    | `div $s, $t`<br />`mflo $d` | `d = s / t`        |
 | remainder | `rem $d, $s, $t`    | `div $s, $t`<br />`mfhi $d` | `d = s % t`        |
 
