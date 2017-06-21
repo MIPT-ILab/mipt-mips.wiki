@@ -17,6 +17,7 @@ git submodule init
 git submodule update
 cd binutils
 ```
+* Or, you may download sources [on FTP](https://ftp.gnu.org/gnu/binutils/)
 
 ---
 
