@@ -4,7 +4,7 @@ The aim of the project is to teach the students the computer architecture throug
 
 ### Acknowledgments
 
-Many sources of information have been used to develop the course. We are grateful to the authors of these and courses:
+Many sources of information have been used to develop the course. We are grateful to the authors of these courses:
 
  * *[Digital Computer Architecture (MAMAS)](http://webcourse.cs.technion.ac.il/234267)* at [Technion](http://www.technion.ac.il/en/).
  * *[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)* at [University of Washington](http://www.washington.edu/)
