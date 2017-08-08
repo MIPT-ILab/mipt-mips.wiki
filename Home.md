@@ -35,13 +35,16 @@
 * [C++ build and Make](Cpp-Build-and-Make): short introduction into C++ project build organization and Make utility.
 * [Code guidelines](Code-guidelines): code style that we use in our project.
 
-#### Simulator internals
+#### Functional simulator internals
 
 * [Functional memory model](Functional-memory-model)
 * [MIPS disassembler](MIPS-disassembler)
-* [Functional Simulator](Functional-Simulator)
-* [Performance Simulator](Performance-Simulator)
-* [Cache Model](Cache-model)
+* [Functional simulator](Functional-Simulator)
+
+#### Clock-precise simulator internals
+
+* [Performance simulator](Performance-Simulator)
+* [Cache nodel](Cache-model)
 * [Communication between modules through ports](Communication-between-modules-through-ports).
 
 #### Studies
