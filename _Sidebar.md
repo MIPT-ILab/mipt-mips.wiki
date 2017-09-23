@@ -14,7 +14,8 @@
     * [MARS syscalls](MARS-syscalls)
   * Simulator development
     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
-    * [C++ build and Make](Cpp-Build-and-Make)
+    * [C++ build](Cpp-Build)
+    * [Makefiles]
     * [Code guidelines](Code-guidelines)
     * [Smart Pointers overview](Smart-Pointers-overview)
   * Functional simulator internals
