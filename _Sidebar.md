@@ -15,7 +15,7 @@
   * Simulator development
     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [C++ build](Cpp-Build)
-    * [Makefiles]
+    * [Makefiles](Makefiles)
     * [Code guidelines](Code-guidelines)
     * [Smart Pointers overview](Smart-Pointers-overview)
   * Functional simulator internals
