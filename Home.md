@@ -33,7 +33,8 @@
 #### Simulator development
 
 * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
-* [C++ build and Make](Cpp-Build-and-Make): short introduction into C++ project build organization and Make utility.
+* [C++ build and Make](Cpp-Build): short introduction into C++ project build organization.
+* [Makefiles](Makefiles): a guide to GNU Makefile.
 * [Code guidelines](Code-guidelines): code style that we use in our project.
 
 #### Functional simulator internals
