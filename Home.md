@@ -7,12 +7,12 @@
 
 #### [Older lectures](Lectures-archive)
 #### [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
-
+---
 ### Assignments
 
 * All ongoing assignments are available on [issues page](https://github.com/MIPT-ILab/mipt-mips/issues)
 * Assignments of 2012-2016 are available on [Assignments 2015 page](Assignments-2015)
-
+---
 ### Manuals
 
 #### Getting started
@@ -49,8 +49,8 @@
 
 #### Studies
 * [Cache associativity](Cache-associativiy-studies)
-
+---
 ## [Useful books](Useful-Books)
-
+---
 ## [About Us](About-Us)
 * [Future plans](Future-plans)
