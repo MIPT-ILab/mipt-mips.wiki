@@ -1,4 +1,4 @@
-This project is a part of [ILab](https://mipt.ru/drec/about/ilab/) activity at [Moscow Institute of Physics and Technology](http://phystech.edu/) (MIPT) led by [Intel](http://www.intel.com) employees.
+This project is a part of [ILab](https://mipt-ilab.github.io/) activity at [Moscow Institute of Physics and Technology](http://mipt.ru/english) (MIPT) led by [Intel](http://www.intel.com) employees.
 
 The aim of the project is to teach the students the computer architecture through development of a microprocessor implementing the [MIPS](http://en.wikipedia.org/wiki/MIPS32) instruction set in both functional and performance simulators.
 
@@ -14,16 +14,20 @@ Many sources of information have been used to develop the course. We are gratefu
 
 **[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
 
+**[MIPT Scheme compiler](https://github.com/MIPT-ILab/mipt-scheme-compiler)** (2012 — 2014) is a compiler of the [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)) language for the MIPS architecture. The project was mentored by [Boris Shurygin](https://github.com/boris-shurygin) and [Robert Khasanov](https://github.com/robkh).
+
 ### Brief project history
 
  * **2012:** Alexander and [Pavel](https://github.com/pavelkryukov) replaced MDSP project with new project "uArchSim". More common MIPS became target ISA instead of complicated MDSP, focus was moved from simulation to computer architecture theory.
  * **2013:** Project got new pun name "MIPT-MIPS". Mentors attempted to use FPGA for modeling, but the idea was postponed due to external circumstances.
  * **2014:** Alexander and Pavel continued MIPT-MIPS project, adding new lectures material and assignments.
- * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander decided to start HSE course, the new mentors team consists of Pavel Kryukov and Igor Smirnov.
+ * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander started his [Digital Design course](https://github.com/alexander-titov/teaching), the new mentors team consists of Pavel Kryukov and Igor Smirnov.
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
+ * **2017:**
 
-### [Simulator changelist](https://github.com/MIPT-ILab/mipt-mips/releases)
+### Simulator changelist
 
+_For the full simulator changelist, please check [our releases page](https://github.com/MIPT-ILab/mipt-mips/releases)_
 * **2013:** Elf parser, functional model
 * **2015:** MIPS disassembler, functional model
 * **2016:** Performance model, standalone cache simulator
