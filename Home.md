@@ -36,6 +36,7 @@
 * [C++ build and Make](Cpp-Build): short introduction into C++ project build organization.
 * [Makefiles](Makefiles): a guide to GNU Makefile.
 * [Code guidelines](Code-guidelines): code style that we use in our project.
+* [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
 
 #### Functional simulator internals
 
