@@ -1,5 +1,3 @@
-### [Web site](https://mipt-ilab.github.io/mipt-mips/)
----
 ### Lectures
 * [2017/2018](https://mipt-ilab.github.io/mipt-mips/) on the web site
 * [2016/2017](Lectures-on-the-computer-architecture-in-2016) — the most actual set
