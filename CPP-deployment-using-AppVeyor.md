@@ -2,11 +2,12 @@
 
 AppVeyor is a continuous intergration and deployment service for Windows developers. However, there is no good manual how to deploy a build of C++ project like MIPT-MIPS.
 
-There are two major gamers in C++ development on Windows:
-* Microsoft Visual Studio
-* Minimalistic GNU on Windows (MinGW)
+There are three major gamers in C++ development on Windows:
+- Microsoft Visual Studio
+- Minimalistic GNU on Windows (MinGW)
+- Clang
 
-Our `appveyor.yml` supports build by both tools. In this manual I'll explain it line-by-line.
+Our `appveyor.yml` supports build by Visual Studio and MinGW. In this manual I'll explain how it works, line-by-line.
 
 ## Build with Visual Studio
 
