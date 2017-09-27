@@ -4,7 +4,9 @@
     * [Lectures 2016](Lectures-on-the-computer-architecture-in-2016)
     * [Lectures 2015](Lectures-on-the-computer-architecture-in-2015)
     * [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
-  * Environment
+    * [Archive](Lectures-archive)
+  * Getting started
+    * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [MIPS binutils](MIPS-binutils)
     * [Required libraries](Required-libraries)
   * MIPS
@@ -13,7 +15,6 @@
     * [Pseudo-instructions](MIPS-pseudo-instructions)
     * [MARS syscalls](MARS-syscalls)
   * Simulator development
-    * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [C++ build](Cpp-Build)
     * [Makefiles](Makefiles)
     * [Code guidelines](Code-guidelines)
