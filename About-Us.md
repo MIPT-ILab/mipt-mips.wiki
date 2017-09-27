@@ -14,16 +14,18 @@ Many sources of information have been used to develop the course. We are gratefu
 
 **[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
 
-**[MIPT Scheme compiler](https://github.com/MIPT-ILab/mipt-scheme-compiler)** (2012 — 2014) is a compiler of the [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)) language for the MIPS architecture. The project was mentored by [Boris Shurygin](https://github.com/boris-shurygin) and [Robert Khasanov](https://github.com/robkh).
+**[MIPT Scheme compiler](https://github.com/MIPT-ILab/mipt-scheme-compiler)** (2012 — 2014) is a [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)) compiler targeted to MIPS. The project was mentored by [Boris Shurygin](https://github.com/boris-shurygin) and [Robert Khasanov](https://github.com/robkh).
+
+**[Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT)** (2015 — now) by Alexadnr Titov which has many connections to our Computer Architecture course.
 
 ### Brief project history
 
  * **2012:** Alexander and [Pavel](https://github.com/pavelkryukov) replaced MDSP project with new project "uArchSim". More common MIPS became target ISA instead of complicated MDSP, focus was moved from simulation to computer architecture theory.
  * **2013:** Project got new pun name "MIPT-MIPS". Mentors attempted to use FPGA for modeling, but the idea was postponed due to external circumstances.
  * **2014:** Alexander and Pavel continued MIPT-MIPS project, adding new lectures material and assignments.
- * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander started his [Digital Design course](https://github.com/alexander-titov/teaching), the new mentors team consists of Pavel Kryukov and Igor Smirnov.
+ * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander started his [Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT), the new mentors team consists of Pavel Kryukov and Igor Smirnov.
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
- * **2017:**
+ * **2017:** _TBD_
 
 ### Simulator changelist
 
@@ -59,11 +61,13 @@ We're very pleased to thank everybody who worked together with us on this and re
   * [Grigory Rechistov](https://github.com/grigory-rechistov) (2010 — 2011)
   * [Alexandr Titov](https://github.com/alexander-titov) (2009 — 2015)
 
-Our special thanks are dedicated to MIPT-ILab laboratory staff who makes our work with student possible and efficient:
+Our special thanks are dedicated to MIPT-ILab laboratory leaders who makes our work with student possible and efficient:
 
   * Ivan Sidorenko (2009 — 2010)
   * Evgeny Paramonov (2010 — 2014)
   * Oksana Gareeva (since 2014)
+
+and to Dr. Arnold Plotkin who organized collaboration between Intel and MIPT.
 
 And, finally, we thank all the students participated in MIPT-MIPS through these years:
 
