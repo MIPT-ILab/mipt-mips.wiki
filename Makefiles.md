@@ -1,6 +1,6 @@
 ### Why do we need makefiles?
 
-As you've seen in [Cpp Build] manual, simple project can be build in a few commands:
+As you've seen in [C++ Build](Cpp-Build) manual, simple project can be build in a few commands:
 
 ```bash
 gcc funcsim.cpp –c –O2 –Wall –std=c++03 –Werror
