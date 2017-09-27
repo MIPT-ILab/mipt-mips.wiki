@@ -18,7 +18,7 @@
     * [Makefiles](Makefiles)
     * [Code guidelines](Code-guidelines)
     * [Smart Pointers overview](Smart-Pointers-overview)
-    * [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor)
+    * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
   * Functional simulator internals
      * [Functional memory model](Functional-memory-model)
      * [MIPS Disassembler](MIPS-disassembler)
