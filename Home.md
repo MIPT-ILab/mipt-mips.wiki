@@ -4,18 +4,14 @@
 * [2017/2018](https://mipt-ilab.github.io/mipt-mips/) on the web site
 * [2016/2017](Lectures-on-the-computer-architecture-in-2016) — the most actual set
 * [2015/2016](Lectures-on-the-computer-architecture-in-2015) — the most complete set
-* [2014/2015](Lectures-on-the-computer-architecture-in-2014)
-* [2013/2014](Lectures-on-the-computer-architecture-in-2013)
-* [2012/2013](Lectures-on-the-computer-architecture-in-2012)
 
-### [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
+#### [Older lectures](Lectures-archive)
+#### [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
 
 ### Assignments
 
 * All ongoing assignments are available on [issues page](https://github.com/MIPT-ILab/mipt-mips/issues)
 * Assignments of 2012-2016 are available on [Assignments 2015 page](Assignments-2015)
-
----
 
 ### Manuals
 
