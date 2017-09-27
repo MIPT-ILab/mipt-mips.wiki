@@ -48,7 +48,7 @@
 #### Clock-precise simulator internals
 
 * [Performance simulator](Performance-Simulator)
-* [Cache nodel](Cache-model)
+* [Cache model](Cache-model)
 * [Communication between modules through ports](Communication-between-modules-through-ports).
 
 #### Studies
