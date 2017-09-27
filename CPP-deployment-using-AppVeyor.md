@@ -84,7 +84,7 @@ test_script:
 
 ## Build with MinGW
 
-In short, MinGW is a GCC that uses Windows API. Because of that, there may be some differences between system calls. The most widespread error occurs because Windows distinguish 'binary' and 'non-binary' file opens. In 'non-binary' file mode, Windows will automatically translate `\n` symbol to `\r\n`, which is acceptable for text files but not for binaries. To prevent doing that, do following change:
+In short, MinGW is a GCC that uses Windows API. Because of that, there may be some differences between system calls. The most widespread error occurs because Windows distinguish 'binary' and 'non-binary' file opens. In 'non-binary' file mode, Windows will automatically translate `\n` symbol to `\r\n`, which is acceptable for text files but not for binaries. To prevent doing that, do the similar change in your C/C++ code:
 
 ```diff
 -    FILE* file_descr = fopen( elf_file_name.c_str(), "r");
