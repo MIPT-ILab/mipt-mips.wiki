@@ -19,8 +19,9 @@
 
 ### Manuals
 
-#### Environment and infrastructure
+#### Getting started
 
+* [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
 * [MIPS-binutils](MIPS-binutils) installation guide: how to install MIPS binutils to your own Linux machine.
 * [Required libraries](Required-Libraries) installation guide.
 
@@ -32,7 +33,6 @@
 
 #### Simulator development
 
-* [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
 * [C++ build and Make](Cpp-Build): short introduction into C++ project build organization.
 * [Makefiles](Makefiles): a guide to GNU Makefile.
 * [Code guidelines](Code-guidelines): code style that we use in our project.
