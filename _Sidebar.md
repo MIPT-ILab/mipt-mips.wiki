@@ -24,6 +24,7 @@
      * [Functional memory model](Functional-memory-model)
      * [MIPS Disassembler](MIPS-disassembler)
      * [Functional simulator](Functional-simulator)
+     * [Supported MIPS instructions](Supported-MIPS-instructions)
   * Performance simulator internals
      * [Ports](Communication-between-modules-through-ports)
      * [Performance simulator](Performance-simulator)
