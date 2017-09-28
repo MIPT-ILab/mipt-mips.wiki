@@ -12,8 +12,16 @@
 - - [Likely conditional branches](#likely-conditional-branches-mips-II)
 - - [Unconditional jumps](#unconditional-jumps)
 - - [Indirect jumps](#indirect-jumps)
-- - [Conditional moves (MIPS IV)](#conditional-moves-mips-iv)
+- - [Conditional moves](#conditional-moves-mips-iv)
 - [Memory](#memory)
+- - [Loads](#loads)
+- - [Stores](#stores)
+- - [Atomics](#atomics-mips-ii)
+- - [Prefetch](#prefetch-mips-iv)
+- - [Memory Order](#memory-order-mips-ii)
+- [Operating system](#operating-system)
+- - [Special instructions](#special-instructions)
+- - [Conditional traps](#conditional-traps)
 
 ## Instruction format ##
 
