@@ -16,7 +16,7 @@ Many sources of information have been used to develop the course. We are gratefu
 
 **[MIPT Scheme compiler](https://github.com/MIPT-ILab/mipt-scheme-compiler)** (2012 — 2014) is a [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)) compiler targeted to MIPS. The project was mentored by [Boris Shurygin](https://github.com/boris-shurygin) and [Robert Khasanov](https://github.com/robkh).
 
-**[Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT)** (2015 — now) by Alexadnr Titov which has many connections to our Computer Architecture course.
+**[Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT)** (2015 — now) by Alexander Titov which has many connections to our Computer Architecture course.
 
 ### Brief project history
 
