@@ -48,6 +48,8 @@ MIPS supports 4 main types of instruction format: R, I, RI, and J.
 | I             | 2                           | 16 bits            | `EEEEEEss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
 | J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
 
+----
+# Arithmetics
 
 ## Add/subtract
 
@@ -106,6 +108,9 @@ All R-type
 | or with immediate | ori $s, $t, C | t = s l C | I | 0xD | `001101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | xor with immediate | xori $s, $t, C | t = s ^ C |  I | 0xE | `001110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load upper immediate | lui $t, C | t = C << 16 | I | 0xF | `001111--`<br/>`---ttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
+----
+# Control Flow
 
 ## Conditional branches
 
@@ -176,6 +181,9 @@ All R-type
 | move if zero | movz $d, $t, $s | if (t == 0) d = s | 0xA | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--001010` |
 | move if not zero | movn $d, $t, $s | if (t != 0) d = s | 0xB | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--001011` |
 
+----
+# Memory
+
 ## Loads
 
 All I-type
@@ -197,6 +205,9 @@ All I-type
 | store byte | sb $t, C($s) | `*(uint8*)(s + C) = (t & 0xff)` | 0x28 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | store half | sh $t, C($s) | `*(uint16*)(s + C) = (t & 0xffff)` | 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | store word | sw $t, C($s) | `*(uint32*)(s + C) = t` | 0x2b | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
+----
+# Operating system
 
 ## Conditional traps (MIPS II)
 
