@@ -117,7 +117,7 @@ All I-type
 |:---------|:--------------------|:---------------|:---------|:-----------------|
 | branch on equal | beq $s, $t, C | PC += 4;<br/> if (s == t)<br/> PC += (C << 2) | 0x4 | `000100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | branch on not equal | bne $s, $t, C | PC += 4;<br/> if (s != t)<br/> PC += (C << 2) | 0x5 | `000101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| branch less than or equal than zero | blez $s, C | PC += 4;<br/> if (s <= 0)<br/> PC += (C << 2) | 0x6 | `000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch less than<br/>or equal than zero | blez $s, C | PC += 4;<br/> if (s <= 0)<br/> PC += (C << 2) | 0x6 | `000110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | branch greater than zero | bgtz $s, C | PC += 4;<br/> if (s > 0)<br/> PC += (C << 2) | 0x7 | `000111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 All RI-type
@@ -128,6 +128,28 @@ All RI-type
 | branch on greater than<br/>or equal to zero | bgez $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2); | 0x1 | `000001ss`<br/>`sss00001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | branch on less than<br/>zero and link | bltzal $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2); | 0x10 | `000001ss`<br/>`sss10000`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | branch on greater than<br/>or equal to zero and link | bgezal $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2); | 0x11 | `000001ss`<br/>`sss10001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
+### Likely conditional branches (MIPS II)
+
+_These branches may be assumed as taken by branch prediction unit_
+
+All I-type
+
+| **Name** | **Syntax** | **PC advance** | **Opcode** | **Full format** |
+|:---------|:--------------------|:---------------|:---------|:-----------------|
+| branch on equal likely | beql $s, $t, C | PC += 4;<br/> if (s == t)<br/> PC += (C << 2) | 0x14 | `010100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on<br/>not equal likely | bnel $s, $t, C | PC += 4;<br/> if (s != t)<br/> PC += (C << 2) | 0x15 | `010101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch less than<br/>or equal than zero likely | blezl $s, C | PC += 4;<br/> if (s <= 0)<br/> PC += (C << 2) | 0x16 | `010110ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch greater<br/>than zero likely | bgtzl $s, C | PC += 4;<br/> if (s > 0)<br/> PC += (C << 2) | 0x17 | `010111ss`<br/>`sss-----`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
+All RI-type
+
+| **Name** | **Syntax** | **PC advance** | **REGIMM** | **Full format** |
+|:---------|:--------------------|:---------------|:---------|:-----------------|
+| branch on less<br/>than zero likely | bltzl $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2); | 0x2 | `000001ss`<br/>`sss00010`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on greater than<br/>or equal to zero likely | bgezl $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2); | 0x3 | `000001ss`<br/>`sss00011`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on less than<br/>zero and link likely | bltzall $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2); | 0x12 | `000001ss`<br/>`sss10010`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| branch on greater than<br/>or equal to zero and link likely | bgezall $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2); | 0x13 | `000001ss`<br/>`sss10011`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ### Unconditional jumps
 
