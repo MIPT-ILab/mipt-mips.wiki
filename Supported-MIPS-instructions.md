@@ -102,7 +102,7 @@ _These branches operate as usual branches, but they don't provide any hint to BP
 * `lh`
 * `lw`
 * `lbu`
-* 'lhu`
+* `lhu`
 * `sb`
 * `sh`
 * `sw`
