@@ -38,6 +38,7 @@
 * [Functional memory model](Functional-memory-model)
 * [MIPS disassembler](MIPS-disassembler)
 * [Functional simulator](Functional-Simulator)
+* [List of supported instructons](Supported-MIPS-instructions)
 
 #### Clock-precise simulator internals
 
