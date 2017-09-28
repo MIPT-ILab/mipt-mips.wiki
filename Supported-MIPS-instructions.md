@@ -56,7 +56,7 @@ _These instructions does not cause actual traps now, they print a message to the
 * `teq`
 * `tne`
 
-### MIPS II likely branches
+### MIPS II likely branches [(#91)](https://github.com/MIPT-ILab/mipt-mips/issues/91)
 
 _These branches operate as usual branches, but they don't provide any hint to BPU_
 * `beql`
