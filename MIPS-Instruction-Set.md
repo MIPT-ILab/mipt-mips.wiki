@@ -2,7 +2,7 @@ _MIPS instructions are grouped by their semantics on this page._
 
 _If you want to get a list of instructions sorted by their opcodes, please check our [C++ code file](https://github.com/MIPT-ILab/mipt-mips/blob/master/simulator/mips/mips_instr.cpp)_
 
-_If you want to study instructions in alphabet order, you may want to check [MIPS IV reference](http://math-atlas.sourceforge.net/devel/assembly/mips-iv.pdf)_
+_If you want to see instructions in alphabet order, you may want to use [MIPS IV reference](http://math-atlas.sourceforge.net/devel/assembly/mips-iv.pdf)_
 
 ## Table of Contents ##
 
