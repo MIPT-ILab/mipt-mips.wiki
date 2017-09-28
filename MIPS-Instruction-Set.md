@@ -206,7 +206,6 @@ All R-type
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
 | trap on<br/>greater or equal | tge $s, $t | if (s >= t) throw | 0x30 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110000` |
 | trap on<br/>greater or equal<br/>unsigned | tgeu $s, $t | if (s >= t) throw | 0x31 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110001` |
-| trap on<br/>less than<br/>unsigned | tltu $s, $t | if (s < t) throw | 0x33 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110011` |
 | trap on less than | tlt $s, $t | if (s < t) throw | 0x32 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110010` |
 | trap on<br/>less than<br/>unsigned | tltu $s, $t | if (s < t) throw | 0x33 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110011` |
 | trap on equal | teq $s, $t | if (s == t) throw | 0x34 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110100` |
