@@ -1,27 +1,34 @@
+_MIPS instructions on this page are grouped by their semantics._
+
+_If you want to get a list of instructions sorted by their opcodes, please check our [C++ code file](https://github.com/MIPT-ILab/mipt-mips/blob/master/simulator/mips/mips_instr.cpp)_
+
+_If you want to study instructions in alphabet order, you may want to check [MIPS IV reference](http://math-atlas.sourceforge.net/devel/assembly/mips-iv.pdf)_
+
 ## Table of Contents ##
 
+- [Instruction format](#instruction-format)
 - [Arithmetics](#arithmetics)
-- - [Add/subtract](#addsubtract)
-- - [Multiplication/division](#multiplicationdivision)
-- - [Shifts](#shifts)
-- - [Multiplication/division](#multiplicationdivision)
-- - [Comparisons](#comparisons)
-- - [Logical operations](#logical-operations)
+  - [Add/subtract](#addsubtract)
+  - [Multiplication/division](#multiplicationdivision)
+  - [Shifts](#shifts)
+  - [Multiplication/division](#multiplicationdivision)
+  - [Comparisons](#comparisons)
+  - [Logical operations](#logical-operations)
 - [Control Flow](#control-flow)
-- - [Conditional branches](#conditional-branches)
-- - [Likely conditional branches](#likely-conditional-branches-mips-II)
-- - [Unconditional jumps](#unconditional-jumps)
-- - [Indirect jumps](#indirect-jumps)
-- - [Conditional moves](#conditional-moves-mips-iv)
+  - [Conditional branches](#conditional-branches)
+  - [Likely conditional branches](#likely-conditional-branches-mips-II)
+  - [Unconditional jumps](#unconditional-jumps)
+  - [Indirect jumps](#indirect-jumps)
+  - [Conditional moves](#conditional-moves-mips-iv)
 - [Memory](#memory)
-- - [Loads](#loads)
-- - [Stores](#stores)
-- - [Atomics](#atomics-mips-ii)
-- - [Prefetch](#prefetch-mips-iv)
-- - [Memory Order](#memory-order-mips-ii)
+  - [Loads](#loads)
+  - [Stores](#stores)
+  - [Atomics](#atomics-mips-ii)
+  - [Prefetch](#prefetch-mips-iv)
+  - [Memory Order](#memory-order-mips-ii)
 - [Operating system](#operating-system)
-- - [Special instructions](#special-instructions)
-- - [Conditional traps](#conditional-traps)
+  - [Special instructions](#special-instructions)
+  - [Conditional traps](#conditional-traps-mips-ii)
 
 ## Instruction format ##
 
@@ -45,9 +52,7 @@ Additionally, in tables below we may specify values explicitly:
   * `0|1` — plain bit values
   * `-` — ignored values
 
----
-
-## Register specificators ##
+### Register specificators ###
 
 Register specificators are addresses of registers. They provide numbers of registers have source data and where machine should write result of instruction. MIPS supports instructions with up to 3 registers. They are named:
 
@@ -60,9 +65,7 @@ Register specificators are addresses of registers. They provide numbers of regis
 
 Address of register consists of 5 bits, so there can be 32 usable logical registers on one core.
 
----
-
-## Types of format ##
+### Types of format ###
 
 MIPS supports 4 main types of instruction format: R, I, RI, and J.
 
