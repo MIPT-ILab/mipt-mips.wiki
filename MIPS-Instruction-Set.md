@@ -15,6 +15,11 @@ MIPS is a RISC processor, so every instruction has the same length — 32 bits (
 |Note: Even 26-bit field is called Address, it is never used for loads and stores! |
 |:--------------------------------------------------------------------------------:|
 
+Additionally, in tables below we may specify values explicitly:
+**Legend format**
+  * `0|1` — plain bit values
+  * `-` — ignored values
+
 ---
 
 ## Register specificators ##
@@ -43,13 +48,6 @@ MIPS supports 4 main types of instruction format: R, I, RI, and J.
 | I             | 2                           | 16 bits            | `EEEEEEss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
 | J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
 
----
-
-## Instructions Table ##
-
-**Legend format**
-  * `0|1` — plain bit values
-  * `-` — ignored values
 
 ## Add/subtract
 
