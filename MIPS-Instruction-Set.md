@@ -1,4 +1,4 @@
-_MIPS instructions on this page are grouped by their semantics._
+_MIPS instructions are grouped by their semantics on this page._
 
 _If you want to get a list of instructions sorted by their opcodes, please check our [C++ code file](https://github.com/MIPT-ILab/mipt-mips/blob/master/simulator/mips/mips_instr.cpp)_
 
