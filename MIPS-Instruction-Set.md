@@ -249,7 +249,7 @@ All R-type
 |:---------|:--------------------|:-------------------|:---------------|:----------------|
 | load linked word | pref H, C($s) | — | 0x33 | `110011ss`<br/>`sssHHHHH`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
-## Memory Model (MIPS II)
+## Memory Order (MIPS II)
 
 *R-type*
 
