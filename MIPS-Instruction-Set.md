@@ -1,7 +1,19 @@
 ## Table of Contents ##
 
-
-
+- [Arithmetics](#arithmetics)
+- - [Add/subtract](#addsubtract)
+- - [Multiplication/division](#multiplicationdivision)
+- - [Shifts](#shifts)
+- - [Multiplication/division](#multiplicationdivision)
+- - [Comparisons](#comparisons)
+- - [Logical operations](#logical-operations)
+- [Control Flow](#control-flow)
+- - [Conditional branches](#conditional-branches)
+- - [Likely conditional branches](#likely-conditional-branches-mips-II)
+- - [Unconditional jumps](#unconditional-jumps)
+- - [Indirect jumps](#indirect-jumps)
+- - [Conditional moves (MIPS IV)](#conditional-moves-mips-iv)
+- [Memory](#memory)
 
 ## Instruction format ##
 
