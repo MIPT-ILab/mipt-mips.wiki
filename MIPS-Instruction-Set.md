@@ -200,6 +200,31 @@ All I-type
 | store half | sh $t, C($s) | `*(uint16*)(s + C) = (t & 0xffff)` | 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | store word | sw $t, C($s) | `*(uint32*)(s + C) = t` | 0x2b | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
+## Conditional traps (MIPS II)
+
+All R-type
+
+| **Name** | **Syntax** | **C++ code** | **Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
+| trap on<br/>greater or equal | tge $s, $t | if (s >= t) throw | 0x30 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110000` |
+| trap on<br/>greater or equal<br/>unsigned | tgeu $s, $t | if (s >= t) throw | 0x31 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110001` |
+| trap on<br/>less than<br/>unsigned | tltu $s, $t | if (s < t) throw | 0x33 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110011` |
+| trap on less than | tlt $s, $t | if (s < t) throw | 0x32 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110010` |
+| trap on<br/>less than<br/>unsigned | tltu $s, $t | if (s < t) throw | 0x33 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110011` |
+| trap on equal | teq $s, $t | if (s == t) throw | 0x34 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110100` |
+| trap on not equal | tne $s, $t | if (s != t) throw | 0x36 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--110110` |
+
+All RI-type
+
+| **Name** | **Syntax** | **C++ code** | **REGIMM** | **Full format** |
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
+| trap on greater than<br/>or equal immediate unsigned | tgei $s, C | if (s >= C) throw | 0x8 | `000001ss`<br/>`sss01000`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| trap on greater than<br/>or equal immediate unsigned | tgeiu $s, C | if (s >= C) throw | 0x9 | `000001ss`<br/>`sss01001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| trap on less<br/>than immediate | tlti $s, C | if (s < C) throw | 0xA | `000001ss`<br/>`sss01010`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| trap on less<br/>than immediate unsigned | tltiu $s, C | if (s < C) throw | 0xB | `000001ss`<br/>`sss01011`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| trap on equal to immediate | teqi $s, C | if (s == C) throw | 0xC | `000001ss`<br/>`sss01100`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| trap on not equal to immediate | teqi $s, C | if (s != C) throw | 0xE | `000001ss`<br/>`sss01110`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
 ## Special instructions
 
 | **Name** | **Syntax** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
