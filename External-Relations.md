@@ -8,7 +8,7 @@ Many sources of information have been used to develop the course. We are gratefu
 
 ## Referencing Projects and Courses
 
-Our manuals are cited by some communites. We appreciate your attention and your feedback and proposals!
+Our manuals have been cited by some communites. We appreciate your attention, feedback, and proposals!
 * 🇸🇰 **[„Architektúra počítačových systémov“](http://www2.fiit.stuba.sk/~bernat/aps/)** course at Slovak University of Technology in Bratislava
 * 🇺🇦 **[Відкрита лабораторія електроніки „Lampa“](https://vk.com/kpi_lampa)** at Igor Sikorsky Kyiv Polytechnic Institute
 
