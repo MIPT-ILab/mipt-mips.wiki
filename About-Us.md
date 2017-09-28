@@ -2,22 +2,6 @@ This project is a part of [ILab](https://mipt-ilab.github.io/) activity at [Mosc
 
 The aim of the project is to teach the students the computer architecture through development of a microprocessor implementing the [MIPS](http://en.wikipedia.org/wiki/MIPS32) instruction set in both functional and performance simulators.
 
-### Acknowledgments
-
-Many sources of information have been used to develop the course. We are grateful to the authors of these courses:
-
- * *[Digital Computer Architecture (MAMAS)](http://webcourse.cs.technion.ac.il/234267)* at [Technion](http://www.technion.ac.il/en/).
- * *[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)* at [University of Washington](http://www.washington.edu/)
- * *[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch) at [coursera.org](http://www.coursera.org)* — one of the best online course on Computer Architecture.
-
-### Related projects
-
-**[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
-
-**[MIPT Scheme compiler](https://github.com/MIPT-ILab/mipt-scheme-compiler)** (2012 — 2014) is a [Scheme](https://en.wikipedia.org/wiki/Scheme_(programming_language)) compiler targeted to MIPS. The project was mentored by [Boris Shurygin](https://github.com/boris-shurygin) and [Robert Khasanov](https://github.com/robkh).
-
-**[Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT)** (2015 — now) by Alexander Titov which has many connections to our Computer Architecture course.
-
 ### Brief project history
 
  * **2012:** Alexander and [Pavel](https://github.com/pavelkryukov) replaced MDSP project with new project "uArchSim". More common MIPS became target ISA instead of complicated MDSP, focus was moved from simulation to computer architecture theory.
@@ -53,6 +37,8 @@ MIPS is a registered trademark of Imagination Technologies.
 Other names and brands may be claimed as the property of others.
 
 ### Thanks
+
+Many sources of information have been used to develop the course. The most inspiring courses are listed on our [External Relations page](External-Relations)
 
 We're very pleased to thank everybody who worked together with us on this and related projects as a mentor:
 
