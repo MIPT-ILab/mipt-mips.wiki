@@ -51,7 +51,7 @@ MIPS supports 4 main types of instruction format: R, I, RI, and J.
   * `0|1` — plain bit values
   * `-` — ignored values
 
-### Add/subtract
+## Add/subtract
 
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
@@ -62,7 +62,7 @@ MIPS supports 4 main types of instruction format: R, I, RI, and J.
 | add immediate | addi $t, $s, C | t = s + C | I | 0x8 | `001000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | add immediate unsigned | addiu $t, $s, C | t = s + C | I | 0x9 | `001001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
-### Multiplication/division
+## Multiplication/division
 
 All R-type
 
@@ -77,7 +77,7 @@ All R-type
 | move from LO | mflo $d | d = LO | 0x12 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010010` |
 | move to LO | mtlo $s | LO = s |  0x13 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010011` |
 
-### Shifts
+## Shifts
 All R-type
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
@@ -89,7 +89,7 @@ All R-type
 | shift right logical | srlv $d, $t, $s | d = t >> s |  0x6 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000110` |
 | shift right arithmetic | srav $d, $t, $s | d = (int32)t >> s | 0x7 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000111` |
 
-### Comparisons
+## Comparisons
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | set on less than | slt $d, $t, $s | d = (s < t) | R | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
@@ -97,7 +97,7 @@ All R-type
 | set on<br/>less than<br/>immediate | slti $s, $t, C | t = (s < C) | I | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | set on<br/>less than<br/>immediate unsigned | sltiu $s, $t, C | t = (s < C) | I | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
-### Logical operations
+## Logical operations
 | **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
 | and | and $d, $t, $s | d = s & t | R | 0x24 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100100` |
@@ -109,7 +109,7 @@ All R-type
 | xor with immediate | xori $s, $t, C | t = s ^ C |  I | 0xE | `001110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load upper immediate | lui $t, C | t = C << 16 | I | 0xF | `001111--`<br/>`---ttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
-### Conditional branches
+## Conditional branches
 
 All I-type
 
@@ -129,7 +129,7 @@ All RI-type
 | branch on less than<br/>zero and link | bltzal $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2); | 0x10 | `000001ss`<br/>`sss10000`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | branch on greater than<br/>or equal to zero and link | bgezal $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2); | 0x11 | `000001ss`<br/>`sss10001`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
-### Likely conditional branches (MIPS II)
+## Likely conditional branches (MIPS II)
 
 _These branches may be assumed as taken by branch prediction unit_
 
@@ -151,7 +151,7 @@ All RI-type
 | branch on less than<br/>zero and link likely | bltzall $s, C | PC += 4;<br/> if (s < 0)<br/> PC += (C << 2); | 0x12 | `000001ss`<br/>`sss10010`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | branch on greater than<br/>or equal to zero and link likely | bgezall $s, C | PC += 4;<br/> if (s >= 0)<br/> PC += (C << 2); | 0x13 | `000001ss`<br/>`sss10011`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
-### Unconditional jumps
+## Unconditional jumps
 
 All J-type
 
@@ -160,7 +160,7 @@ All J-type
 | jump | j A | | PC = (PC & 0xf0000000) l (A << 2) | 0x2 | `000010AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
 | jump and link | jal A | ra = PC + 4 | PC = (PC & 0xf0000000) l (A << 2) | 0x3 | `000011AA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` |
 
-### Indirect jumps
+## Indirect jumps
 
 All R-type
 
@@ -169,7 +169,7 @@ All R-type
 | jump register | jr $s | | PC = s | 0x8 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--001000` |
 | jump register and link | jalr $s, $d | d = PC + 4 | PC = s | 0x9 | `000000ss`<br/>`sss-----`<br/>`ddddd---`<br/>`--001001` |
 
-### Conditional moves (MIPS IV)
+## Conditional moves (MIPS IV)
 
 All R-type
 
@@ -178,8 +178,7 @@ All R-type
 | move if zero | movz $d, $t, $s | if (t == 0) d = s | 0xA | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--001010` |
 | move if not zero | movn $d, $t, $s | if (t != 0) d = s | 0xB | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--001011` |
 
-
-### Loads
+## Loads
 
 All I-type
 
@@ -191,7 +190,7 @@ All I-type
 | load byte unsigned | lbu $t, C($s) | `t = *(uint8*)(s + C)` | 0x24 | `100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load half word unsigned | lhu $t, C($s) | `t = *(uint16*)(s + C)` | 0x25 | `100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
-### Stores
+## Stores
 
 All I-type
 
@@ -201,7 +200,7 @@ All I-type
 | store half | sh $t, C($s) | `*(uint16*)(s + C) = (t & 0xffff)` | 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | store word | sw $t, C($s) | `*(uint32*)(s + C) = t` | 0x2b | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
-### Special instructions
+## Special instructions
 
 | **Name** | **Syntax** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
 |:---------|:--------------------|:---------------|:---------|:-----------------|:----------------|
