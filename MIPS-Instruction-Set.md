@@ -1,3 +1,8 @@
+## Table of Contents ##
+
+
+
+
 ## Instruction format ##
 
 MIPS is a RISC processor, so every instruction has the same length — 32 bits (4 bytes). These bits have different meanings according to their displacement. They can be combined in following groups:
@@ -184,30 +189,60 @@ All R-type
 ----
 # Memory
 
-## Loads
+**All I-type unless noted otherwise**
 
-All I-type
+## Loads
 
 | **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|
 | load byte | lb $t, C($s) | `t = *(int8*)(s + C)`| 0x20 | `100000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load half word | lh $t, C($s) | `t = *(int16*)(s + C)` | 0x21 | `100001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load word left | lwl $t, C($s) | — | 0x22 | `100010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load word | lw $t, C($s) | `t = *(int32*)(s + C)` | 0x23 | `100011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load byte unsigned | lbu $t, C($s) | `t = *(uint8*)(s + C)` | 0x24 | `100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load half word unsigned | lhu $t, C($s) | `t = *(uint16*)(s + C)` | 0x25 | `100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load word right | lwl $t, C($s) | — | 0x26 | `100010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ## Stores
-
-All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------------|:----------------|
 | store byte | sb $t, C($s) | `*(uint8*)(s + C) = (t & 0xff)` | 0x28 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | store half | sh $t, C($s) | `*(uint16*)(s + C) = (t & 0xffff)` | 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| store word | sw $t, C($s) | `*(uint32*)(s + C) = t` | 0x2b | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store word left | swl $t, C($s) | — | 0x2A | `101010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store word | sw $t, C($s) | `*(uint32*)(s + C) = t` | 0x2B | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store word right | swr $t, C($s) | — | 0x2E | `101110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
+## Atomics (MIPS II)
+
+| **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------------|:----------------|
+| load linked word | ll $t, C($s) | — | 0x30 | `110000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store conditional | sc $t, C($s) | — | 0x38 | `111000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
+## Prefetch (MIPS IV)
+
+| **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------------|:----------------|
+| load linked word | pref H, C($s) | — | 0x33 | `110011ss`<br/>`sssHHHHH`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+
+## Memory Model (MIPS II)
+
+*R-type*
+
+| **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------------|:----------------|
+| syncronization barrier | sync | — | 0xF | `000000--`<br/>`--------`<br/>`-----000`<br/>`00001111` |
 
 ----
 # Operating system
+
+## Special instructions
+
+| **Name** | **Syntax** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
+|:---------|:--------------------|:---------------|:---------|:-----------------|:----------------|
+| system call | syscall | PC += 4 | R | 0xC | `000000--`<br/>`--------`<br/>`--------`<br/>`--001100` |
+| breakpoint | break | PC += 4 | R | 0xD | `000000--`<br/>`--------`<br/>`--------`<br/>`--001101` |
 
 ## Conditional traps (MIPS II)
 
@@ -232,10 +267,3 @@ All RI-type
 | trap on less<br/>than immediate unsigned | tltiu $s, C | if (s < C) throw | 0xB | `000001ss`<br/>`sss01011`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | trap on equal to immediate | teqi $s, C | if (s == C) throw | 0xC | `000001ss`<br/>`sss01100`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | trap on not equal to immediate | teqi $s, C | if (s != C) throw | 0xE | `000001ss`<br/>`sss01110`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-
-## Special instructions
-
-| **Name** | **Syntax** | **PC advance** | **T** | **Opcode/Funct** | **Full format** |
-|:---------|:--------------------|:---------------|:---------|:-----------------|:----------------|
-| system call | syscall | PC += 4 | R | 0xC | `000000--`<br/>`--------`<br/>`--------`<br/>`--001100` |
-| breakpoint | break | PC += 4 | R | 0xD | `000000--`<br/>`--------`<br/>`--------`<br/>`--001101` |
