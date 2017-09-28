@@ -6,7 +6,7 @@ Many sources of information have been used to develop the course. We are gratefu
  * *[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)* at [University of Washington](http://www.washington.edu/)
  * *[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch) at [coursera.org](http://www.coursera.org)* — one of the best online course on Computer Architecture.
 
-## Related projects
+## Related MIPT-ILab projects
 
 **[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
 
