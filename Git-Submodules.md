@@ -41,6 +41,25 @@ git submodule update --remote
 ``` 
 Git will go into your submodules and fetch and update for you.
 
+## Working on a Submodule
+It’s quite likely that if you’re using submodules, you’re doing so because you really want to work on the code in the submodule at the same time as you’re working on the code in the main project.
+So now let’s go through an example of making changes to the submodule at the same time as the main project and committing and publishing those changes at the same time. You should: 
+```git
+git submodule update --remote --merge
+```
+If we go into the main directory, we have the new changes already merged into our local branch.
+
+
+## Publishing Submodule Changes
+Now we have some changes in our submodule directory. Some of these were brought in from upstream by our updates and others were made locally and aren’t available to anyone else yet as we haven’t pushed them yet. You should:
+```git
+git push --recurse-submodules=on-demand
+```
+or cd to the path and use
+```git
+git push
+```
+
 ### Further reading
 * [ GitHub manual: Working with submodules](https://github.com/blog/2104-working-with-submodules)
 * [Pro Git: Git Tools - Git Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
