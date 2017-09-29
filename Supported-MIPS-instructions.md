@@ -48,7 +48,7 @@ We begin with a list of **unsupported** instructions as it may be more important
 
 ### MIPS II conditional traps [(#130)](https://github.com/MIPT-ILab/mipt-mips/issues/130)
 
-_These instructions does not cause actual traps now, they print a message to the screen_
+_These instructions don't cause actual traps now, they print a message to the screen_
 * `tge`
 * `tgeu`
 * `tlt`
