@@ -44,6 +44,37 @@ We begin with a list of **unsupported** instructions as it may be more important
 * `syscall`
 * `break`
 
+### Double word instructions
+
+* `dadd`
+* `daddi`
+* `daddiu`
+* `daddu`
+* `ddiv`
+* `ddivu`
+* `dmult`
+* `dmultu`
+* `dsll`
+* `dsllv`
+* `dsll32`
+* `dsra`
+* `dsra32`
+* `dsrav`
+* `dsrl`
+* `dsrl32`
+* `dsrlv`
+* `dsub`
+* `dsubu`
+* `ld`
+* `ldl`
+* `ldr`
+* `lld`
+* `lwu`
+* `scd`
+* `sd`
+* `sdl`
+* `sdr`
+
 ## Partially supported instructions
 
 ### MIPS II conditional traps [(#130)](https://github.com/MIPT-ILab/mipt-mips/issues/130)
