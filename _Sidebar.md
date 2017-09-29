@@ -32,4 +32,3 @@
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
      * [External Relations](External-Relations)
-     * [Future Plans](Future-Plans)
