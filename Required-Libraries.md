@@ -4,7 +4,7 @@
 |Note: It was verified on `Ubuntu 12.04.1 LTS (GNU/Linux 2.6.32-042stab084.26 x86_64)`.|
 |:------:|
 
-|Note: It works for Windows-Ubuntu as well`.|
+|Note: It works for Windows-Ubuntu as well.|
 |:------:|
 ```bash
 apt-get install libelf-dev
