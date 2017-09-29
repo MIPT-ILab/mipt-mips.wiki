@@ -19,6 +19,23 @@ _For the full simulator changelist, please check [our releases page](https://git
 * **2016:** Performance model, standalone cache simulator
 * **2017:** Branch prediction
 
+### Roadmap
+
+The nearest objective is to create performance model of classical 5-stage MIPS CPU using most of the features described by Hennessy and Patterson:
+
+* Data and Instruction caches
+* Data bypassing and non-unified pipelines
+* Interrupts and system calls
+
+Then, possible main directions are:
+
+* Forking project to create model of out-of-order superscalar MIPS, like R10000.
+* Align model with [MIPSfpga](https://github.com/MIPSfpga).
+* Verilog model of 5-stage MIPS CPU aligned with performance model.
+* Multicore/Multithread modeling support with cache coherence models.
+* Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, and ARM.
+* Integration with existing simulation environments.
+
 ### Current mentors
 
 | [Pavel Kryukov](https://github.com/pavelkryukov) | [Igor Smirnov](https://github.com/igorsmir-ilab) |
