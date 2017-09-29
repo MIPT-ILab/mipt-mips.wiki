@@ -40,3 +40,7 @@ There is an easier way to do this as well, if you prefer to not manually `fetch`
 git submodule update --remote
 ``` 
 Git will go into your submodules and fetch and update for you.
+
+### Further reading
+* [ GitHub manual: Working with submodules](https://github.com/blog/2104-working-with-submodules)
+* [Pro Git: Git Tools - Git Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
