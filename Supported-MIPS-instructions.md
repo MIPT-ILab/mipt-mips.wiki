@@ -1,6 +1,6 @@
 Unfortunately, MIPT-MIPS supports reduced subset of [MIPS instructions](MIPS-Instruction-Set) at the moment.
 
-We will start a list of **unsupported** instructions as it may be more important. If instruction is not listed as supported or unsupported, it is not supported.
+We begin with a list of **unsupported** instructions as it may be more important. If instruction is not listed as supported or unsupported, it is not supported.
 
 ## Unsupported Instructions
 
