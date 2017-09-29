@@ -21,6 +21,10 @@ We begin with a list of **unsupported** instructions as it may be more important
 * `bgez`
 * `bltzal`
 * `bgezal`
+* `bltzl`
+* `bgezl`
+* `bltzall`
+* `bgezall`
 
 ### Unaligned memory access [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
 
