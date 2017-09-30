@@ -7,13 +7,16 @@ _If you want to see instructions in alphabet order, you may want to use [MIPS IV
 ## Table of Contents ##
 
 - [Instruction format](#instruction-format)
-- [Arithmetics](#arithmetics)
+- [ALU](#alu)
   - [Add/subtract](#addsubtract)
+  - [Add immediate](#addimmediate)
   - [Multiplication/division](#multiplicationdivision)
   - [Shifts](#shifts)
   - [Multiplication/division](#multiplicationdivision)
   - [Comparisons](#comparisons)
+  - [Comparisons with immediate](#comparisons-with-immediate) 
   - [Logical operations](#logical-operations)
+  - [Logical operations with immediate](#logical-operations-with-immediate)
 - [Control Flow](#control-flow)
   - [Conditional branches](#conditional-branches)
   - [Likely conditional branches](#likely-conditional-branches-mips-II)
@@ -77,18 +80,27 @@ MIPS supports 4 main types of instruction format: R, I, RI, and J.
 | J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
 
 ----
-# Arithmetics
+# ALU
 
 ## Add/subtract
 
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
+All R-type
+
+| **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| add | add $d, $s, $t | d = t + s | R | 0x20 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100000` |
-| add unsigned | addu $d, $s, $t | d = t + s | R | 0x21 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100001` |
-| substract | sub $d, $s, $t | d = t - s | R | 0x22 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100010` |
-| substract unsigned | subu $d, $s, $t | d = t - s | R | 0x23 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100011` |
-| add immediate | addi $t, $s, C | t = s + C | I | 0x8 | `001000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| add immediate unsigned | addiu $t, $s, C | t = s + C | I | 0x9 | `001001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| add | add $d, $s, $t | d = t + s | 0x20 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100000` |
+| add unsigned | addu $d, $s, $t | d = t + s | 0x21 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100001` |
+| substract | sub $d, $s, $t | d = t - s | 0x22 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100010` |
+| substract unsigned | subu $d, $s, $t | d = t - s | 0x23 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100011` |
+
+## Add immediate
+
+All I-type
+
+| **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| add immediate | addi $t, $s, C | t = s + C | 0x8 | `001000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| add immediate unsigned | addiu $t, $s, C | t = s + C | 0x9 | `001001ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ## Multiplication/division
 
@@ -118,24 +130,44 @@ All R-type
 | shift right arithmetic | srav $d, $t, $s | d = (int32)t >> s | 0x7 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000111` |
 
 ## Comparisons
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
+
+All R-type
+
+| **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| set on less than | slt $d, $t, $s | d = (s < t) | R | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
-| set on<br/>less than<br/>unsigned | sltu $d, $t, $s | d = (s < t) | R | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
-| set on<br/>less than<br/>immediate | slti $s, $t, C | t = (s < C) | I | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| set on<br/>less than<br/>immediate unsigned | sltiu $s, $t, C | t = (s < C) | I | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| set on less than | slt $d, $t, $s | d = (s < t) | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
+| set on<br/>less than<br/>unsigned | sltu $d, $t, $s | d = (s < t) | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
+
+## Comparisons with immediate
+
+All I-type
+
+| **Name** | **Syntax** | **C code** | **Opcode/<br/>Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| set on<br/>less than<br/>immediate | slti $s, $t, C | t = (s < C) | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| set on<br/>less than<br/>immediate unsigned | sltiu $s, $t, C | t = (s < C) | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ## Logical operations
-| **Name** | **Syntax** | **C code** | **T** | **Opcode/<br/>Funct** | **Full format** |
+
+All R-type
+
+| **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
-| and | and $d, $t, $s | d = s & t | R | 0x24 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100100` |
-| or | or $d, $t, $s | d = s l t | R | 0x25 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101` |
-| xor | xor $d, $t, $s | d = s ^ t | R | 0x26 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100110` |
-| nor | nor $d, $t, $s | d = ~ (s l t) | R | 0x27 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100111` |
-| and with immediate | andi $s, $t, C | t = s & C | I | 0xC | `001100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| or with immediate | ori $s, $t, C | t = s l C | I | 0xD | `001101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| xor with immediate | xori $s, $t, C | t = s ^ C |  I | 0xE | `001110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load upper immediate | lui $t, C | t = C << 16 | I | 0xF | `001111--`<br/>`---ttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| and | and $d, $t, $s | d = s & t | 0x24 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100100` |
+| or | or $d, $t, $s | d = s l t | 0x25 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101` |
+| xor | xor $d, $t, $s | d = s ^ t | 0x26 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100110` |
+| nor | nor $d, $t, $s | d = ~ (s l t) | 0x27 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100111` |
+
+## Logical operations with immediate
+
+All I-type
+
+| **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
+|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| and with immediate | andi $s, $t, C | t = s & C | 0xC | `001100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| or with immediate | ori $s, $t, C | t = s l C | 0xD | `001101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| xor with immediate | xori $s, $t, C | t = s ^ C | 0xE | `001110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load upper immediate | lui $t, C | t = C << 16 | 0xF | `001111--`<br/>`---ttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ----
 # Control Flow
