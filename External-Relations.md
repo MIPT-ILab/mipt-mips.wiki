@@ -16,6 +16,8 @@ Our manuals have been cited by some communites. We appreciate your attention, fe
 
 * **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of Imagination University Programme visited MIPT-ILab in September 2017. _TBD_
 
+## Bugs reported
+
 ## Related MIPT-ILab projects
 
 * **[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
