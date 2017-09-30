@@ -255,9 +255,9 @@ All R-type
 |:---------|:--------------------|:-------------------|:---------------|:----------------|
 | store byte | sb $t, C($s) | `*(uint8*)(s + C) = (t & 0xff)` | 0x28 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | store half | sh $t, C($s) | `*(uint16*)(s + C) = (t & 0xffff)` | 0x29 | `101000ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| store word left | swl $t, C($s) | — | 0x2A | `101010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store word<br/>left | swl $t, C($s) | — | 0x2A | `101010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | store word | sw $t, C($s) | `*(uint32*)(s + C) = t` | 0x2B | `101011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| store word right | swr $t, C($s) | — | 0x2E | `101110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| store word<br/>right | swr $t, C($s) | — | 0x2E | `101110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ## Atomics (MIPS II)
 
