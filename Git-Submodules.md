@@ -55,8 +55,24 @@ Now we have some changes in our submodule directory. Some of these were brought 
 ```git
 git push --recurse-submodules=on-demand
 ```
-or cd to the path and use
+or `cd`to the path and use
 ```git
+git push
+```
+### GNU Binutils/GoogleTest version update
+Often your submodule needs to be upgraded to a new release version. It is very simple to do this. 
+We'll look at an example of the `binutils` update. With the `googletest` and the rest of the submodules, everything is absolutely the same.
+At first, you should `cd` to the path and use
+```git
+cd binutils/
+git log
+git checkout <commit>
+```
+Yot use `git log` to find needed commit. After it, you should `commit`changes:
+```git
+cd ..
+git add binutils/
+git commit -m "<message>"
 git push
 ```
 
