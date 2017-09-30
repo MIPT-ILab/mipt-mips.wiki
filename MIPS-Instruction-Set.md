@@ -48,7 +48,6 @@ MIPS is a RISC processor, so every instruction has the same length — 32 bits (
 |:--------------------------------------------------------------------------------:|
 
 Additionally, in tables below we may specify values explicitly:
-**Legend format**
   * `0|1` — plain bit values
   * `-` — ignored values
 
