@@ -9,14 +9,11 @@ _If you want to see instructions in alphabet order, you may want to use [MIPS IV
 - [Instruction format](#instruction-format)
 - [ALU](#alu)
   - [Add/subtract](#addsubtract)
-  - [Add immediate](#addimmediate)
   - [Multiplication/division](#multiplicationdivision)
   - [Shifts](#shifts)
   - [Multiplication/division](#multiplicationdivision)
   - [Comparisons](#comparisons)
-  - [Comparisons with immediate](#comparisons-with-immediate) 
   - [Logical operations](#logical-operations)
-  - [Logical operations with immediate](#logical-operations-with-immediate)
 - [Control Flow](#control-flow)
   - [Conditional branches](#conditional-branches)
   - [Likely conditional branches](#likely-conditional-branches-mips-II)
@@ -93,8 +90,6 @@ All R-type
 | substract | sub $d, $s, $t | d = t - s | 0x22 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100010` |
 | substract unsigned | subu $d, $s, $t | d = t - s | 0x23 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100011` |
 
-## Add immediate
-
 All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
@@ -138,8 +133,6 @@ All R-type
 | set on less than | slt $d, $t, $s | d = (s < t) | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
 | set on<br/>less than<br/>unsigned | sltu $d, $t, $s | d = (s < t) | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
 
-## Comparisons with immediate
-
 All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
@@ -157,8 +150,6 @@ All R-type
 | or | or $d, $t, $s | d = s l t | 0x25 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101` |
 | xor | xor $d, $t, $s | d = s ^ t | 0x26 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100110` |
 | nor | nor $d, $t, $s | d = ~ (s l t) | 0x27 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100111` |
-
-## Logical operations with immediate
 
 All I-type
 
