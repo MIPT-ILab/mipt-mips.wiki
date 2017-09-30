@@ -134,7 +134,7 @@ All R-type
 All R-type
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
 | set on less than | slt $d, $t, $s | d = (s < t) | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
 | set on<br/>less than<br/>unsigned | sltu $d, $t, $s | d = (s < t) | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
 
@@ -142,8 +142,8 @@ All R-type
 
 All I-type
 
-| **Name** | **Syntax** | **C code** | **Opcode/<br/>Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+| **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
 | set on<br/>less than<br/>immediate | slti $s, $t, C | t = (s < C) | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | set on<br/>less than<br/>immediate unsigned | sltiu $s, $t, C | t = (s < C) | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
@@ -152,7 +152,7 @@ All I-type
 All R-type
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
 | and | and $d, $t, $s | d = s & t | 0x24 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100100` |
 | or | or $d, $t, $s | d = s l t | 0x25 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100101` |
 | xor | xor $d, $t, $s | d = s ^ t | 0x26 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100110` |
@@ -163,7 +163,7 @@ All R-type
 All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
-|:---------|:--------------------|:-------------------|:---------|:-----------------|:----------------|
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
 | and with immediate | andi $s, $t, C | t = s & C | 0xC | `001100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | or with immediate | ori $s, $t, C | t = s l C | 0xD | `001101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | xor with immediate | xori $s, $t, C | t = s ^ C | 0xE | `001110ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
