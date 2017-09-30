@@ -279,7 +279,7 @@ All R-type
 
 | **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:---------------|:----------------|
-| load linked word | pref H, C($s) | — | 0x33 | `110011ss`<br/>`sssHHHHH`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| prefetch | pref H, C($s) | — | 0x33 | `110011ss`<br/>`sssHHHHH`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ## Memory Order (MIPS II)
 
