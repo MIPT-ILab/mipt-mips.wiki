@@ -39,7 +39,7 @@ Touches the existing BP entry in cache or creates a new one if it is not present
 The implementation of described interface is very straight-forward. We just create and serve the cache holding BP entries, passing all the requests to corresponding entries (thus the real logic of operation is comprised within BP entries, not the BP class itself). In hardware BPU has it's own independent cache (BTB) for storing data, but in simulator we are free to reuse existing generic `CacheTagArray` implementation:
 ```cpp
 template<typename T>
-class BP final: public BaseBP
+class BP : public BaseBP
 {
     std::vector<std::vector<T>> data;
     CacheTagArray tags;
