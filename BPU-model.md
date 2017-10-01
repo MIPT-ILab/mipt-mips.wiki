@@ -19,6 +19,9 @@ class BaseBP
 }
 ```
 
+* The first two methods are called by **fetch** stage, whenever it checks whether the next instruction is a branch to be taken. It uses `get_target()` to determine the IP to be fetched next cycle, and `is_taken` to store BPU prediction so that later **memory** stage could check if misprediction took place.
+* As mentioned, on **memory** stage the BPU prediction is compared with condition calculated by ALU and in case of misprediction, updates BPU information by calling `update` method.
+
 ### `bool is_taken( Addr PC)` ###
 Lookups the BP and if an entry holds info about requested IP, retrieves that info from it. Otherwise we have nothing else but return `false` (if we return `true`, we won't be able to return the target as well).
 
@@ -50,75 +53,33 @@ class BPFactory {
                      uint32 branch_ip_size_in_bits = 32);
 ```
 
+## Tuning in command line
+
+_Please, describe configuration variables here_
+
 ## Predictor types ##
+
+All of implemented predictors store IP's (instruction pointers) of branches (both conditional & unconditional) to be able to retrieve address of next instruction without decoding the current one. Thus the basic class `BP` implements common **BTB** (branch target buffer, practically the cache keeping IP's), encapsulating all the differences of implementation of specific predictor inside `BPentry`.
 
 ### Static predictor
 
+_Please, describe the behavior here_
+
 ### "Smart" static predictor
+
+_Please, describe the behavior here_
 
 ### Dynamic predictor
 
+_Please, describe the behavior here_
+
 ### Saturating predictor
 
-| **Any** of above predictors have to remember the IP's (instruction pointers) of branches (both conditional & unconditional) to be able to retrieve address of next instruction without decoding the current one. |
-|:---------------------------------------------------------------------------------------------------:|
-
-Thus the basic class `BP` implements common **BTB** (branch target buffer, practically the cache keeping IP's), encapsulating all the differences of implementation of specific predictor inside `BPentry`.
+_Please, describe the behavior here. You may add a picture from the slides._
 
 
 
 
-* The first two methods are called by **fetch** stage, whenever it checks whether the next instruction is a branch to be taken. It uses `get_target()` to determine the IP to be fetched next cycle, and `is_taken` to store BPU prediction so that later **memory** stage could check if misprediction took place.
-* As mentioned, on **memory** stage the BPU prediction is compared with condition calculated by ALU and in case of misprediction, updates BPU information by calling `update` method.
 
 
 
-### BP entry implementation ###
-
-The BP entries do actually contain the main predictor's logic. Though as far as all preliminary actions are alresy taken by `BP` class, the code is very simple:
-
-```cpp
-class BPEntry
-{
-protected:
-    Addr _target = NO_VAL32;
-
-public:
-    Addr getTarget() const { return _target; }
-    void reset( Addr PC = NO_VAL32) { _target = PC; }
-};
-```
-The entry stores the target and should provide following methods, as described above:
-
-* bool is_taken( PC)
-* void update( bool is_taken, Addr target)
-
-For example, for static backward-jumps predictor, we should return `TAKEN` only on backward jumps and update target to keep it valid:
-
-```cpp
-class BPEntryStatic : public BPEntry
-{
-public:
-    void update( bool is_taken, Addr target) {if (is_taken) _target = target; }
-};
-
-
-class BPEntryBackwardJumps final : public BPEntryStatic
-{
-public:
-    /* prediction */
-    bool is_taken( Addr PC) const { return _target < PC ; }
-};
-```
-
-Please, look at bpu/bpentry.h to see how different types of basic predictors are implemented. Pay attention to how different types of predictors form hierarchy, and try to reuse the existing functionality in the same way when implementing the new types of predictors.
-
-## Next steps ##
-What might be done to improve current state of affairs:
-
-* Split code into .h/.cpp
-* Implement new types of predictors
-* Study the perfomance gained from using different types of predictors (see next point as well)
-* Current set of traces does not reflect the BPU influence on IPC. Try to find/generate/compile (the latter is a hard one since some instructions might not be implemented in simulator yet) representative traces to evaluate perfomance gains
-* Switch to ports instead of fucntion calls (it's likely to be within more global changes than just BPU)
-* Think over how to make current code more consize and clear (the possible problems are: 1) superfluous verboseness of `BP/BPFactory` pair; 2) tangled implemention of connection between target and state inside predictor)
