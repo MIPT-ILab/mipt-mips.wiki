@@ -66,21 +66,74 @@ _Please, describe configuration variables here_
 All of implemented predictors store IP's (instruction pointers) of branches (both conditional & unconditional) to be able to retrieve address of next instruction without decoding the current one. Thus the basic class `BP` implements common **BTB** (branch target buffer, practically the cache keeping IP's), encapsulating all the differences of implementation of specific predictor inside `BPentry`.
 
 ### Static predictor
+Static predictor simply predicts that jump will always be taken:
 
-_Please, describe the behavior here_
+```cpp
+class BPEntryAlwaysTaken final : public BPEntryStatic
+{
+public:
+    bool is_taken( Addr /* unused */) const { return true; }
+};
+```
+You may wonder, why static prediction actually works? The answer is simple. For example, **loops** are usually created via backward jumps, like
+```asm
+li   $t0, 10         # t0 is a constant 10
+li   $t1, 0          # t1 is our counter (i)
+loop:
+beq  $t1, $t0, end   # if t1 == 10 wear done
+addi $t1, $t1, 1     # add 1 to t1
+   ... # loop body
+j loop               # jump back to the top
+end:
+```
+
+In given example **fetch** stage after fetching `j loop` instruction does not know which instrcution to fetch next. However, when we enable static predictor, it predicts that jump will be taken and will also provide next IP (IP of `loop` label). And next cycle the right `beq  $t1, $t0, end` instruction will be fetched.
 
 ### "Smart" static predictor
+Above example also illustrates the flaw of plain static predictor: each time the `beq  $t1, $t0, end` instruction is fetched, the predictor will wrongly tell that the branch will be taken and thus the pipeline will be flushed each time the loop is executed.
 
-_Please, describe the behavior here_
+The simple solution is to presume that backward branches will be taken and that forward branches will not:
+```cpp
+class BPEntryBackwardJumps final : public BPEntryStatic
+{
+public:
+    /* prediction */
+    bool is_taken( Addr PC) const { return _target < PC ; }
+};
+```
+You may easily see that in the given loop example the "smart" static preictor would usually predict right direction. 
+
+Static prediction is the simplest branch prediction technique because it does not rely on information about the dynamic history of code executing. Instead it predicts the outcome of a branch based solely on the branch instruction.
 
 ### Dynamic predictor
 
-_Please, describe the behavior here_
+When code structure is more complicated (e.g. nested `if-then-else` blocks within loops), the static predictor makes too many mistakes. The more intelligent solution is to gather and keep statistics at run-time. The simplest variant is to remember the last outcome of the branch, and presume that next time the direction would be the same:
+
+```cpp
+private:
+    enum class State
+    {
+        NT = 0,
+        T = 1
+    };
+
+public:
+    bool is_taken( Addr /* unused */) const { return state == State::T; }
+    void update( bool is_taken, Addr target)
+    {
+        if ( is_taken && _target != target) {
+            /* if the address has somehow changed, we should update it appropriately */
+            reset();
+            update_target(target);
+        }
+
+        state = static_cast<State>( is_taken);
+    }
+```
 
 ### Saturating predictor
 
 _Please, describe the behavior here. You may add a picture from the slides._
-
 
 
 
