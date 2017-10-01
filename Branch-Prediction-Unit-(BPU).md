@@ -1,6 +1,6 @@
 ## General description ##
 
-The Branch Prediction Unit is a digital circuit that tries to guess which way a branch (e.g. an if-then-else structure) will go before this is known for sure, thus usually enabling the **fetch** unit to continue fetching instructions without stalling the pipeline.
+The Branch Prediction Unit is a digital circuit that tries to guess which way a branch (e.g. an if-then-else structure) will go before this is known for sure, thus enabling the **fetch** unit to continue fetching instructions without stalling the pipeline.
 
 For more detailed description please refer to the [lectures](https://github.com/MIPT-ILab/ca-lectures/blob/master/2016/Lecture_05__18_Mar__Branch_Prediction__Eng_text__No_audio.pptx).
 
@@ -9,12 +9,12 @@ The operation of this unit is simulated inside `BP` class.
 
 ### Examples ###
 The idea is to start with a very simple model, developing it into more mature one.
-The examples are:
+The simplest examples are:
 * Static predictor (tells that branch is always taken)
-* 'Smart' static predictor (backward branches are always taken, while forward ones are never taken)
-* Dynamic predictor (keep statisctics and remember last variant)
-* Saturating predictor (the same as previous, but keeping level of confidence)
-* Countless more complicated ones
+* "Smart" static predictor (backward branches are always taken, while forward ones are never taken)
+* Dynamic predictor (keep statistics and remember last variant)
+* Saturating predictor (the same as previous, but also keeps level of confidence)
+* A lof of more complicated ones
 
 | **Any** of above predictors have to remember the IP's (instruction pointers) of branches (both conditional & unconditional) to be able to retrieve address of next instruction without decoding the current one. |
 |:---------------------------------------------------------------------------------------------------:|
@@ -34,7 +34,7 @@ class BaseBP
                          Addr target) = 0;
 }
 ```
-* The first to methods are called by **fetch** stage, whenever it checks whether the next instruction is a branch to be taken. It uses `get_target()` to determine the instruction to be fetched next cycle, and `is_taken` to store BPU prediction so that futher **memory** stage could check if misprediction took place.
+* The first two methods are called by **fetch** stage, whenever it checks whether the next instruction is a branch to be taken. It uses `get_target()` to determine the IP to be fetched next cycle, and `is_taken` to store BPU prediction so that later **memory** stage could check if misprediction took place.
 * As mentioned, on **memory** stage the BPU prediction is compared with condition calculated by ALU and in case of misprediction, updates BPU information by calling `update` method.
 
 ### BP implementation ###
@@ -63,7 +63,7 @@ public:
     ...
 }
 ``` 
-The `data` array actually stores data (BP entries).
+Here `data` two-dimensional array (`[ way][ set]`) actually stores BP entries.
 
 #### is_taken() ####
 Just lookup the cache and if a **BP entry** holding info about requested IP is present, just retrieve that info from it. Otherwise we have nothing else but return `NOT TAKEN` (if we return `TAKEN`, we won't be able to return the target as well).
