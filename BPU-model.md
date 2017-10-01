@@ -4,7 +4,7 @@ _This page is maintained by [George Korepanov](https://github.com/gkorepanov)_
 
 The Branch Prediction Unit is a digital circuit that tries to guess which way a branch (e.g. an if-then-else structure) will go before this is known for sure, thus enabling the **fetch** unit to continue fetching instructions without stalling the pipeline.
 
-For more detailed description please refer to the [lectures](https://github.com/MIPT-ILab/ca-lectures/blob/master/2016/Lecture_05__18_Mar__Branch_Prediction__Eng_text__No_audio.pptx).
+For more detailed description please refer to the latest BPU lecture.
 
 # Implementation #
 The operation of this unit is simulated inside `BP` class.
