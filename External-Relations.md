@@ -18,6 +18,8 @@ Our manuals have been cited by some communites. We appreciate your attention, fe
 
 ## Bugs reported
 
+* Bug for LibELF build was reported to the library author Michael "Tired" Riepe. Unfortunately, Michael hadn't responded yet. To make changes public, we submitted [a pull request](https://github.com/WolfgangSt/libelf/pull/1) to LibELF mirror repository.
+
 ## Related MIPT-ILab projects
 
 * **[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
