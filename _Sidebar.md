@@ -30,6 +30,7 @@
      * [Ports](Communication-between-modules-through-ports)
      * [Performance simulator](Performance-simulator)
      * [Cache model](Cache-model)
+     * [BPU model](BPU-model)
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
      * [External Relations](External-Relations)
