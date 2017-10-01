@@ -1,3 +1,5 @@
+_This page is maintained by [Kirill Nedostoev](https://github.com/inedostoev)_
+
 ## Git Submodules
 
 Eventually, any interesting software project will come to depend on another project, library, or framework. Git provides submodules to help with this. Submodules allow you to include or embed one or more repositories as a sub-folder inside another repository.
