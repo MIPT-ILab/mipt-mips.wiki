@@ -18,7 +18,7 @@ Our manuals have been cited by some communites. We appreciate your attention, fe
 
 ## Bugs reported
 
-* Bug in LibELF MS Visual Studio build was reported to the library author [Michael "Tired" Riepe](http://www.mr511.de/). Unfortunately, Michael hadn't responded yet. To make changes public, we submitted **[a pull request](https://github.com/WolfgangSt/libelf/pull/1)** to LibELF mirror repository.
+* Bug in LibELF MS Visual Studio build was reported to [Michael "Tired" Riepe](http://www.mr511.de/) who created that library. Unfortunately, Michael hadn't responded yet. To make changes public, we submitted **[a pull request](https://github.com/WolfgangSt/libelf/pull/1)** to LibELF mirror repository.
 
 ## Related MIPT-ILab projects
 
