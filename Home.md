@@ -44,8 +44,9 @@
 #### Clock-precise simulator internals
 
 * [Performance simulator](Performance-Simulator)
-* [Cache model](Cache-model)
 * [Communication between modules through ports](Communication-between-modules-through-ports).
+* [Cache model](Cache-model)
+* [BPU model](BPU-model)
 
 #### Studies
 * [Cache associativity](Cache-associativiy-studies)
