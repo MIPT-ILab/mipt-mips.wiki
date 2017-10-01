@@ -40,16 +40,25 @@ class BP final: public BaseBP
 
 ## Constructor ##
 
-BP class is a templated with a type of different entries. To create different 
+BP class is templated with a type of different entries. To create different modes of BP, you may use BPFactory class:
 
-### Examples ###
-The idea is to start with a very simple model, developing it into more mature one.
-The simplest examples are:
-* Static predictor (tells that branch is always taken)
-* "Smart" static predictor (backward branches are always taken, while forward ones are never taken)
-* Dynamic predictor (keep statistics and remember last variant)
-* Saturating predictor (the same as previous, but also keeps level of confidence)
-* A lof of more complicated ones
+```cpp
+class BPFactory {
+     BaseBP* create( std::string mode,
+                     uint32 size,
+                     uint32 ways,
+                     uint32 branch_ip_size_in_bits = 32);
+```
+
+## Predictor types ##
+
+### Static predictor
+
+### "Smart" static predictor
+
+### Dynamic predictor
+
+### Saturating predictor
 
 | **Any** of above predictors have to remember the IP's (instruction pointers) of branches (both conditional & unconditional) to be able to retrieve address of next instruction without decoding the current one. |
 |:---------------------------------------------------------------------------------------------------:|
