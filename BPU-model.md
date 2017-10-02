@@ -68,6 +68,8 @@ All of implemented predictors store IP's (instruction pointers) of branches (bot
 ### Static predictor
 Static predictor simply predicts that jump will always be taken:
 
+_Please, do not put C++ code here. It may be clear for you to read the code, but not for somebody else_
+_In this case — what value does this code add? What is `BPEntryAlwaysTaken` and what is `BPEntryStatic`? They are internals which shouldn't be visible to a person who wants to try different branch predictors_
 ```cpp
 class BPEntryAlwaysTaken final : public BPEntryStatic
 {
@@ -92,6 +94,7 @@ In given example **fetch** stage after fetching `j loop` instruction does not kn
 ### "Smart" static predictor
 Above example also illustrates the flaw of plain static predictor: each time the `beq  $t1, $t0, end` instruction is fetched, the predictor will wrongly tell that the branch will be taken and thus the pipeline will be flushed each time the loop is executed.
 
+_Please, do not put C++ code here. It may be clear for you to read the code, but not for somebody else_
 The simple solution is to presume that backward branches will be taken and that forward branches will not:
 ```cpp
 class BPEntryBackwardJumps final : public BPEntryStatic
@@ -108,6 +111,8 @@ Static prediction is the simplest branch prediction technique because it does no
 ### Dynamic predictor
 
 When code structure is more complicated (e.g. nested `if-then-else` blocks within loops), the static predictor makes too many mistakes. The more intelligent solution is to gather and keep statistics at run-time. The simplest variant is to remember the last outcome of the branch, and presume that next time the direction would be the same:
+
+_Please, do not put C++ code here. It may be clear for you to read the code, but not for somebody else_
 
 ```cpp
 private:
