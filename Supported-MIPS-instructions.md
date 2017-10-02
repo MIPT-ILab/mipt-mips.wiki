@@ -15,7 +15,7 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `mfhi`
 * `mflo`
 
-### REGIMM branches [(#93)](https://github.com/MIPT-ILab/mipt-mips/issues/93)
+### REGIMM branches and traps [(#93)](https://github.com/MIPT-ILab/mipt-mips/issues/93)
 
 * `bltz`
 * `bgez`
@@ -25,6 +25,10 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `bgezl`
 * `bltzall`
 * `bgezall`
+* `tgei`
+* `tgeui`
+* `tlti`
+* `tltui`
 
 ### Unaligned memory access [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
 
