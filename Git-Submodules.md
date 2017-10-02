@@ -43,7 +43,7 @@ git submodule update --remote
 ``` 
 Git will go into your submodules and fetch and update for you.
 
-### Working on a Submodule
+## Working on a Submodule
 It’s quite likely that if you’re using submodules, you’re doing so because you really want to work on the code in the submodule at the same time as you’re working on the code in the main project.
 So now let’s go through an example of making changes to the submodule at the same time as the main project and committing and publishing those changes at the same time. You should: 
 ```git
@@ -61,7 +61,7 @@ or `cd`to the path and use
 ```git
 git push
 ```
-### GNU Binutils/GoogleTest version update
+## GNU Binutils/GoogleTest version update
 Often your submodule needs to be upgraded to a new release version. It is very simple to do this. 
 We'll look at an example of the `binutils` update. With the `googletest` and the rest of the submodules, everything is absolutely the same.
 At first, you should `cd` to the path and use
@@ -78,6 +78,6 @@ git commit -m "<message>"
 git push
 ```
 
-### Further reading
+## Further reading
 * [ GitHub manual: Working with submodules](https://github.com/blog/2104-working-with-submodules)
 * [Pro Git: Git Tools - Git Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
