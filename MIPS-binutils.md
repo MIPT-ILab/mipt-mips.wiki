@@ -34,7 +34,7 @@ mkdir build-binutils && cd build-binutils
 ```  
 * Configure build (can dump a lot of info):
 ```bash
-/path/to/binutils/configure --target=mipsel-unknown-linux-gnu --prefix=/opt/cross --disable-gprof --disable-gdb
+/path/to/binutils/configure --target=mipsel-unknown-linux-gnu --prefix=/opt/cross --disable-gprof --disable-gdb --disable-werror
 ```
 Note that we disabled build of `gprof` and `gdb` as we do not use them.
 
