@@ -68,7 +68,7 @@ All of implemented predictors store IP's (instruction pointers) of branches (bot
 ### Static predictor
 Static predictor simply predicts that jump will always be taken:
 
-**_Please, do not put C++ code here. It may be clear for you to read the code, but not for somebody else_**
+**_Please, do not put C++ code here. It may be clear for you to read the code, but not for somebody else._**
 **_In this case — what value does this code add? What is `BPEntryAlwaysTaken` and what is `BPEntryStatic`? They are internals which shouldn't be visible to a person who wants to try different branch predictors_**
 ```cpp
 class BPEntryAlwaysTaken final : public BPEntryStatic
