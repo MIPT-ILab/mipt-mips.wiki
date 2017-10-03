@@ -16,7 +16,7 @@ If everything looks good, you can commit this change and you'll have a `traces` 
 
 On GitHub, the `traces` folder icon will have a little indicator showing that it is a submodule:
 
-![traces](https://farm5.staticflickr.com/4430/36724536693_da89ff0240_b.jpg)
+[[git-submodules.jpg]]
 
 ### Starting with Submodules
 You're a new collaborator joining Project `mipt-mips`. You'd start by running `git clone` to download the contents of the `mipt-mips` repository. At this point, if you were to peek inside the `traces` folder, you'd see nothing.
