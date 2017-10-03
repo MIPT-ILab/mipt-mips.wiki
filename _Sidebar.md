@@ -32,7 +32,8 @@
      * [Cache model](Cache-model)
      * [BPU model](BPU-model)
   * Team work
-     * [Markdown BKMs](markdown-bkms)
+     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
+     * [Markdown BKMs](github-markdown-bkms)
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
      * [External Relations](External-Relations)
