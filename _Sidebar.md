@@ -31,6 +31,8 @@
      * [Performance simulator](Performance-simulator)
      * [Cache model](Cache-model)
      * [BPU model](BPU-model)
+  * Studies
+     * [Cache associativity](cache-associativiy-studies)
   * Team work
      * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
      * [Markdown BKMs](github-markdown-bkms)
