@@ -3,14 +3,14 @@
 Many sources of information have been used to develop the course. We are grateful to the authors of these courses:
 
  * 🇮🇱 **[Digital Computer Architecture (MAMAS)](http://webcourse.cs.technion.ac.il/234267)** at [Technion](http://www.technion.ac.il/en/).
- * 🇺🇸 **[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)** at [University of Washington](http://www.washington.edu/)
+ * 🇺🇸 **[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)** at [University of Washington](http://www.washington.edu/).
  * 🇺🇸 **[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch)** at [coursera.org](http://www.coursera.org) — one of the best online course on Computer Architecture.
 
 ## Referencing Projects and Courses
 
 Our lectures and manuals have been cited by some communites. We appreciate your attention, feedback, and proposals!
-* 🇸🇰 **[„Architektúra počítačových systémov“](http://www2.fiit.stuba.sk/~bernat/aps/)** course at [Slovak University of Technology in Bratislava](http://www.stuba.sk/english.html)
-* 🇺🇦 **[Відкрита лабораторія електроніки „Lampa“](https://vk.com/kpi_lampa)** at [Igor Sikorsky Kyiv Polytechnic Institute](http://kpi.ua/en)
+* 🇸🇰 **[„Architektúra počítačových systémov“](http://www2.fiit.stuba.sk/~bernat/aps/)** course at [Slovak University of Technology in Bratislava](http://www.stuba.sk/english.html).
+* 🇺🇦 **[Відкрита лабораторія електроніки „Lampa“](https://vk.com/kpi_lampa)** at [Igor Sikorsky Kyiv Polytechnic Institute](http://kpi.ua/en).
 
 ## Collaboration with [Imagination](https://www.imgtec.com/)
 
@@ -19,7 +19,7 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 ## Bugs reported
 
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](http://www.mr511.de/) who created the library. Unfortunately, Michael hadn't responded yet, so changes were published in LibELF mirror repository (**[#1](https://github.com/WolfgangSt/libelf/pull/1)**).
-* ~~**[PR22245](https://sourceware.org/bugzilla/show_bug.cgi?id=22245)**~~ for GNU Binutils observed by [Kirill Nedostoev](https://github.com/inedostoev)
+* ~~**[PR22245](https://sourceware.org/bugzilla/show_bug.cgi?id=22245)**~~ for GNU Binutils observed by [Kirill Nedostoev](https://github.com/inedostoev).
 
 ## Related MIPT-ILab projects
 
