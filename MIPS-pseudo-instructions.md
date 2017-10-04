@@ -57,6 +57,6 @@ In fact, every MIPS instruction that has `$zero` as its destination and doesn't 
 
 ---
 
-### Shall I implement pseudo-instructions ###
+### Should we implement pseudo-instructions ###
 
-Since 2014/2015, you don't have to implement pseudo-instructions output in MIPT-MIPS, all instructions must be printed as real MIPS instructions. Unexpanded pseudo-instructions are left only in testing traces source files (`.s` files).
+Since 2014/2015, all instructions are printed as real MIPS instructions in MIPT-MIPS. Unexpanded pseudo-instructions are left only in testing traces source files (`.s` files).
