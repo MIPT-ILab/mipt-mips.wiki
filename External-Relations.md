@@ -12,7 +12,9 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 * 🇸🇰 **[„Architektúra počítačových systémov“](http://www2.fiit.stuba.sk/~bernat/aps/)** course at [Slovak University of Technology in Bratislava](http://www.stuba.sk/english.html).
 * 🇺🇦 **[Відкрита лабораторія електроніки „Lampa“](https://vk.com/kpi_lampa)** at [Igor Sikorsky Kyiv Polytechnic Institute](http://kpi.ua/en).
 
-## Collaboration with [Imagination](https://www.imgtec.com/)
+## Collaboration projects
+
+### [Imagination](https://www.imgtec.com/)
 
 * **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of Imagination University Programme visited MIPT-ILab in September 2017. _TBD_
 
