@@ -19,7 +19,7 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 ## Bugs reported
 
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](http://www.mr511.de/) who created the library. Unfortunately, Michael hadn't responded yet, so changes were **[published](https://github.com/WolfgangSt/libelf/pull/1)** in LibELF mirror repository.
-* Bug **[#22245](https://sourceware.org/bugzilla/show_bug.cgi?id=22245)** for GNU Binutils found by [Kirill Nedostoev](https://github.com/inedostoev)
+* ~~**[PR22245](https://sourceware.org/bugzilla/show_bug.cgi?id=22245)**~~ for GNU Binutils observed by [Kirill Nedostoev](https://github.com/inedostoev)
 
 ## Related MIPT-ILab projects
 
