@@ -51,7 +51,7 @@
 #### Studies
 * [Cache associativity](Cache-associativiy-studies)
 ---
-## [Useful books](Useful-Books)
+### [Useful books](Useful-Books)
 ---
-## [About Us](About-Us)
-* [External Relations](External-relations)
+### [About Us](About-Us)
+#### [External Relations](External-relations)
