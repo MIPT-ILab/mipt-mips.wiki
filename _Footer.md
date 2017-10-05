@@ -1,1 +1,1 @@
-MIPT MIPS — Functional and performance simulators for MIPS-based microprocessor
+MIPT MIPS — Cycle-accurate pre-silicon simulator of MIPS CPU
