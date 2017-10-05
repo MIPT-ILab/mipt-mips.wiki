@@ -9,6 +9,15 @@ This cheat-sheet is based on this following instruction: <http://www.linux-mips.
 
 ---
 
+### Install prerequisties
+
+Binutils build requires some tools which may be not installed on your home system. It is advised to run a following command before build:
+```bash
+sudo apt-get install bison flex texinfo
+```
+ 
+---
+
 ### Getting binutils sources
 
 * Binutils sources are available as submodule in MIPT-MIPS:  
