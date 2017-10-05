@@ -60,14 +60,14 @@ After that you should now have the cross-binutils installed under `/opt/cross/bi
 
 ---
 
-#### Set short names
+### Set short names
 
 It is convenient to give a short name to MIPS Binutils binaries. We suggest to put a short symlink into `/usr/bin/`, which also make the tools visible without modification of the `$PATH`.
 
 For example:
 ```bash
 cd /usr/bin
-ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-as mips-as
-ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-ld mips-ld
-ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-objdump mips-objdump
+sudo ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-as mips-as
+sudo ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-ld mips-ld
+sudo ln -s /opt/cross/bin/mipsel-unknown-linux-gnu-objdump mips-objdump
 ```
