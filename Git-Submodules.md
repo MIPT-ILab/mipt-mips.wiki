@@ -67,6 +67,7 @@ We'll look at an example of the `binutils` update. With the `googletest` and the
 At first, you should `cd` to the path and use
 ```git
 cd binutils/
+git fetch
 git log
 git checkout <commit>
 ```
