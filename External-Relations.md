@@ -16,7 +16,7 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 
 ### MIPSfpga
 
-* **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [Imagination](https://www.imgtec.com/) University Programme visited MIPT-ILab in September 2017. _TBD_
+* **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.imgtec.com/mips) University Programme visited MIPT-ILab in September 2017. _TBD_
 
 ## Bugs reported
 
