@@ -51,7 +51,7 @@ Note that we disabled build of `gprof` and `gdb` as we do not use them.
 ```bash
 make
 ```  
-* Install (can dump a lot of info):  
+* Install (can dump a lot of info, usually requires sudo):  
 ```bash
 make install
 ```
