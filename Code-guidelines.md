@@ -24,7 +24,48 @@ For the most of the cases you have to use `uint32`. Smaller types must be used o
 
 To avoid namespace pollution and possible interference between libraries (e.g. Boost and STL) constructions like `using namespace std` are strictly prohibited.
 
-### Indentation
+### Type deduction
+
+We use C++11 type deduction wherever possible:
+
+```c++
+auto inst = rp_decode_2_memory->read( cycle); // good
+FuncInstr inst = rp_decode_2_memory->read( cycle); // worse
+```
+
+## Passing arguments
+
+We try to return all objects from functions using pairs or tuples:
+
+```c++
+int value;
+bool result = foo( argument, &value); // worse
+
+std::pair<bool, int> result = foo( argument); // better
+
+auto result = foo( argument); //even better
+
+int value;
+bool result;
+std::tie(result, value) = foo( argument); // also nice
+
+```
+
+If using pair or tuple is not possible, we agreed with Google Convention:
+* Input objects are passed by const-reference
+* Returned objects are passed by pointer
+
+Motivation by an example:
+
+```c++
+void copy_object( const Object& source, Object* destination);
+
+Object source;
+Object destination;
+copy_object( source, &destination); // Mutating destination is explicitly demonstrated
+```
+
+## Indentation
 
 Every indentation blank spaces is multiplier of 4 spaces.
 We use **only** spaces for indentation. Tabs are not allowed!
@@ -68,19 +109,3 @@ We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed w
 We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros
 
 External errors are errors caused by incorrect user input, like unsupported instruction or invalid cache size setting. They must be reported to output with `serr << ... << critical` idiom.
-
-## Passing arguments
-
-We agreed with Google Convention:
-* Input objects are passed by const-reference
-* Returned objects are passed by pointer
-
-Motivation by an example:
-
-```c++
-void copy_object( const Object& source, Object* destination);
-
-Object source;
-Object destination;
-copy_object( source, &destination); // Mutating destination is explicitly demonstrated
-```
