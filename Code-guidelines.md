@@ -94,15 +94,13 @@ We try to return all objects from functions using pairs or tuples:
 
 ```c++
 int value;
-bool result = foo( argument, &value); // worse
+bool flag = foo( argument, &value); // worse
 
 std::pair<bool, int> result = foo( argument); // better
 
 auto result = foo( argument); //even better
 
-int value;
-bool result;
-std::tie(result, value) = foo( argument); // also nice
+auto[flag, value] = foo( argument); // also nice
 
 ```
 
