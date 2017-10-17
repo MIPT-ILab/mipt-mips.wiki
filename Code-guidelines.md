@@ -33,6 +33,61 @@ auto inst = rp_decode_2_memory->read( cycle); // good
 FuncInstr inst = rp_decode_2_memory->read( cycle); // worse
 ```
 
+### Pythonesque statements
+
+We suggest to remove as much curly brackets as you can:
+
+```c++
+
+/* Prefer */
+if ( condition)
+    statement;
+
+for ( const auto& e : array)
+     std::cout << e;
+
+if ( condition)
+    statement;
+else
+    another_statement;
+
+/* Less preferrable */
+if ( condition)
+{
+    statement;
+}
+
+for ( const auto& e : array)
+{
+     std::cout << e;
+}
+
+```
+
+However, one-liners can't be mixed with multi-lines:
+
+```c++
+
+/* Avoid */
+if ( condition)
+    statement;
+else
+{
+    statement1;
+    statement2;
+}
+
+/* Prefer */
+if ( condition)
+{
+    statement;
+} else
+{
+    statement1;
+    statement2;
+}
+```
+
 ## Passing arguments
 
 We try to return all objects from functions using pairs or tuples:
