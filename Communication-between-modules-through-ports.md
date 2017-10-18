@@ -93,10 +93,8 @@ var1_wport.write( instr1, cycle); // Where cycle is a current CPU cycle number.
 
 * To read data from a port:
 ```cpp
-CpuInstr instr2;
-var2_rport.read( instr2, cycle); // Where instr2 is given as a reference parameter,
-                                 // i.e. the read function fulfills it.
-                                 // Cycle is a current CPU cycle number.
+if ( var2_rport.is_ready( cycle))
+    CpuInstr instr2 = var2_rport.read( cycle); // Cycle is a current CPU cycle number.
 ```
 
 #### Error checking ####
@@ -274,8 +272,7 @@ int main()
 		cout << "\n--- cycle " << cycle << "----\n";
 
 		// check the stop port from A object
-		bool tmp;
-		if ( _stop.read( &tmp, cycle))
+		if ( _stop.is_ready( cycle))
 		{
 			cout << "-------------------------------\n\n"
 			     << "A stop signal is recieved.\n"
@@ -345,12 +342,14 @@ void A::clock ( int cycle)
 	// and break the loop if there is no message to read.
 	while( true)
 	{
-		if( _init->read( &data, cycle))
+		if( _init->is_ready( cycle))
 		{
+                        data = _init->read( cycle);
 			cout << "\tread the init port: data = " << data << "\n";
 
-		} else if ( _from_B->read( &data, cycle))
+		} else if ( _from_B->is_ready( cycle))
 		{
+                        data = _from_B->read( cycle);
 			cout << "\tread the port from B: data = " << data << "\n";
 
 		} else
@@ -394,10 +393,9 @@ void B::clock ( int cycle)
 {
 	cout << "Clock of B:\n";
 
-	int data;
-		
-	if ( _from_A->read( &data, cycle))
+	if ( _from_A->is_ready( cycle))
 	{
+                int data = _from_A->read( cycle);
 		cout << "\tread the port from A: data = " << data << "\n";
 		this->processData( data, cycle);
 
