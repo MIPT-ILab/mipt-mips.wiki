@@ -19,7 +19,7 @@ template <class T> class unique_ptr
 {
     T* ptr;
 public:
-    explicit unique_ptr(T* p = 0) : ptr(p) {}
+    explicit unique_ptr(T* p = nullptr) : ptr(p) {}
     ~unique_ptr()               {delete ptr;}
     T& operator*()              {return *ptr;}
     T* operator->()             {return ptr;}
