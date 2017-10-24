@@ -21,9 +21,9 @@ In 2014, Alexander Titov prepared a „CPU Organization Course“ for [Yandex](h
  * Day 2: [Out-of-Order Execution and Branch Prediction](https://youtu.be/7aA6CTwnz7c)
  * Day 3: [Real Example: Haswell Architecture](https://youtu.be/CGVC6km2zLI)
 
-### [Lomonosov Moscow State University](https://www.msu.ru/en/)
+### MSU
 
-_TBD_ 
+[Lomonosov Moscow State University](https://www.msu.ru/en/) _TBD_
 
 ## Collaboration projects
 
