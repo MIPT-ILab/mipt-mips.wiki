@@ -33,7 +33,7 @@ In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU
 
 ## Bugs reported
 
-MIPT-MIPS is an educational project, so we always want to teach newest technologies and tools. However, they often contain bugs or some features are not implemented — that's why we report them in our nearest convenience.
+MIPT-MIPS is an educational project, so we always want to teach most modern technologies and tools. However, they often contain bugs or some features are not implemented. That's why we report them in our nearest convenience.
 
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](http://www.mr511.de/) who created the library. Unfortunately, Michael had not responded yet, so changes were published to **[WolfgangSt/libelf#1](https://github.com/WolfgangSt/libelf/pull/1)**.
 * ~~**[PR22245](https://sourceware.org/bugzilla/show_bug.cgi?id=22245)**~~ for GNU Binutils. The bug was found by [Kirill Nedostoev](https://github.com/inedostoev) while resolving ~~[#147](https://github.com/MIPT-ILab/mipt-mips/issues/147)~~. [Pavel Kryukov](https://github.com/pavelkryukov) submitted a [fix](https://github.com/bminor/binutils-gdb/commit/9ba5f27cdd15d22d6c5739ff5d2b1c81d796e114).
