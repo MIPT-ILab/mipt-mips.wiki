@@ -18,6 +18,10 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 
 * **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.imgtec.com/mips) University Programme visited MIPT-ILab in September 2017. _TBD_
 
+### Yandex
+
+### MSU
+
 ## Bugs reported
 
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](http://www.mr511.de/) who created the library. Unfortunately, Michael hadn't responded yet, so changes were published to **[WolfgangSt/libelf#1](https://github.com/WolfgangSt/libelf/pull/1)**.
