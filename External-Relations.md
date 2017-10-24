@@ -12,15 +12,24 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 * 🇸🇰 **[„Architektúra počítačových systémov“](http://www2.fiit.stuba.sk/~bernat/aps/)** course at [Slovak University of Technology in Bratislava](http://www.stuba.sk/english.html).
 * 🇺🇦 **[Відкрита лабораторія електроніки „Lampa“](https://vk.com/kpi_lampa)** at [Igor Sikorsky Kyiv Polytechnic Institute](http://kpi.ua/en).
 
-## Collaboration projects
-
-### MIPSfpga
-
-* **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.imgtec.com/mips) University Programme visited MIPT-ILab in September 2017. _TBD_
+## Spin-offs
 
 ### Yandex
 
+In 2014, Alexander Titov prepared a „CPU Organization Course“ for Yandex employees using MIPT-MIPS lectures material. Videos are available on YouTube:
+ * Day 1: [Pipeline and Memory Hierarchy](https://youtu.be/uf3p0owPcfQ)
+ * Day 2: [Out-of-Order Execution and Branch Prediction](https://youtu.be/7aA6CTwnz7c)
+ * Day 3: [Real Example: Haswell Architecture](https://youtu.be/CGVC6km2zLI)
+
 ### MSU
+
+_TBD_ 
+
+## Collaboration projects
+
+### MIPS
+
+* **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.imgtec.com/mips) University Programme visited MIPT-ILab in September 2017. _TBD_
 
 ## Bugs reported
 
