@@ -14,14 +14,14 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 
 ## Spin-offs
 
-### Yandex
+### [Yandex](https://yandex.com/company/)
 
 In 2014, Alexander Titov prepared a „CPU Organization Course“ for Yandex employees using MIPT-MIPS lectures material. Videos are available on YouTube:
  * Day 1: [Pipeline and Memory Hierarchy](https://youtu.be/uf3p0owPcfQ)
  * Day 2: [Out-of-Order Execution and Branch Prediction](https://youtu.be/7aA6CTwnz7c)
  * Day 3: [Real Example: Haswell Architecture](https://youtu.be/CGVC6km2zLI)
 
-### MSU
+### [Lomonosov Moscow State University](https://www.msu.ru/en/)
 
 _TBD_ 
 
