@@ -50,7 +50,9 @@ MIPT-MIPS source code is distributed under the terms of MIT License.
 The lectures have been created by Alexandr Titov, Pavel Kryukov and Igor Smirnov. The content is distributed under the terms of the [CC BY-SA 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/).
 
 Intel and the Intel Logo are registered trademarks in the U.S. and/or other countries.
-MIPS is a registered trademark of Imagination Technologies.
+
+MIPS is a registered trademark of MIPS Technologies.
+
 Other names and brands may be claimed as the property of others.
 
 ### Thanks
