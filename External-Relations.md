@@ -37,7 +37,7 @@ In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU
 * ~~**[PR22245](https://sourceware.org/bugzilla/show_bug.cgi?id=22245)**~~ for GNU Binutils. The bug was observed by [Kirill Nedostoev](https://github.com/inedostoev) while resolving ~~[#147](https://github.com/MIPT-ILab/mipt-mips/issues/147)~~, fix proposed by [Pavel Kryukov](https://github.com/pavelkryukov).
 * Bugs in exception-less `string_view` initialization were observed by [Pavel Kryukov](https://github.com/pavelkryukov) with Clang-Tidy checks:
   * **[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)**
-  * **[PR libc++/35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**
+  * ~~**[PR libc++/35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
 
 ## Related MIPT-ILab projects
 
