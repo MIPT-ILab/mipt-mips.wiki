@@ -29,7 +29,7 @@ In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU
 
 ### MIPS
 
-* **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.imgtec.com/mips) University Programme visited MIPT-ILab in September 2017. _TBD_
+**[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.imgtec.com/mips) University Programme visited MIPT-ILab in September 2017. _TBD_
 
 ## Bugs reported
 
