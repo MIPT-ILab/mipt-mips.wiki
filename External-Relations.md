@@ -35,6 +35,7 @@ _TBD_
 
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](http://www.mr511.de/) who created the library. Unfortunately, Michael hadn't responded yet, so changes were published to **[WolfgangSt/libelf#1](https://github.com/WolfgangSt/libelf/pull/1)**.
 * ~~**[PR22245](https://sourceware.org/bugzilla/show_bug.cgi?id=22245)**~~ for GNU Binutils. The bug was observed by [Kirill Nedostoev](https://github.com/inedostoev) while resolving ~~[#147](https://github.com/MIPT-ILab/mipt-mips/issues/147)~~.
+* ~~**[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)**~~ and **[PR libc++/35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**. These bugs were observed by [Pavel Kryukov](https://github.com/pavelkryukov) during Clang-Tidy procedures.
 
 ## Related MIPT-ILab projects
 
