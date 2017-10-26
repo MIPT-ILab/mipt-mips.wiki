@@ -40,6 +40,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Bugs in exception-less `string_view` initialization were reported by [Pavel Kryukov](https://github.com/pavelkryukov) during implementation of Clang-Tidy checks:
   * **[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)** ([check-in](https://github.com/gcc-mirror/gcc/commit/01a6e9e7771310ed9b7d0195033cb33e78e094b1))
   * ~~**[PR#35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ in LLVM libc++ ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
+  * **[PR#15481](https://bugs.llvm.org/show_bug.cgi?id=35054)** in Clang
 
 ## Related MIPT-ILab projects
 
