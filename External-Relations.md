@@ -23,7 +23,9 @@ In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU
 
 ### MSU
 
-[Lomonosov Moscow State University](https://www.msu.ru/en/) _TBD_
+In 2017, two seminars will be delivered to **[Lomonosov Moscow State University](https://www.msu.ru/en/)** students:
+ * Day 1: Memory Hierarchy
+ * Day 2: Out-of-Order Execution and Branch Prediction
 
 ## Collaboration projects
 
