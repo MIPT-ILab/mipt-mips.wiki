@@ -311,4 +311,4 @@ All RI-type
 | trap on less<br/>than immediate | tlti $s, C | if (s < C) throw | 0xA | `000001ss`<br/>`sss01010`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | trap on less<br/>than immediate unsigned | tltiu $s, C | if (s < C) throw | 0xB | `000001ss`<br/>`sss01011`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | trap on equal to immediate | teqi $s, C | if (s == C) throw | 0xC | `000001ss`<br/>`sss01100`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| trap on not equal to immediate | teqi $s, C | if (s != C) throw | 0xE | `000001ss`<br/>`sss01110`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| trap on not equal to immediate | tnei $s, C | if (s != C) throw | 0xE | `000001ss`<br/>`sss01110`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
