@@ -52,7 +52,7 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `syscall`
 * `break`
 
-### Double word instructions
+### Double word arithmetic instructions [(#214)](https://github.com/MIPT-ILab/mipt-mips/issues/214)
 
 * `dadd`
 * `daddi`
@@ -73,6 +73,9 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `dsrlv`
 * `dsub`
 * `dsubu`
+
+### Double word memory instructions
+
 * `ld`
 * `ldl`
 * `ldr`
