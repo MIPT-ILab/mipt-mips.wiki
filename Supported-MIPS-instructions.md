@@ -80,7 +80,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `ldl`
 * `ldr`
 * `lwu`
-
 * `sd`
 * `sdl`
 * `sdr`
