@@ -11,13 +11,14 @@ The aim of the project is to teach the students the computer architecture throug
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
  * **2017:** _TBD_
 
-### Simulator changelist
+### Brief simulator changelist
 
 _For the full simulator changelist, please check [our releases page](https://github.com/MIPT-ILab/mipt-mips/releases)_
 * **2013:** Elf parser, functional model
 * **2015:** MIPS disassembler, functional model
 * **2016:** Performance model, standalone cache simulator
 * **2017:** Branch prediction
+* **2018:** Simulation speed improvements, new instructions and traces
 
 ### Roadmap
 
