@@ -58,9 +58,24 @@ class BPFactory {
 ```
 
 ## Tuning in command line
+The branch predictor settings adjustin via command-line arguments. Currently allowed options are
 
-**_Please, describe configuration variables here_**
+```bash
+--bp-mode arg (=dynamic_two_bit) branch prediction mode
+--bp-size arg (=128)             BTB size in entries
+--bp-ways arg (=16)              number of ways in BTB
+```
 
+`bp-mode` option defines the type of predictor used (see description below). Currently supported modes are
+
+* Simplest static predictor `static_always_taken`
+* "Advanced" static predictor predicting only *backward jumps* to be taken `static_backward_jumps`
+* Dynamic predictor keeping only last branch outcome `dynamic_one_bit`
+* **Default:** Saturating dynamic predictor keeping only last branch outcome `dynamic_two_bit`
+* Two-level adaptive predictor keeping *last two branch outcomes* `adaptive_two_level`
+
+`bp-size` and `bp-ways` parameters are responsible for BTB size and associativity respectively.
+	
 ## Predictor types ##
 
 All of implemented predictors store IP's (instruction pointers) of branches (both conditional & unconditional) to be able to retrieve address of next instruction without decoding the current one. Thus the basic class `BP` implements common **BTB** (branch target buffer, practically the cache keeping IP's), encapsulating all the differences of implementation of specific predictor inside `BPentry`.
@@ -68,16 +83,7 @@ All of implemented predictors store IP's (instruction pointers) of branches (bot
 ### Static predictor
 Static predictor simply predicts that jump will always be taken:
 
-**_Please, do not put C++ code here. It may be clear for you to read the code, but not for somebody else._**
-**_In this case — what value does this code add? What is `BPEntryAlwaysTaken` and what is `BPEntryStatic`? They are internals which shouldn't be visible to a person who wants to try different branch predictors_**
-```cpp
-class BPEntryAlwaysTaken final : public BPEntryStatic
-{
-public:
-    bool is_taken( Addr /* unused */) const { return true; }
-};
-```
-You may wonder, why static prediction actually works? The answer is simple. For example, **loops** are usually created via backward jumps, like
+You may wonder, why static prediction actually works? The answer is simple. For example, **loops** are often created via backward jumps, like
 ```asm
 li   $t0, 10         # t0 is a constant 10
 li   $t1, 0          # t1 is our counter (i)
@@ -92,56 +98,30 @@ end:
 In given example **fetch** stage after fetching `j loop` instruction does not know which instrcution to fetch next. However, when we enable static predictor, it predicts that jump will be taken and will also provide next IP (IP of `loop` label). And next cycle the right `beq  $t1, $t0, end` instruction will be fetched.
 
 ### "Smart" static predictor
-Above example also illustrates the flaw of plain static predictor: each time the `beq  $t1, $t0, end` instruction is fetched, the predictor will wrongly tell that the branch will be taken and thus the pipeline will be flushed each time the loop is executed.
+Above example also illustrates the first flaw of plain static predictor: each time the `beq  $t1, $t0, end` instruction is fetched, the predictor will wrongly tell that the branch will be taken and thus the pipeline will be flushed each time the loop is executed.
 
-**_Please, do not put C++ code here. It may be clear for you to read the code, but not for somebody else_**
-The simple solution is to presume that backward branches will be taken and that forward branches will not:
-```cpp
-class BPEntryBackwardJumps final : public BPEntryStatic
-{
-public:
-    /* prediction */
-    bool is_taken( Addr PC) const { return _target < PC ; }
-};
-```
 You may easily see that in the given loop example the "smart" static preictor would usually predict right direction. 
 
 Static prediction is the simplest branch prediction technique because it does not rely on information about the dynamic history of code executing. Instead it predicts the outcome of a branch based solely on the branch instruction.
 
 ### Dynamic predictor
 
-When code structure is more complicated (e.g. nested `if-then-else` blocks within loops), the static predictor makes too many mistakes. The more intelligent solution is to gather and keep statistics at run-time. The simplest variant is to remember the last outcome of the branch, and presume that next time the direction would be the same:
-
-**_Please, do not put C++ code here. It may be clear for you to read the code, but not for somebody else_**
-
-```cpp
-private:
-    enum class State
-    {
-        NT = 0,
-        T = 1
-    };
-
-public:
-    bool is_taken( Addr /* unused */) const { return state == State::T; }
-    void update( bool is_taken, Addr target)
-    {
-        if ( is_taken && _target != target) {
-            /* if the address has somehow changed, we should update it appropriately */
-            reset();
-            update_target(target);
-        }
-
-        state = static_cast<State>( is_taken);
-    }
-```
+When code structure is more complicated (e.g. nested `if-then-else` blocks within loops), the static predictor makes too many mistakes. The more intelligent solution would be to gather and keep statistics at run-time. The simplest variant is to remember the last outcome of the branch, and presume that next time the direction would be the same.
+This will mostly work for long loops, `if-then-else` blocks with seldomly changing conditions and other repettitve code.
 
 ### Saturating predictor
 
-**_Please, describe the behavior here. You may add a picture from the slides._**
+![Saturating predictor scheme](https://upload.wikimedia.org/wikipedia/commons/f/f4/Branch_prediction_2bit_saturating_counter.gif)
 
+This sort of predictors are less agressive: the prediction state changes from "taken" to "not taken" less abruptly, requiring two mispredictions two change the state. This is implemented as simple state machine with four states:
 
+* Strongly not taken
+* Weakly not taken
+* Weakly taken
+* Strongly taken
 
+When a branch is evaluated, the corresponding state machine is updated. Branches evaluated as not taken decrement the state toward strongly not taken, and branches evaluated as taken increment the state toward strongly taken.
 
+The advantage of the two-bit counter might arise e.g. in nested loops, when the inside loop-closing conditional jump is mispredicted once rather than twice (at the very beginning of the nested loop and the very end).
 
 
