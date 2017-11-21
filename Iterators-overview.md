@@ -1,9 +1,9 @@
-### Introduction
+## Introduction
 
 C++ standart template library (STL) provides a lot of containers with different semantics: variable-length arrays (`std::vector`), static-length arrays (`std::array`), linked lists (`std::list` and `std::forward_list`), hash tables etc.
 They are implemented in different ways, but some operations are common: apply the same function to all elements, find an element, accumulate values using addition or other function etc. Additionally, there is a constant need to get a reference to an element for reading value, swapping, insertion, or deletion. All of these tasks may generalized with **iterators**
 
-### C++ iterator roots
+#### C++ iterator roots
 
 Assume you have a C-style array:
 
@@ -76,7 +76,7 @@ for (const auto& entry : my_vec) // automated begin(), end(), and dereference
 unsigned sum = std::accumulate(my_vec.begin(), my_vec.end(), 0); // automated summation
 ```
 
-### Iterating linked list
+#### Iterating linked list
 
 We demonstrated the simplest iterator for `std::vector`. But what about linked list? Let's go back to C once again. Assume we have a following data structure:
 
@@ -104,6 +104,13 @@ These interface are 100% analogues to `std::list` iterators. The only thing we n
 
 ```c++
 template<class E>
+struct Node {
+   E* data;
+   Node<E>* prev;
+   Node<E>* next;
+}
+
+template<class E>
 class ListIterator {
      Node<E>* ptr;
 public:
@@ -113,9 +120,18 @@ public:
      const E* operator->() const { return ptr->data; }
 // ...
 };
+
+template<class E>
+class List {
+    Node<E>* head;
+    Node<E>* tail;
+public:
+    ListIterator<E> begin() { return ListIterator(head); }
+    ListIterator<E> end() { return ListIterator(end); }
+};
 ```
 
-Thus, summing all elements in list has the same interface as vector does! As a result, you may write algorithms for any containers!
+Thus, summing all elements in `std::list` is the same code as for `std::vector`! As a result, you may write algorithms for any containers!
 
 ```c++
 std::list<Entry> my_list;
@@ -125,5 +141,7 @@ for (const auto& entry : my_list)
     sum += entry.field;
 ```
 
-###
+#### Iterating other containers
+
+## Types of iterators
 
