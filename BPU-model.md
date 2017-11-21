@@ -100,20 +100,20 @@ In given example **fetch** stage after fetching `j loop` instruction does not kn
 ### "Smart" static predictor
 Above example also illustrates the first flaw of plain static predictor: each time the `beq  $t1, $t0, end` instruction is fetched, the predictor will wrongly tell that the branch will be taken and thus the pipeline will be flushed each time the loop is executed.
 
-You may easily see that in the given loop example the "smart" static preictor would usually predict right direction. 
+You may easily see that in the given loop example the "smart" static predictor would usually predict right direction. 
 
-Static prediction is the simplest branch prediction technique because it does not rely on information about the dynamic history of code executing. Instead it predicts the outcome of a branch based solely on the branch instruction.
+Static prediction is the simplest branch prediction technique because it does not rely on information about the dynamic history of code executing. Instead, it predicts the outcome of a branch based solely on the branch instruction.
 
 ### Dynamic predictor
 
 When code structure is more complicated (e.g. nested `if-then-else` blocks within loops), the static predictor makes too many mistakes. The more intelligent solution would be to gather and keep statistics at run-time. The simplest variant is to remember the last outcome of the branch, and presume that next time the direction would be the same.
-This will mostly work for long loops, `if-then-else` blocks with seldomly changing conditions and other repettitve code.
+This will mostly work for long loops, `if-then-else` blocks with seldomly changing conditions and other repetitive code.
 
 ### Saturating predictor
 
 ![Saturating predictor scheme](https://upload.wikimedia.org/wikipedia/commons/c/c8/Branch_prediction_2bit_saturating_counter-dia.svg)
 
-This sort of predictors are less agressive: the prediction state changes from "taken" to "not taken" less abruptly, requiring two mispredictions two change the state. This is implemented as simple state machine with four states:
+This sort of predictors are less aggressive: the prediction state changes from "taken" to "not taken" less abruptly, requiring two mispredictions two change the state. This is implemented as simple state machine with four states:
 
 * Strongly not taken
 * Weakly not taken
@@ -123,4 +123,3 @@ This sort of predictors are less agressive: the prediction state changes from "t
 When a branch is evaluated, the corresponding state machine is updated. Branches evaluated as not taken decrement the state toward strongly not taken, and branches evaluated as taken increment the state toward strongly taken.
 
 The advantage of the two-bit counter might arise e.g. in nested loops, when the inside loop-closing conditional jump is mispredicted once rather than twice (at the very beginning of the nested loop and the very end).
-
