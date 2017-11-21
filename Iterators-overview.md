@@ -17,5 +17,15 @@ Let's assume we want to get a sum of some Entry fields. To do this, we usually w
 unsigned i;
 unsigned sum;
 for (i = 0; i != length; ++i)
-    sum += arr[i].field;
+    sum += arr[i].field; // sum += (arr + i)->field
+```
+
+Advanced C programmer would avoid address calculation in a loop and uses pointers instead:
+
+```c
+struct Entry* begin = arr;
+struct Entry* end = arr + length;
+struct Entry* ptr;
+for (ptr = begin; ptr != end; ++ptr)
+    sum += ptr->field;
 ```
