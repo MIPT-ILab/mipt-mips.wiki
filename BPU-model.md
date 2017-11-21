@@ -111,7 +111,7 @@ This will mostly work for long loops, `if-then-else` blocks with seldomly changi
 
 ### Saturating predictor
 
-![Saturating predictor scheme](https://upload.wikimedia.org/wikipedia/commons/f/f4/Branch_prediction_2bit_saturating_counter.gif)
+![Saturating predictor scheme](https://upload.wikimedia.org/wikipedia/commons/c/c8/Branch_prediction_2bit_saturating_counter-dia.svg)
 
 This sort of predictors are less agressive: the prediction state changes from "taken" to "not taken" less abruptly, requiring two mispredictions two change the state. This is implemented as simple state machine with four states:
 
@@ -123,5 +123,4 @@ This sort of predictors are less agressive: the prediction state changes from "t
 When a branch is evaluated, the corresponding state machine is updated. Branches evaluated as not taken decrement the state toward strongly not taken, and branches evaluated as taken increment the state toward strongly taken.
 
 The advantage of the two-bit counter might arise e.g. in nested loops, when the inside loop-closing conditional jump is mispredicted once rather than twice (at the very beginning of the nested loop and the very end).
-
 
