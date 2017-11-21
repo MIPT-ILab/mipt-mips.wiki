@@ -44,6 +44,8 @@ class iterator {
     E* ptr;
 public:
     Iterator<E> operator++() { ++ptr; return *this; }
+    const E& operator*() const { return *ptr; }
+    const E* operator->() const { return ptr; }
     // ...
 };
 
@@ -74,7 +76,54 @@ for (const auto& entry : my_vec) // automated begin(), end(), and dereference
 unsigned sum = std::accumulate(my_vec.begin(), my_vec.end(), 0); // automated summation
 ```
 
-### Iterating non-array containers
+### Iterating linked list
+
+We demonstrated the simplest iterator for `std::vector`. But what about linked list? Let's go back to C once again. Assume we have a following data structure:
+
+```c
+struct Node {
+    void* data;
+    struct Node* prev;
+    struct Node* next;
+};
+
+struct List {
+    struct Node* head; // that contains nullptr as 'prev'
+    struct Node* tail; // that contains nullptr as 'next'
+};
+
+// Some interfaces
+struct Node* get_next(struct Node* node) { return node->next; }
+struct Node* get_prev(struct Node* node) { return node->prev; }
+void* get_data(struct Node* node) { return node->data; }
+struct Node* get_head(struct List* list) { return list->head; }
+struct Node* get_tail(struct List* list) { return list->tail; }
+```
+
+These interface are 100% analogues to `std::list` iterators. The only thing we need is to carefully wrap them into C++ operator overloading:
+
+```c++
+template<class E>
+class ListIterator {
+     Node<E>* ptr;
+public:
+     ListIterator<E> operator++() { ptr = ptr->next; return *this; }
+     ListIterator<E> operator--() { ptr = ptr->prev; return *this; }
+     const E& operator*() const { return *(ptr->data); }
+     const E* operator->() const { return ptr->data; }
+// ...
+};
+```
+
+Thus, summing all elements in list has the same interface as vector does! As a result, you may write algorithms for any containers!
+
+```c++
+std::list<Entry> my_list;
+// ...
+unsigned sum = 0;
+for (const auto& entry : my_list)
+    sum += entry.field;
+```
 
 ###
 
