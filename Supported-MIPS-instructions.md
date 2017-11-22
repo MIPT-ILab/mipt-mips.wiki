@@ -90,6 +90,10 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `sc`
 * `scd`
 
+### MIPS IV Prefetches [(#235)](https://github.com/MIPT-ILab/mipt-mips/issues/235)
+
+* `pref`
+
 ## Partially supported instructions
 
 ### MIPS II conditional traps [(#130)](https://github.com/MIPT-ILab/mipt-mips/issues/130)
