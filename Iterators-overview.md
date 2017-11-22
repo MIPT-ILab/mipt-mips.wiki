@@ -153,13 +153,13 @@ for (auto it = my_map.begin(); it != my_map.end(); ++it)
 ----
 ## Types of iterators in C++
 
-#### Iterator
+### Iterator
 
 In C++, *Iterator* is a concept of class which supports following operations:
 * basic dereferencing (`operator*`): iterator must now if it points to valid or invalid element
 * increment (`operator++`, `operator++(int)`): creates of iterator to the consequent element
 
-#### Input and output iterators
+### Input and output iterators
 
 Derived concepts are *[InputOperator](http://en.cppreference.com/w/cpp/concept/InputIterator)* and *[OutputOperator](http://en.cppreference.com/w/cpp/concept/OutputIterator)*. In addition, they must support following:
 * equality comparability (`operator==`, `operator!=`): `==` returns true if the same object is iterated
@@ -168,15 +168,15 @@ Derived concepts are *[InputOperator](http://en.cppreference.com/w/cpp/concept/I
 
 Such iterators are used for `std::istreambuf` and `std::ostreambuf` classes respectively
 
-#### Forward iterator
+### Forward iterator
 
 [*ForwardIterator*](http://en.cppreference.com/w/cpp/concept/ForwardIterator) is derived from InputIterator and OutputIterator (if mutable). It is used by `std::forward_list`
 
-#### Bidirectional iterator
+### Bidirectional iterator
 
 [*BidirectionalIterator*](http://en.cppreference.com/w/cpp/concept/BidirectionalIterator) is an extension of *ForwardIterator* by addition of decrement operations (`operator--`). It is used by majority of STL containers: `std::list`, `std::map`, `std::unordered_map`, `std::set`, `std::unordered_set` etc.
 
-#### Random access iterator
+### Random access iterator
 
 [*RandomAccessIterator*](http://en.cppreference.com/w/cpp/concept/RandomAccessIterator) following operations must be defined:
 * addition/subtraction with numbers: advances iterator to amount of elements forward or backward
