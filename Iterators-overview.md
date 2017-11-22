@@ -3,7 +3,7 @@
 C++ standart template library (STL) provides a lot of containers with different semantics: variable-length arrays (`std::vector`), static-length arrays (`std::array`), linked lists (`std::list` and `std::forward_list`), hash tables etc.
 They are implemented in different ways, but some operations are common: apply the same function to all elements, find an element, accumulate values using addition or other function etc. Additionally, there is a constant need to get a reference to an element for reading value, swapping, insertion, or deletion. All of these tasks may generalized with **iterators**
 
-#### C++ iterator roots
+## C++ iterator roots
 
 Assume you have a C-style array:
 
@@ -76,7 +76,7 @@ for (const auto& entry : my_vec) // automated begin(), end(), and dereference
 unsigned sum = std::accumulate(my_vec.begin(), my_vec.end(), 0); // automated summation
 ```
 
-#### Iterating linked list
+## Iterating linked list
 
 We demonstrated the simplest iterator for `std::vector`. But what about linked list? Let's go back to C once again. Assume we have a following data structure:
 
@@ -131,7 +131,7 @@ public:
 };
 ```
 
-Thus, summing all elements in `std::list` is the same code as for `std::vector`! As a result, you may write algorithms for any containers!
+Thus, summing all elements in `std::list` is the same code as for `std::vector`! As a result, you may write similar algorithms for any containers!
 
 ```c++
 std::list<Entry> my_list;
@@ -141,7 +141,48 @@ for (const auto& entry : my_list)
     sum += entry.field;
 ```
 
-#### Iterating other containers
+## Iterating other containers
 
-## Types of iterators
+You may iterate other containers as well, for example `std::set` and `std::unordered_set` which may be implemented as trees or hash tables. Iterator of `std::map` and `std::unordered_map` is more complicated, as result of its dereference is std::pair<Key, Value>:
 
+```c++
+for (auto it = my_map.begin(); it != my_map.end(); ++it)
+     std::cout << "key is " << it->first << " , value is " << it->second << std::endl;
+```
+
+----
+## Types of iterators in C++
+
+#### Iterator
+
+In C++, *Iterator* is a concept of class which supports following operations:
+* basic dereferencing (`operator*`): iterator must now if it points to valid or invalid element
+* increment (`operator++`, `operator++(int)`): creates of iterator to the consequent element
+
+#### Input and output iterators
+
+Derived concepts are *[InputOperator](http://en.cppreference.com/w/cpp/concept/InputIterator)* and *[OutputOperator](http://en.cppreference.com/w/cpp/concept/OutputIterator)*. In addition, they must support following:
+* equality comparability (`operator==`, `operator!=`): `==` returns true if the same object is iterated
+* dereferencing (`operator*`, `operator->`): returns reference to underlying element for input/output
+* dereferenceable increment (`operator++`, `operator++(int)`): returns an iterator to the consequent element
+
+Such iterators are used for `std::istreambuf` and `std::ostreambuf` classes respectively
+
+#### Forward iterator
+
+[*ForwardIterator*](http://en.cppreference.com/w/cpp/concept/ForwardIterator) is derived from InputIterator and OutputIterator (if mutable). It is used by `std::forward_list`
+
+#### Bidirectional iterator
+
+[*BidirectionalIterator*](http://en.cppreference.com/w/cpp/concept/BidirectionalIterator) is an extension of *ForwardIterator* by addition of decrement operations (`operator--`). It is used by majority of STL containers: `std::list`, `std::map`, `std::unordered_map`, `std::set`, `std::unordered_set` etc.
+
+#### Random access iterator
+
+[*RandomAccessIterator*](http://en.cppreference.com/w/cpp/concept/RandomAccessIterator) following operations must be defined:
+* addition/subtraction with numbers: advances iterator to amount of elements forward or backward
+* subtraction of iterators: returns distance between elements in container
+* greater-less comparison of iterators: expresses precedence relations
+
+Obviously, such functions are available only for random access structures, like `std::vector` and `std::array`.
+
+For details, you may check [the table on C++ reference site](http://en.cppreference.com/w/cpp/iterator).
