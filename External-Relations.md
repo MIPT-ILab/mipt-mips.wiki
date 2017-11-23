@@ -41,7 +41,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * As a part of continuous integration flow, we build GNU Binutils with Clang, so some bugs are found:
   * ~~**[PR22245](https://sourceware.org/bugzilla/show_bug.cgi?id=22245)**~~ reported by [Kirill Nedostoev](https://github.com/inedostoev) while resolving ~~[#147](https://github.com/MIPT-ILab/mipt-mips/issues/147)~~, [fixed](https://github.com/bminor/binutils-gdb/commit/9ba5f27cdd15d22d6c5739ff5d2b1c81d796e114) by [Pavel Kryukov](https://github.com/pavelkryukov).
   * ~~**[PR22485](https://sourceware.org/bugzilla/show_bug.cgi?id=22485)**~~ reported and [fixed](https://github.com/bminor/binutils-gdb/commit/eb02c04dc3600e18bb06dc1ef8fc3cf9a967d550) by [Pavel Kryukov](https://github.com/pavelkryukov).
-* Bugs in exception-less `string_view` initialization were reported by [Pavel Kryukov](https://github.com/pavelkryukov) during implementation of Clang-Tidy checks:
+* Bugs in initialization of `std::string_view` as a constant expression were reported by [Pavel Kryukov](https://github.com/pavelkryukov) during implementation of Clang-Tidy checks:
   * **[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)** ([check-in](https://github.com/gcc-mirror/gcc/commit/01a6e9e7771310ed9b7d0195033cb33e78e094b1))
   * ~~**[PR#35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ in LLVM libc++ ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
   * bumping **[PR#15481](https://bugs.llvm.org/show_bug.cgi?id=15481)** in Clang
