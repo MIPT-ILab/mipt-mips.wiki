@@ -61,7 +61,7 @@ In this assignment you will implement a simpliest simulator of MIPS CPU. Instruc
 <blockquote><td>
 <b>Theory:</b></blockquote>
 
-<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/mipt-mips/blob/master/2015/Lecture_07__14_Nov__Single_Cycle_Implementation__Eng_text__Rus_audio.pptx?raw=true'>L7 lecture</a> and P3 practicum (next lectures)</a>
+<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/mipt-mips/blob/master/mipt-mips/2015/Lecture_07__14_Nov__Single_Cycle_Implementation__Eng_text__Rus_audio.pptx?raw=true'>L7 lecture</a> and P3 practicum (next lectures)</a>
 <hr /></li></ul>
 <b>Programming technology skills:</b><br />
 
@@ -77,7 +77,7 @@ In this assignment you will upgrade our single-cycle implementation to scalar MI
 <blockquote><td>
 <b>Theory:</b></blockquote>
 
-<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Lecture_08__21_Nov__Pipelining__Eng_text__No_audio.pptx?raw=true'>L8 lecture</a> and P3 practicum</a>
+<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/ca-lectures/blob/master/mipt-mips/2015/Lecture_08__21_Nov__Pipelining__Eng_text__No_audio.pptx?raw=true'>L8 lecture</a> and P3 practicum</a>
 <hr /></li></ul>
 <b>Programming technology skills:</b><br />
 
@@ -92,7 +92,7 @@ In this assignment you will implement a configurable model of a cache with initi
 <blockquote><td>
 <b>Theory:</b></blockquote>
 
-<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/ca-lectures/blob/master/2015/Lecture_12__13_Feb__Caches_Part_I__Eng_text__No_audio.pptx?raw=true'>L12 lecture</a>
+<ul><li>Revise materials of <a href='https://github.com/MIPT-ILab/ca-lectures/blob/master/mipt-mips/2015/Lecture_12__13_Feb__Caches_Part_I__Eng_text__No_audio.pptx?raw=true'>L12 lecture</a>
 <hr /></li></ul>
 <b>Programming technology skills:</b><br />
 
