@@ -228,8 +228,8 @@ All R-type
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
-| move if zero | movz $d, $t, $s | if (t == 0) d = s | 0xA | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--001010` |
-| move if not zero | movn $d, $t, $s | if (t != 0) d = s | 0xB | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--001011` |
+| move if zero | movz $d, $s, $t | if (t == 0) d = s | 0xA | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--001010` |
+| move if not zero | movn $d, $s, $t | if (t != 0) d = s | 0xB | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--001011` |
 
 ----
 # Memory
