@@ -23,9 +23,11 @@ In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU
 
 ### MSU
 
-In 2017, two seminars will be delivered to **[Lomonosov Moscow State University](https://www.msu.ru/en/)** students:
+In 2017, two seminars will be delivered to **[Lomonosov Moscow State University](https://www.msu.ru/en/)** students at the department of Mathematical Cybernetics at the faculty of Computational Mathematics and Cybernetics:
  * Day 1: Memory Hierarchy
  * Day 2: Out-of-Order Execution and Branch Prediction
+
+[Link to seminars schedule](http://mk.cs.msu.ru/index.php/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D1%8E%D1%89%D0%B8%D1%85_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC_%D0%B8_%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8_%D0%A1%D0%91%D0%98%D0%A1)
 
 ## Collaboration projects
 
