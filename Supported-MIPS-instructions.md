@@ -26,9 +26,9 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `bltzall`
 * `bgezall`
 * `tgei`
-* `tgeui`
+* `tgeiu`
 * `tlti`
-* `tltui`
+* `tltiu`
 
 ### Unaligned memory access [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
 
