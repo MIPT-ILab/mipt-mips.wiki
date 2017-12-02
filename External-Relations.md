@@ -42,7 +42,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](http://www.mr511.de/) who created the library. Unfortunately, Michael had not responded yet, so changes were published to **[WolfgangSt/libelf#1](https://github.com/WolfgangSt/libelf/pull/1)**.
 * As a part of continuous integration flow, we build GNU Binutils with more pedantic Clang compiler, so some bugs were found. Methodology and list of found bugs is maintained in [a separate repository](https://github.com/pavelkryukov/gnu-binutils-clang).
 * Bugs in initialization of `std::string_view` as a constant expression were reported by [Pavel Kryukov](https://github.com/pavelkryukov) during implementation of Clang-Tidy checks:
-  * ~~**[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/gcc-mirror/gcc/commit/01a6e9e7771310ed9b7d0195033cb33e78e094b1))
+  * ~~**[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)**~~ ­— missing 'noexcept' specifier for `string_view` literals
   * ~~**[PR libc++/35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
   * **[PR clang-tidy/35457](https://bugs.llvm.org/show_bug.cgi?id=35457)** — „possible exception“ in constant expression
   * bumping ~~**[PR clang/15481](https://bugs.llvm.org/show_bug.cgi?id=15481)**~~ — constant expression should have implicit `noexcept` specification. Considered as WONTFIX since C++17 does not require that anymore.
