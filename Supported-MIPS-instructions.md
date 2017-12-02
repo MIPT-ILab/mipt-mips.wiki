@@ -42,11 +42,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `clo`
 * `clz`
 
-### MIPS IV conditional moves [(#92)](https://github.com/MIPT-ILab/mipt-mips/issues/92)
-
-* `movn`
-* `movz`
-
 ### System call [(#122)](https://github.com/MIPT-ILab/mipt-mips/issues/122)
 
 * `syscall`
@@ -136,6 +131,8 @@ _These branches operate as usual branches, but they don't provide any hint to BP
 * `lhu`
 * `lui`
 * `lw`
+* `movn`
+* `movz`
 * `nor`
 * `or`
 * `ori`
