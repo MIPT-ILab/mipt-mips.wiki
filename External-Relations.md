@@ -47,7 +47,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR clang-tidy/35457](https://bugs.llvm.org/show_bug.cgi?id=35457)** — „possible exception“ in constant expression
   * bumping ~~**[PR clang/15481](https://bugs.llvm.org/show_bug.cgi?id=15481)**~~ — constant expression should have implicit `noexcept` specification. Considered as WONTFIX since C++17 does not require that anymore.
 * Type deduction bugs were found by [Pavel Kryukov](https://github.com/pavelkryukov) during implementation of COW strings:
-  * **[PR clang/35466](https://bugs.llvm.org/show_bug.cgi?id=35466)** — Type deduction failure for explicit conversion operator with auto-deduced return type
+  * ~~**[PR clang/35466](https://bugs.llvm.org/show_bug.cgi?id=35466)**~~ — Type deduction failure for explicit conversion operator with auto-deduced return type
   * **[PR clang-tidy/35468](https://bugs.llvm.org/show_bug.cgi?id=35468)** — Bogus warning about return type for templated assignment operator
 
 ## Related MIPT-ILab projects
