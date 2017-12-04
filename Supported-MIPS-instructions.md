@@ -37,11 +37,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `swl`
 * `swr`
 
-### MIPS32 bit counts [(#137)](https://github.com/MIPT-ILab/mipt-mips/issues/137)
-
-* `clo`
-* `clz`
-
 ### System call [(#122)](https://github.com/MIPT-ILab/mipt-mips/issues/122)
 
 * `syscall`
@@ -121,6 +116,8 @@ _These branches operate as usual branches, but they don't provide any hint to BP
 * `bgtz`
 * `blez`
 * `bne`
+* `clo`
+* `clz`
 * `j`
 * `jal`
 * `jalr`
