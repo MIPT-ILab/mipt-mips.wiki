@@ -15,21 +15,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `mfhi`
 * `mflo`
 
-### REGIMM branches and traps [(#93)](https://github.com/MIPT-ILab/mipt-mips/issues/93)
-
-* `bltz`
-* `bgez`
-* `bltzal`
-* `bgezal`
-* `bltzl`
-* `bgezl`
-* `bltzall`
-* `bgezall`
-* `tgei`
-* `tgeiu`
-* `tlti`
-* `tltiu`
-
 ### Unaligned memory access [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
 
 * `lwl`
@@ -89,20 +74,30 @@ The list of **unsupported** instructions goes first as it may be more important.
 ### MIPS II conditional traps [(#130)](https://github.com/MIPT-ILab/mipt-mips/issues/130)
 
 _These instructions don't cause actual traps now, they print a message to the screen_
+* `teq`
+* `teqi`
 * `tge`
+* `tgei`
+* `tgeiu`
 * `tgeu`
 * `tlt`
+* `tlti`
+* `tltiu`
 * `tltu`
-* `teq`
 * `tne`
+* `tnei`
 
 ### MIPS II likely branches [(#91)](https://github.com/MIPT-ILab/mipt-mips/issues/91)
 
 _These branches operate as usual branches, but they don't provide any hint to BPU_
 * `beql`
-* `bnel`
-* `blezl`
+* `bgezl`
+* `bgezall`
 * `bgtzl`
+* `blezl`
+* `bltzl`
+* `bltzall`
+* `bnel`
 
 ## Supported Instructions
 
@@ -113,8 +108,12 @@ _These branches operate as usual branches, but they don't provide any hint to BP
 * `and`
 * `andi`
 * `beq`
+* `bgez`
+* `bgezal`
 * `bgtz`
 * `blez`
+* `bltz`
+* `bltzal`
 * `bne`
 * `clo`
 * `clz`
