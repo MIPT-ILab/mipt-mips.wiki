@@ -84,10 +84,10 @@ All R-type
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
-| add | add $d, $s, $t | d = t + s | 0x20 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100000` |
-| add unsigned | addu $d, $s, $t | d = t + s | 0x21 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100001` |
-| substract | sub $d, $s, $t | d = t - s | 0x22 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100010` |
-| substract unsigned | subu $d, $s, $t | d = t - s | 0x23 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100011` |
+| add | add $d, $s, $t | d = s + t | 0x20 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100000` |
+| add unsigned | addu $d, $s, $t | d = s + t | 0x21 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100001` |
+| substract | sub $d, $s, $t | d = s - t | 0x22 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100010` |
+| substract unsigned | subu $d, $s, $t | d = s - t | 0x23 | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--100011` |
 
 All I-type
 
