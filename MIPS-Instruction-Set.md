@@ -129,8 +129,8 @@ All R-type
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
-| set on less than | slt $d, $t, $s | d = (s < t) | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
-| set on<br/>less than<br/>unsigned | sltu $d, $t, $s | d = (s < t) | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
+| set on less than | slt $d, $s, $t | d = (s < t) | 0x2A | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101010` |
+| set on<br/>less than<br/>unsigned | sltu $d, $s, $t | d = (s < t) | 0x2B | `000000ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--101011` |
 
 All I-type
 
