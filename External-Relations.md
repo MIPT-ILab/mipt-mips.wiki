@@ -49,6 +49,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Type deduction bugs were found by [Pavel Kryukov](https://github.com/pavelkryukov) during implementation of COW strings:
   * ~~**[PR clang/35466](https://bugs.llvm.org/show_bug.cgi?id=35466)**~~ — Type deduction failure for explicit conversion operator with auto-deduced return type
   * **[PR clang-tidy/35468](https://bugs.llvm.org/show_bug.cgi?id=35468)** — Bogus warning about return type for templated assignment operator
+* **[PR clang-tidy/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)** — False positive dead code detection for C++17 structured binding.
 
 ## Related MIPT-ILab projects
 
