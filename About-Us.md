@@ -9,7 +9,7 @@ The aim of the project is to teach the students the computer architecture throug
  * **2014:** Alexander and Pavel continued MIPT-MIPS project, adding new lectures material and assignments.
  * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander started his [Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT), the new mentors team consists of Pavel Kryukov and Igor Smirnov.
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
- * **2017:** _TBD_
+ * **2017:** The focus is moved to development of fast and versale simulator.
 
 ### Brief simulator changelist
 
@@ -55,8 +55,6 @@ Intel and the Intel Logo are registered trademarks in the U.S. and/or other coun
 MIPS is a registered trademark of MIPS Technologies.
 
 Other names and brands may be claimed as the property of others.
-
-### [Acknowledges and Thanks](Acknowledges)
 
 ### Contact info
 
