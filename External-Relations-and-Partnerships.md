@@ -1,11 +1,3 @@
-## Acknowledgments
-
-Many sources of information have been used to develop the course. We are grateful to the authors of these courses:
-
- * 🇮🇱 **[Digital Computer Architecture (MAMAS)](http://webcourse.cs.technion.ac.il/234267)** at [Technion](http://www.technion.ac.il/en/).
- * 🇺🇸 **[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)** at [University of Washington](http://www.washington.edu/).
- * 🇺🇸 **[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch)** at [coursera.org](http://www.coursera.org) — one of the best online course on Computer Architecture.
-
 ## Referencing Projects and Courses
 
 Our lectures and manuals have been cited by some communites. We appreciate your attention, feedback, and proposals!
