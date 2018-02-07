@@ -50,10 +50,10 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * ~~**[PR clang/35466](https://bugs.llvm.org/show_bug.cgi?id=35466)**~~ — Type deduction failure for explicit conversion operator with auto-deduced return type
   * **[PR clang-tidy/35468](https://bugs.llvm.org/show_bug.cgi?id=35468)** — Bogus warning about return type for templated assignment operator
 * C++17 bugs in LLVM
-  * **[PR clang-tidy/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)** — False positive dead code detection for C++17 structured binding.
+  * **[PR clang-tidy/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)** — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
   * **[PR clang/36284](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
- for user-defined literals used inside class templates.
- 
+ for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging [#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)
+
 ## Related MIPT-ILab projects
 
 * **[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
