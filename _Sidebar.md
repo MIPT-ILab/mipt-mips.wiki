@@ -39,5 +39,5 @@
      * [Markdown BKMs](github-markdown-bkms)
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
-     * [Bugs reported](Bugs-reported)
      * [External Relations and Partnerships](External-Relations-and-Partnerships)
+     * [Bugs reported](Bugs-reported)
