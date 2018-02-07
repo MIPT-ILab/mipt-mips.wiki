@@ -55,4 +55,5 @@
 ### [Useful books](Useful-Books)
 ---
 ### [About Us](About-Us)
-#### [External Relations](External-relations)
+#### [External Relations and Partnerships](External-Relations-and-Partnerships)
+#### [Bugs reported](Bugs-reported)
