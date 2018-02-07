@@ -23,7 +23,7 @@ In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU
 
 ### MSU
 
-In 2017, two seminars will be delivered to **[Lomonosov Moscow State University](https://www.msu.ru/en/)** students at the department of Mathematical Cybernetics at the faculty of Computational Mathematics and Cybernetics:
+In 2017, two seminars were delivered to **[Lomonosov Moscow State University](https://www.msu.ru/en/)** students at the department of Mathematical Cybernetics at the faculty of Computational Mathematics and Cybernetics:
  * Day 1: Memory Hierarchy
  * Day 2: Out-of-Order Execution and Branch Prediction
 
@@ -49,8 +49,11 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Type deduction bugs were found by [Pavel Kryukov](https://github.com/pavelkryukov) during implementation of COW strings:
   * ~~**[PR clang/35466](https://bugs.llvm.org/show_bug.cgi?id=35466)**~~ — Type deduction failure for explicit conversion operator with auto-deduced return type
   * **[PR clang-tidy/35468](https://bugs.llvm.org/show_bug.cgi?id=35468)** — Bogus warning about return type for templated assignment operator
-* **[PR clang-tidy/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)** — False positive dead code detection for C++17 structured binding.
-
+* C++17 bugs in LLVM
+  * **[PR clang-tidy/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)** — False positive dead code detection for C++17 structured binding.
+  * **[PR clang/36284](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
+ for user-defined literals used inside class templates.
+ 
 ## Related MIPT-ILab projects
 
 * **[MDSP](https://github.com/MIPT-ILab/mdsp)** (2009 — 2012) project was a direct predecessor of MIPT-MIPS driven by [Alexander Titov](https://github.com/alexander-titov), Nikolay Kosarev, [Yuriy Baida](https://github.com/megabyde) and [Grigory Rechistov](https://github.com/grigory-rechistov).
