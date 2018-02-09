@@ -66,14 +66,15 @@ Address of register consists of 5 bits, so there can be 32 usable logical regist
 
 ### Types of format ###
 
-MIPS supports 4 main types of instruction format: R, I, RI, and J.
+MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 
 | **Type name** | **Max amount of registers** | **Immediate size** | **Instruction bits** | **Used for** |
 |:--------------|:----------------------------|:-------------------|:---------------------|:-------------|
-| R             | 3                           | 5 bits             |`000000ss sssttttt dddddSSS SSffffff` | AL and shift operations on registers |
-| RI            | 1                           | 16 bits            | `000001ss sssRRRRR CCCCCCCC CCCCCCCC` | Branches|
+| R             | 3                           | 5 bits             | `000000ss sssttttt dddddSSS SSffffff` | AL and shift operations on registers |
+| RI            | 1                           | 16 bits            | `000001ss sssRRRRR CCCCCCCC CCCCCCCC` |Branches|
 | I             | 2                           | 16 bits            | `EEEEEEss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
 | J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
+| Special2      | 3                           | 5 bits             | `011100ss sssttttt dddddSSS SSffffff` | MIPS32 extenstions |
 
 ----
 # ALU
@@ -110,6 +111,12 @@ All R-type
 | move to HI | mthi $s | HI = s | 0x11 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010001` |
 | move from LO | mflo $d | d = LO | 0x12 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010010` |
 | move to LO | mtlo $s | LO = s |  0x13 | `000000ss`<br/>`sss-----`<br/>`--------`<br/>`--010011` |
+
+Special2 type (MIPS32)
+
+| **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
+|:---------|:--------------------|:-------------------|:-----------------|:----------------|
+| multiply | mul $d, $s, $t | d = s * t | 0x02 | `011100ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000010` |
 
 ## Shifts
 All R-type
