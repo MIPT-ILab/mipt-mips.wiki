@@ -4,17 +4,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ## Unsupported Instructions
 
-### Multiplication/Division [(#21)](https://github.com/MIPT-ILab/mipt-mips/issues/21)
-
-* `mult`
-* `multu`
-* `div`
-* `divu`
-* `mthi`
-* `mtlo`
-* `mfhi`
-* `mflo`
-
 ### Unaligned memory access [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
 
 * `lwl`
@@ -117,6 +106,8 @@ _These branches operate as usual branches, but they don't provide any hint to BP
 * `bne`
 * `clo`
 * `clz`
+* `div`
+* `divu`
 * `j`
 * `jal`
 * `jalr`
@@ -127,8 +118,15 @@ _These branches operate as usual branches, but they don't provide any hint to BP
 * `lhu`
 * `lui`
 * `lw`
+* `mfhi`
+* `mflo`
 * `movn`
 * `movz`
+* `mthi`
+* `mtlo`
+* `mul`
+* `mult`
+* `multu`
 * `nor`
 * `or`
 * `ori`
