@@ -103,8 +103,8 @@ All R-type
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
-| multiply | mult $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` |
-| multiply unsigned | multu $s, $t | LO = (s * t) & 0xFFFFFFFF;<br/> HI = (s * t) >> 0x20 | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` |
+| multiply | mult $s, $t | [HI, LO] = s * t | 0x18 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011000` |
+| multiply unsigned | multu $s, $t | [HI, LO] = s * t | 0x19 | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011001` |
 | divide | div $s, $t | LO = s / t; HI = s % t | 0x1A | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011010` |
 | divide unsigned | divu $s, $t | LO = s / t; HI = s % t | 0x1B | `000000ss`<br/>`sssttttt`<br/>`--------`<br/>`--011011` |
 | move from HI | mfhi $d | d = HI | 0x10 | `000000--`<br/>`--------`<br/>`ddddd---`<br/>`--010000` |
@@ -116,7 +116,12 @@ Special2 type (MIPS32)
 
 | **Name** | **Syntax** | **C code** | **Funct** | **Full format** |
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
-| multiply | mul $d, $s, $t | d = s * t | 0x02 | `011100ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000010` |
+| multiply and add | madd $s, $t | [HI, LO] += s * t | 0x00 | `011100ss`<br/>`sssttttt`<br/>`--------`<br/>`--000000` |
+| multiply and add unsigned | maddu $s, $t | [HI, LO] += s * t | 0x01 | `011100ss`<br/>`sssttttt`<br/>`--------`<br/>`--000000` |
+| multiply to low | mul $d, $s, $t | d = s * t | 0x02 | `011100ss`<br/>`sssttttt`<br/>`ddddd---`<br/>`--000010` |
+| multiply and sub | msub $s, $t | [HI, LO] -= s * t | 0x04 | `011100ss`<br/>`sssttttt`<br/>`--------`<br/>`--000100` |
+| multiply and sub unsigned | msubu $s, $t | [HI, LO] -= s * t | 0x05 | `011100ss`<br/>`sssttttt`<br/>`--------`<br/>`--000101` |
+
 
 ## Shifts
 All R-type
