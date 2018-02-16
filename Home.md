@@ -55,6 +55,6 @@
 ### [Useful books](Useful-Books)
 ---
 ### [About Us](About-Us)
-#### [Partnerships](Partnerships)
-#### [Bugs reported](Bugs-reported)
-#### [Thanks](Thanks)
+* [Partnerships](Partnerships)
+* [Bugs reported](Bugs-reported)
+* [Thanks](Thanks)
