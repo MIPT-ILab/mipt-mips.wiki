@@ -9,7 +9,7 @@ The most common operations are unified in **pseudo-instructions** — they can b
 |:---------|:--------------------|:--------------|:-------------------|
 | move     | `move $t, $s`       | `addiu $t, $s, 0` | `t = s`            |
 | clear    | `clear $t`          | `addu $t, $zero, $zero` | `t = 0`            |
-| load 16-bit immediate | `li $t, C` | `lui $t, $zero, C_lo` | `t = C` |
+| load 16-bit immediate | `li $t, C` | `addiu $t, $zero, C_lo` | `t = C` |
 | load 32-bit immediate | `li $t, C` | `lui $t, C_hi`<br />`ori $t, $t, C_lo` | `t = C` |
 | load label address | `la $t, A` | `lui $t, A_hi`<br />`ori $t, $t, A_lo` | `t = A` |
 
