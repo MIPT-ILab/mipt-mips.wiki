@@ -87,9 +87,9 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 | 000                    | **_R_**    | **_RI_**   | j          | jal         | beq            | bne  | blez  | bgtz  |
 | 001                    | addi       | addiu      | slti       | sltiu       | andi           | ori  | xori  | lui   |
 | 010                    | **_COP0_** | **_COP1_** | **_COP2_** | **_COP1X_** | beql           | bnel | blezl | bgtzl |
-| 011                    | daddi      | daddiu     | ldl        | ldr         | **_SPECIAL2_** |      |       |       |
+| 011                    | daddi      | daddiu     | ldl        | ldr         | **_SPECIAL2_** | jalx |       |  **_SPECIAL3_**       |
 | 100                    | lb         | lh         | lwl        | lw          | lbu            | lhu  | lwr   | lwu   |
-| 101                    | sb         | sh         | swl        | sw          | sdl            | sdr  | swr   |       |
+| 101                    | sb         | sh         | swl        | sw          | sdl            | sdr  | swr   | cache |
 | 110                    | ll         | lwc1       | lwc2       | pref        | lld            | ldc1 | ldc2  | ld    |
 | 111                    | sc         | swc1       | swc2       |             | scd            | sdc1 | sdc2  | sd    |
 
