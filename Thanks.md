@@ -54,3 +54,4 @@ We thank all the students participated in MIPT-MIPS through these years:
 Additionally, we thank GitHub users for their feedback and corrections:
 * [Patrik Sčensný](https://github.com/SecoWWW)
 * [@sierrakn](https://github.com/sierrakn)
+* [@snoewflaek](https://github.com/snoewflaek)
