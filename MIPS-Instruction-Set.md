@@ -81,7 +81,7 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 ----
 # Wildcards
 
-## Opcode
+### Opcode
 | left digit\right digit | 000        | 001        | 010        | 011         | 100            | 101  | 110   | 111   |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
 | 000                    | **_R_**    | **_RI_**   | j          | jal         | beq            | bne  | blez  | bgtz  |
@@ -93,10 +93,10 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 | 110                    | ll         | lwc1       | lwc2       | pref        | lld            | ldc1 | ldc2  | ld    |
 | 111                    | sc         | swc1       | swc2       |             | scd            | sdc1 | sdc2  | sd    |
 
-## Functor R type
+### Functor R type
 | left digit\right digit | 000   | 001   | 010  | 011  | 100     | 101    | 110    | 111    |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| 000                    | sll   |       | srl  | sra  | sllv    |        | srlv   | srav   |
+| 000                    | sll   | movci | srl  | sra  | sllv    |        | srlv   | srav   |
 | 001                    | jr    | jalr  | movz | movn | syscall | break  |        | sync   |
 | 010                    | mfhi  | mthi  | mflo | mfhi | dsllv   |        | dsrlv  | dsrav  |
 | 011                    | mult  | multu | div  | divu | dmult   | dmultu | ddiv   | ddivu  |
@@ -105,14 +105,26 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 | 110                    | tge   | tgeu  | tlt  | tltu | teq     |        | tne    |        |
 | 111                    | dsll  |       | dslr | dsra | dsll32  |        | dsrl32 | dsra32 |
 
-## Functor RI type
+### Functor RI type
 
 | left digit\right digit | 000    | 001   | 010     | 011   | 100     | 101    | 110    | 111    |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
 | 00                     | btlz   | bgez  | bltzl   | bgezl   | sllv  |        |        |        |
 | 01                     | tgei   | jalr  | tlti    | tltiu   | teqi  |        | tnei   |        |
 | 10                     | bltzal | mthi  | bltzall | bgezall | dsllv |        |        |        |
-| 11                     |        |       |         |         |       |        |        |        |
+| 11                     |        |       |         |         |       |        |        | synci  |
+
+### Special2
+| left digit\right digit | 000   | 001   | 010  | 011  | 100     | 101    | 110    | 111    |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+| 000                    | madd  | maddu | mul  |      | msub    | msubu  |        |        |
+| 001                    |       |       |      |      |         |        |        |        |
+| 010                    |       |       |      |      |         |        |        |        |
+| 011                    |       |       |      |      |         |        |        |        |
+| 100                    | clz   | clo   |      |      |         |        |        |        |
+| 101                    |       |       |      |      |         |        |        |        |
+| 110                    |       |       |      |      |         |        |        |        |
+| 111                    |       |       |      |      |         |        |        | sdbbp  |
 
 ----
 # ALU
