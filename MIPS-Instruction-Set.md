@@ -62,7 +62,7 @@ Register specificators are addresses of registers. They provide numbers of regis
 |Note: `s-` and `t-` registers **do not** correspond to `s0-s7` and `t0-t7` registers described on [MIPS Registers page](MIPS-registers). Here it is just notation|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
-Additionally, MIPS RF contains a pair of special registers, `HI` and `LO` which are used to accumulate results of multiplication and division operations. In some cases they are concatenated to 2x size register `[HI, LO]`. 
+Additionally, MIPS RF contains a pair of special registers, `HI` and `LO` which are used to accumulate results of multiplication and division operations. In some cases they are concatenated to 2x size register notated as `[HI, LO]`. 
 
 Address of register consists of 5 bits, so there can be 32 usable logical registers on one core.
 
