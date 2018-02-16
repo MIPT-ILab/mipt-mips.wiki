@@ -72,11 +72,11 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 
 | **Type name** | **Max amount of registers** | **Immediate size** | **Instruction bits** | **Used for** |
 |:--------------|:----------------------------|:-------------------|:---------------------|:-------------|
-| R             | 3                           | 5 bits             | `000000ss sssttttt dddddSSS SSffffff` | AL and shift operations on registers |
-| RI            | 1                           | 16 bits            | `000001ss sssRRRRR CCCCCCCC CCCCCCCC` |Branches|
-| I             | 2                           | 16 bits            | `EEEEEEss sssttttt CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
-| J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
-| Special2      | 3                           | 5 bits             | `011100ss sssttttt dddddSSS SSffffff` | MIPS32 extenstions |
+| R             | 3                           | 5 bits             | `000000ss`<br/>`sssttttt`<br/>`dddddSSS`<br/>`SSffffff` | AL and shift operations on registers |
+| RI            | 1                           | 16 bits            | `000001ss`<br/>`sssRRRRR`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |Branches|
+| I             | 2                           | 16 bits            | `EEEEEEss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` | AL operations with immediate values, load/stores, branches|
+| J             | 0                           | 26 bits            | `EEEEEEAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA`<br/>`AAAAAAAA` | Unconditional branches, procedure calls|
+| Special2      | 3                           | 5 bits             | `011100ss`<br/>`sssttttt`<br/>`dddddSSS`<br/>`SSffffff` | MIPS32 extenstions |
 
 ----
 # ALU
