@@ -121,7 +121,7 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 | 001                    |       |       |      |      |         |        |        |        |
 | 010                    |       |       |      |      |         |        |        |        |
 | 011                    |       |       |      |      |         |        |        |        |
-| 100                    | clz   | clo   |      |      |         |        |        |        |
+| 100                    | clz   | clo   |      |      | dclz    | dclo   |        |        |
 | 101                    |       |       |      |      |         |        |        |        |
 | 110                    |       |       |      |      |         |        |        |        |
 | 111                    |       |       |      |      |         |        |        | sdbbp  |
