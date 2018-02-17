@@ -107,12 +107,12 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 
 ### Functor RI type
 
-| left digit\right digit | 000    | 001   | 010     | 011   | 100     | 101    | 110    | 111    |
+| left digit\right digit | 000    | 001    | 010     | 011   | 100     | 101    | 110    | 111    |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| 00                     | btlz   | bgez  | bltzl   | bgezl   | sllv  |        |        |        |
-| 01                     | tgei   | jalr  | tlti    | tltiu   | teqi  |        | tnei   |        |
-| 10                     | bltzal | mthi  | bltzall | bgezall | dsllv |        |        |        |
-| 11                     |        |       |         |         |       |        |        | synci  |
+| 00                     | btlz   | bgez   | bltzl   | bgezl   | sllv  |        |        |        |
+| 01                     | tgei   | jalr   | tlti    | tltiu   | teqi  |        | tnei   |        |
+| 10                     | bltzal | bgezal | bltzall | bgezall | dsllv |        |        |        |
+| 11                     |        |        |         |         |       |        |        | synci  |
 
 ### Special2
 | left digit\right digit | 000   | 001   | 010  | 011  | 100     | 101    | 110    | 111    |
