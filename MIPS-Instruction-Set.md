@@ -82,49 +82,49 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 # Wildcards
 
 ### Opcode
-| left digit\right digit | 000        | 001        | 010        | 011         | 100            | 101  | 110   | 111   |
+| left\right digit | 000        | 001        | 010        | 011         | 100            | 101  | 110   | 111   |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| 000                    | **_R_**    | **_RI_**   | j          | jal         | beq            | bne  | blez  | bgtz  |
-| 001                    | addi       | addiu      | slti       | sltiu       | andi           | ori  | xori  | lui   |
-| 010                    | **_COP0_** | **_COP1_** | **_COP2_** | **_COP1X_** | beql           | bnel | blezl | bgtzl |
-| 011                    | daddi      | daddiu     | ldl        | ldr         | **_SPECIAL2_** | jalx |       |  **_SPECIAL3_**       |
-| 100                    | lb         | lh         | lwl        | lw          | lbu            | lhu  | lwr   | lwu   |
-| 101                    | sb         | sh         | swl        | sw          | sdl            | sdr  | swr   | cache |
-| 110                    | ll         | lwc1       | lwc2       | pref        | lld            | ldc1 | ldc2  | ld    |
-| 111                    | sc         | swc1       | swc2       |             | scd            | sdc1 | sdc2  | sd    |
+| 000              | **_R_**    | **_RI_**   | j          | jal         | beq            | bne  | blez  | bgtz  |
+| 001              | addi       | addiu      | slti       | sltiu       | andi           | ori  | xori  | lui   |
+| 010              | **_COP0_** | **_COP1_** | **_COP2_** | **_COP1X_** | beql           | bnel | blezl | bgtzl |
+| 011              | daddi      | daddiu     | ldl        | ldr         | **_SPECIAL2_** | jalx |       |  **_SPECIAL3_**       |
+| 100              | lb         | lh         | lwl        | lw          | lbu            | lhu  | lwr   | lwu   |
+| 101              | sb         | sh         | swl        | sw          | sdl            | sdr  | swr   | cache |
+| 110              | ll         | lwc1       | lwc2       | pref        | lld            | ldc1 | ldc2  | ld    |
+| 111              | sc         | swc1       | swc2       |             | scd            | sdc1 | sdc2  | sd    |
 
 ### Functor R type
-| left digit\right digit | 000   | 001   | 010  | 011  | 100     | 101    | 110    | 111    |
+| left\right digit | 000   | 001   | 010  | 011  | 100     | 101    | 110    | 111    |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| 000                    | sll   | movci | srl  | sra  | sllv    |        | srlv   | srav   |
-| 001                    | jr    | jalr  | movz | movn | syscall | break  |        | sync   |
-| 010                    | mfhi  | mthi  | mflo | mfhi | dsllv   |        | dsrlv  | dsrav  |
-| 011                    | mult  | multu | div  | divu | dmult   | dmultu | ddiv   | ddivu  |
-| 100                    | add   | addu  | sub  | subu | and     | or     | xor    | nor    |
-| 101                    |       |       | slt  | sltu | dadd    | daddu  | dsub   | dsubu  |
-| 110                    | tge   | tgeu  | tlt  | tltu | teq     |        | tne    |        |
-| 111                    | dsll  |       | dslr | dsra | dsll32  |        | dsrl32 | dsra32 |
+| 000              | sll   | movci | srl  | sra  | sllv    |        | srlv   | srav   |
+| 001              | jr    | jalr  | movz | movn | syscall | break  |        | sync   |
+| 010              | mfhi  | mthi  | mflo | mfhi | dsllv   |        | dsrlv  | dsrav  |
+| 011              | mult  | multu | div  | divu | dmult   | dmultu | ddiv   | ddivu  |
+| 100              | add   | addu  | sub  | subu | and     | or     | xor    | nor    |
+| 101              |       |       | slt  | sltu | dadd    | daddu  | dsub   | dsubu  |
+| 110              | tge   | tgeu  | tlt  | tltu | teq     |        | tne    |        |
+| 111              | dsll  |       | dslr | dsra | dsll32  |        | dsrl32 | dsra32 |
 
 ### Functor RI type
 
-| left digit\right digit | 000    | 001    | 010     | 011   | 100     | 101    | 110    | 111    |
+| left\right digit | 000    | 001    | 010     | 011   | 100     | 101    | 110    | 111    |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| 00                     | btlz   | bgez   | bltzl   | bgezl   | sllv  |        |        |        |
-| 01                     | tgei   | jalr   | tlti    | tltiu   | teqi  |        | tnei   |        |
-| 10                     | bltzal | bgezal | bltzall | bgezall | dsllv |        |        |        |
-| 11                     |        |        |         |         |       |        |        | synci  |
+| 00               | btlz   | bgez   | bltzl   | bgezl   | sllv  |        |        |        |
+| 01               | tgei   | jalr   | tlti    | tltiu   | teqi  |        | tnei   |        |
+| 10               | bltzal | bgezal | bltzall | bgezall | dsllv |        |        |        |
+| 11               |        |        |         |         |       |        |        | synci  |
 
 ### Special2
-| left digit\right digit | 000   | 001   | 010  | 011  | 100     | 101    | 110    | 111    |
+| left\right digit | 000   | 001   | 010  | 011  | 100     | 101    | 110    | 111    |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| 000                    | madd  | maddu | mul  |      | msub    | msubu  |        |        |
-| 001                    |       |       |      |      |         |        |        |        |
-| 010                    |       |       |      |      |         |        |        |        |
-| 011                    |       |       |      |      |         |        |        |        |
-| 100                    | clz   | clo   |      |      | dclz    | dclo   |        |        |
-| 101                    |       |       |      |      |         |        |        |        |
-| 110                    |       |       |      |      |         |        |        |        |
-| 111                    |       |       |      |      |         |        |        | sdbbp  |
+| 000              | madd  | maddu | mul  |      | msub    | msubu  |        |        |
+| 001              |       |       |      |      |         |        |        |        |
+| 010              |       |       |      |      |         |        |        |        |
+| 011              |       |       |      |      |         |        |        |        |
+| 100              | clz   | clo   |      |      | dclz    | dclo   |        |        |
+| 101              |       |       |      |      |         |        |        |        |
+| 110              |       |       |      |      |         |        |        |        |
+| 111              |       |       |      |      |         |        |        | sdbbp  |
 
 ----
 # ALU
