@@ -9,7 +9,7 @@ The aim of the project is to teach the students the computer architecture throug
  * **2014:** Alexander and Pavel continued MIPT-MIPS project, adding new lectures material and assignments.
  * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander started his [Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT), the new mentors team consists of Pavel Kryukov and Igor Smirnov.
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
- * **2017:** The focus is moved to development of fast and versale simulator.
+ * **2017:** The focus is moved to development of fast and versatile simulator. Lectures are delivered by Igor Smirnov.
 
 ### Brief simulator changelist
 
@@ -39,10 +39,10 @@ Then, possible main directions are:
 
 ### Current mentors
 
-| [Pavel Kryukov](https://github.com/pavelkryukov) | [Igor Smirnov](https://github.com/igorsmir-ilab) |
+| [Igor Smirnov](https://github.com/igorsmir-ilab) | [Pavel Kryukov](https://github.com/pavelkryukov) |
 | :----: | :----: |
-| _lectures_ | _code review assistance_ |
-| ![](https://avatars3.githubusercontent.com/u/11466405?s=150) | ![](https://avatars3.githubusercontent.com/u/13997956?s=150) |
+| _lectures_ | _supervising and simulation_ |
+| ![](https://avatars3.githubusercontent.com/u/13997956?s=150) | ![](https://avatars3.githubusercontent.com/u/11466405?s=150) |
 
 ### Legal information
 
