@@ -11,7 +11,7 @@ Many sources of information have been used to develop the course. We are gratefu
 We're very pleased to thank everybody who worked together with us on this and related projects as a mentor:
 
   * Nikolay Kosarev (2009 — 2010)
-  * [Yuriy Baida](https://github.com/megabyde) (2010 — 2011)
+  * [Yury Bayda](https://github.com/megabyde) (2010 — 2011)
   * [Grigory Rechistov](https://github.com/grigory-rechistov) (2010 — 2011)
   * [Alexandr Titov](https://github.com/alexander-titov) (2009 — 2015)
 
