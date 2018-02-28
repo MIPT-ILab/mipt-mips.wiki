@@ -1,3 +1,6 @@
+_This page is maintained by [Alexander Timofeev](https://github.com/timofeevalex)_
+
+----
 ### What is disassembler? ###
 
 As you know, all instructions are just sets of bits. In MIPS, it is 4-byte words. Processors decodes instruction according to its rules called **format**.
