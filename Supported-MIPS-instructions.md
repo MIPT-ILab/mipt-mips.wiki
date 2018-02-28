@@ -29,6 +29,8 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `daddi`
 * `daddiu`
 * `daddu`
+* `dclo`
+* `dclz`
 * `ddiv`
 * `ddivu`
 * `dmult`
