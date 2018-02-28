@@ -52,16 +52,12 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `ld`
 * `ldl`
 * `ldr`
+* `lld`
 * `lwu`
+* `scd`
 * `sd`
 * `sdl`
 * `sdr`
-
-### Atomic operations
-* `ll`
-* `lld`
-* `sc`
-* `scd`
 
 ### MIPS IV Prefetches [(#235)](https://github.com/MIPT-ILab/mipt-mips/issues/235)
 
@@ -96,6 +92,11 @@ _These branches operate as usual branches, but they don't provide any hint to BP
 * `bltzl`
 * `bltzall`
 * `bnel`
+
+### Atomic operations
+_No atomicity warranty provided_
+* `ll`
+* `sc`
 
 ## Supported Instructions
 
