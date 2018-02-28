@@ -73,13 +73,7 @@ Again, the string is used to connect the ports.  The other parameter, latency is
 
 * After declaring all the ports, you should init them with command
 ```cpp
-    Port<CpuInstr>::init(); 
-```
-
-or
-
-```cpp
-   Port<CpuInstr>::portMap->init();
+    init_ports(); 
 ```
 
 #### Using Ports ####
@@ -149,23 +143,6 @@ Overloading by bandwidth is a critical error, you'll be notified about it (on ca
 ```
     Port '<name>' is overloaded by bandwidth
 ```
-
-##### Finding lost tokens #####
-
-Commands
-cpp
-```
-    Port<type>::lost( cycle); 
-```
-
-or
-
-```cpp
-    Port<type>::portMap->lost( cycle);
-```
-will show you is there any 'lost tokens' in ports, which were added and haven't been got yet.
-
----
 
 ### A rather big example ###
 
