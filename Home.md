@@ -48,6 +48,7 @@
 * [Communication between modules through ports](Communication-between-modules-through-ports).
 * [Cache model](Cache-model)
 * [BPU model](BPU-model)
+* [Data bypass and scoreboard](Data-Bypass-and-Scoreboard)
 
 #### Studies
 * [Cache associativity](Cache-associativiy-studies)
