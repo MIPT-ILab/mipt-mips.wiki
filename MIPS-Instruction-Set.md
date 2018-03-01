@@ -79,7 +79,7 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 | Special2      | 3                           | 5 bits             | `011100ss sssttttt`<br/>`dddddSSS SSffffff` | MIPS32 extenstions |
 
 ----
-# Wildcards
+# Cards
 
 ### Opcode
 | left\right digit | 000        | 001        | 010        | 011         | 100            | 101  | 110   | 111   |
