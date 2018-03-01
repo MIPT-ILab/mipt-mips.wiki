@@ -22,6 +22,7 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 * `syscall`
 * `break`
+* `sdbbp`
 
 ### Double word arithmetic instructions [(#214)](https://github.com/MIPT-ILab/mipt-mips/issues/214)
 
@@ -62,6 +63,12 @@ The list of **unsupported** instructions goes first as it may be more important.
 ### MIPS IV Prefetches [(#235)](https://github.com/MIPT-ILab/mipt-mips/issues/235)
 
 * `pref`
+
+### Cache control
+
+* `cache`
+* `sync`
+* `synci`
 
 ## Partially supported instructions
 
