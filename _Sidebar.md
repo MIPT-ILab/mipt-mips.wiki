@@ -32,6 +32,7 @@
      * [Performance simulator](Performance-simulator)
      * [Cache model](Cache-model)
      * [BPU model](BPU-model)
+     * [Data bypass and Scoreboard](Data-Bypass-and-Scoreboard)
   * Studies
      * [Cache associativity](cache-associativiy-studies)
   * Team work
