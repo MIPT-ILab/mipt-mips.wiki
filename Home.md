@@ -28,7 +28,7 @@
 
 #### Simulator development
 
-* [C++ build and Make](Cpp-Build): short introduction into C++ project build organization.
+* [C++ build](Cpp-Build): short introduction into C++ project build organization.
 * [Makefiles](Makefiles): a guide to GNU Makefile.
 * [CMake](CMake): a guide to CMake tool.
 * [Code guidelines](Code-guidelines): code style that we use in our project.
