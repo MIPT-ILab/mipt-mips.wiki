@@ -26,15 +26,19 @@
 * [Registers](MIPS-registers): description of registers, their names and purposes.  
 * [Pseudo-instructions](MIPS-pseudo-instructions): description of common assembly macros used by MIPS compilers
 
-#### Simulator development
+#### Simulator development tools
 
 * [C++ build](Cpp-Build): short introduction into C++ project build organization.
 * [Makefiles](Makefiles): a guide to GNU Makefile.
 * [CMake](CMake): a guide to CMake tool.
-* [Code guidelines](Code-guidelines): code style that we use in our project.
 * [Iterators](Iterators-overview): a guide to C++ iterators.
 * [Smart Pointers](Smart-Pointers-overview): a guide to C++11 smart pointers with some motivation examples.
 * [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
+
+#### Simulator development methodology
+
+* [Code guidelines](Code-guidelines): code style that we use in our project.
+* [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
 #### Functional simulator internals
 
