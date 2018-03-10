@@ -1,6 +1,12 @@
 ### Motivation
 
-There is a small lesson on what TDD is. We are going to look into simple `class MIPSRegister`, which holds identifier of MIPS register.
+There is a small lesson on what TDD is.
+
+----
+
+## Testing simple classes
+
+We are going to look into simple `class MIPSRegister`, which holds identifier of MIPS register.
 
 ### Part 1: interfaces
 
@@ -108,3 +114,55 @@ etc.
 
 And _after_ tests are ready, we start to write RISCVRegister implementation.
 
+## Testing more complex classes
+
+Let's start from a side note on OOP. Basically, class methods are divided into two groups:
+1. Getters — they return some values, but don't modify class.
+```c++
+auto get(/* args */) const;
+```
+2. Mutators — they return nothing, but modify class
+```c++
+void mutate(/* args */);
+```
+
+For example, let's look at `std::queue`:
+```c++
+// getters
+bool empty() const;
+size_t size() const;
+const value_type& front() const;
+const value_type& back() const;
+
+// mutators
+void pop();
+void push(const value_type&);
+void emplace(/* arguments */);
+```
+
+However, a lot of methods are 'mixed', due to bad design or complexity overhead
+
+
+In MIPSRegister example we tested getters mostly. How to test mutators? It would be easy if we tested getters already. The idea is to use getters to ensure that mutation happened correctly. For example, we are testing `std::queue`:
+
+```c++
+std::queue<int> q;
+q.push(2);
+ASSERT_EQ(queue.front(), 2); // We expect to see 2 at front of the queue
+ASSERT_EQ(queue.back(), 2); // We expect to see the same value at back
+ASSERT_FALSE(queue.empty());
+ASSERT_EQ(queue.size(), 1);
+q.push(3)
+ASSERT_EQ(queue.front(), 2); // We still expect to see 2 at front of the queue
+ASSERT_EQ(queue.back(), 3); // We expect to see new value at back
+ASSERT_FALSE(queue.empty());
+ASSERT_EQ(queue.size(), 2);
+q.pop();
+ASSERT_EQ(queue.front(), 3); // There should be 3 at front of the queue
+ASSERT_EQ(queue.back(), 3); // We expect to see 3 at back
+ASSERT_FALSE(queue.empty());
+ASSERT_EQ(queue.size(), 1);
+q.pop();
+ASSERT_TRUE(queue.empty()); // Must be empty now
+ASSERT_EQ(queue.size(), 0); // Must have zero size
+```
