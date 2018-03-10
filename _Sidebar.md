@@ -15,14 +15,16 @@
     * [Registers](MIPS-registers)
     * [Pseudo-instructions](MIPS-pseudo-instructions)
     * [MARS syscalls](MARS-syscalls)
-  * Simulator development
+  * Simulator development tools
     * [C++ build](Cpp-Build)
     * [Makefiles](Makefiles)
     * [CMake](CMake)
-    * [Code guidelines](Code-guidelines)
     * [Iterators overview](Iterators-overview)
     * [Smart Pointers overview](Smart-Pointers-overview)
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
+  * Simulator development methodology
+    * [Code guidelines](Code-guidelines)
+    * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
   * Functional simulator internals
      * [Functional memory model](Functional-memory-model)
      * [MIPS Disassembler](MIPS-disassembler)
