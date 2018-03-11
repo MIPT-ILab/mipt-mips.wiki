@@ -29,25 +29,25 @@ We thank all the students participated in MIPT-MIPS through these years:
 
 | 2012/2013 | 2013/2014 | 2014/2015 | 2015/2016 | 2016/2017 | 2017/2018 |
 | :----: | :----: | :----: | :----: | :----: | :----: |
-| Borody Dmitry | Alehin Andrey | Abramov Semyon | Chirkov Grigoriy | Karasev Ivan ||
-| Kochetygov Andrey | Vladislav Fofanov | Belikov Ilya | Gaynullin Dmitriy | Korepanov Georgiy ||
-| Kravtcov Alexander | Grevcev Nikita | Dmitry Ermilov | Khakhulin Taras | Piskunov Aleksey ||
-| Limonova Elena | Gusarov Aleksei | Goncharov Ilya | Kiseleva Diana | Selnitsky Ilya ||
-| Mullayanov Timur | Isupov Sergey | Korolev Kirill | Koposov Denis | Seppar Aleksandr ||
-| Neufeld Erwin | Kayda Aleksandr | Kunakhov Ivan | Krotov Ilya | Sidorenko Anton ||
-| Patushin Alexander | Khatskevich Alex | Ladin Oleg | Kuzmin Igor | Smirnov Vladislav ||
-| Perepechkin Ilya | Konychev Valery| Lyubogoschev Mikhail | Levitskiy Ilya | ||
-| Poroshin Pavel | Kurapov Petr | Matveev Igor | Melnikov Grigoriy | ||
-| Rozhnyov Alexander |  Lysenko Pavel | Nasonov Andrey | Nagapetyan Albert | ||
-| Samarin Yuri | Mitrokhin Anton | Panov Vladimir | Paramonov Aleksandr | ||
-|  | Rybakov Stephan | Prokopenko Denis | Prutyanov Viktor | ||
-|  | Solomatin Ilya | Pronin Alexander | Shashev Aleksandr | ||
-|  |  | Romanenkov Andrey | Tvelov Rafael | ||
-|  |  | Saenko Anna | Yarmuhametov Vadim | ||
-|  |  | Saydumarov Valery | Zavodskikh Roman | ||
-|  |  | Shakirov Anvar | | ||
-|  |  | Sidorov Alexey | | ||
-|  |  | Tvere Mikhail | | ||
+| Dmitry Borody | Andrey Alehin | Semyon Abramov | Grigoriy Chirkov | Ivan Karasev ||
+| Andrey Kochetygov | Fofanov Vladislav | Ilya Belikov | Dmitriy Gaynullin | Georgiy Korepanov ||
+| Alexander Kravtcov | Nikita Grevcev | Ermilov Dmitry | Taras Khakhulin | Aleksey Piskunov ||
+| Elena Limonova | Aleksei Gusarov | Ilya Goncharov | Diana Kiseleva | Ilya Selnitsky ||
+| Timur Mullayanov | Sergey Isupov | Kirill Korolev | Denis Koposov | Aleksandr Seppar ||
+| Erwin Neufeld | Aleksandr Kayda | Ivan Kunakhov | Ilya Krotov | Anton Sidorenko ||
+| Alexander Patushin | Alex Khatskevich | Oleg Ladin | Igor Kuzmin | Vladislav Smirnov ||
+| Ilya Perepechkin | Konychev Valery| Mikhail Lyubogoschev | Ilya Levitskiy | ||
+| Pavel Poroshin | Petr Kurapov | Igor Matveev | Grigoriy Melnikov | ||
+| Alexander Rozhnyov |  Pavel Lysenko | Andrey Nasonov | Albert Nagapetyan | ||
+| Yuri Samarin | Anton Mitrokhin | Vladimir Panov | Aleksandr Paramonov | ||
+|  | Stephan Rybakov | Denis Prokopenko | Viktor Prutyanov | ||
+|  | Ilya Solomatin | Alexander Pronin | Aleksandr Shashev | ||
+|  |  | Andrey Romanenkov | Rafael Tvelov | ||
+|  |  | Anna Saenko | Vadim Yarmuhametov | ||
+|  |  | Valery Saydumarov | Roman Zavodskikh | ||
+|  |  | Anvar Shakirov | | ||
+|  |  | Alexey Sidorov | | ||
+|  |  | Mikhail Tvere | | ||
 
 ## GitHub community
 
