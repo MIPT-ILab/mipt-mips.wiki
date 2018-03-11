@@ -6,7 +6,7 @@ Many sources of information have been used to develop the course. We are gratefu
  * 🇺🇸 **[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)** at [University of Washington](http://www.washington.edu/).
  * 🇺🇸 **[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch)** at [coursera.org](http://www.coursera.org) — one of the best online course on Computer Architecture.
 
-## MIPT-ILab Stuff
+## MIPT-ILab Staff
 
 We're very pleased to thank everybody who worked together with us on this and related projects as a mentor:
 
