@@ -154,10 +154,11 @@ and use special comand `target_link_libraries` to link libary:
 
 
 # Further Reading
-[CMake latest documentation](https://cmake.org/cmake/help/latest/)
 
-[CMake Tutorials](https://cmake.org/cmake-tutorial/)
+  * [CMake latest documentation](https://cmake.org/cmake/help/latest/)
 
-[CMake Tutorial](https://neerc.ifmo.ru/wiki/index.php?title=CMake_Tutorial) (RUS)
+  * [CMake Tutorials](https://cmake.org/cmake-tutorial/)  
 
-[Введение в CMake / Хабрахабр](https://habrahabr.ru/post/155467/) (RUS)
+  * [CMake Tutorial](https://neerc.ifmo.ru/wiki/index.php?title=CMake_Tutorial) (RUS)
+
+  * [Введение в CMake / Хабрахабр](https://habrahabr.ru/post/155467/) (RUS)
