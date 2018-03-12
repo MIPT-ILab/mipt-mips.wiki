@@ -152,6 +152,9 @@ and use special comand `target_link_libraries` to link libary:
 
 ### How make an library in subdirectory and link it with the main program
 
+_WIP on that part_
+
+----
 
 # Further Reading
 
