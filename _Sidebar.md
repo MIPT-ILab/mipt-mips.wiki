@@ -15,12 +15,12 @@
     * [Registers](MIPS-registers)
     * [Pseudo-instructions](MIPS-pseudo-instructions)
     * [MARS syscalls](MARS-syscalls)
-  * Simulator development tools
-    * [C++ build](Cpp-Build)
-    * [Makefiles](Makefiles)
-    * [CMake](CMake)
+  * C++
     * [Iterators overview](Iterators-overview)
     * [Smart Pointers overview](Smart-Pointers-overview)
+  * Simulator development tools
+    * [Makefiles](Makefiles)
+    * [CMake](CMake)
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
   * Simulator development methodology
     * [Code guidelines](Code-guidelines)
