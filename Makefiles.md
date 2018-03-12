@@ -1,3 +1,8 @@
+|Note: MIPT-MIPS does not use Makefiles any longer, it uses [CMake](CMake) instead.<br/>_However, Make is still used as intermediate tool and as MIPS traces build tool_|
+|:------------------------------------------------------------------------------------------------------------------------------------------|
+
+---
+
 ### Why do we need makefiles?
 
 As you've seen in [C++ Build](Cpp-Build) manual, simple project can be build in a few commands:
