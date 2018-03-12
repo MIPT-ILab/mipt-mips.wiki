@@ -47,10 +47,10 @@ After matrices are set, we may starting environment preparation:
 
 ```yaml
 # set variables for MSVC
-- cmd: if "%build%"=="msvc"  call "C:\Program Files (x86)\Microsoft Visual tudio\2017\Community\Common7\Tools\VsDevCmd.bat" -arch=%PLATFORM%
-- cmd: set INCLUDE=%LIBELF_INCLUDE%;%BOOST_ROOT%;%INCLUDE%
-- cmd: set PATH=%LIBELF_INCLUDE%;%PATH%
-- cmd: set LIB=%BOOST_LIBRARYDIR%;%LIB%
+- if "%build%"=="msvc"  call "C:\Program Files (x86)\Microsoft Visual tudio\2017\Community\Common7\Tools\VsDevCmd.bat" -arch=%PLATFORM%
+- set INCLUDE=%LIBELF_INCLUDE%;%BOOST_ROOT%;%INCLUDE%
+- set PATH=%LIBELF_INCLUDE%;%PATH%
+- set LIB=%BOOST_LIBRARYDIR%;%LIB%
 ```
 
 `INCLUDE`, `PATH`, and `LIB` are MSVC environment variables which usually do not interfere with MinGW, so we may set them unconditionally. As one may guess, they have following purposes:
@@ -62,24 +62,24 @@ Please note that MSVC 2015 uses different command to set up instead of VsDevCmd.
 
 ```yaml
 # set variables for MSVC
-- cmd: if "%build%"=="msvc"  call "%VS140COMNTOOLS%\..\..\VC\vcvarsall.bat" %PLATFORM%
+- if "%build%"=="msvc"  call "%VS140COMNTOOLS%\..\..\VC\vcvarsall.bat" %PLATFORM%
 ```
 
 ### Build
 
-For MIPT-MIPS we use a simple CMD script to do all the testing. It can be simply called in `build_script` section:
+For MIPT-MIPS we use [CMake] to generate Visual Studio solution file:
 
 ```yaml
 build_script:
-- cmd: if "%build%"=="msvc"  cd C:\Projects\mipt-mips\simulator && call build.cmd
+- cd C:\projects\MIPT-MIPS\simulator\build
+- if "%build%"=="msvc" cmake .. -G "Visual Studio 15 Win64"
 ```
 
-AppVeyor provides `test_script` scenario as well, but we do not actually need it and do almost nothing here:
+AppVeyor provides `test_script` scenario as well, and we do testing here:
 
 ```yaml
 test_script:
-- cmd: cd C:\projects\MIPT-MIPS\simulator
-- cmd: dir mipt-mips.exe
+- ctest -C Release --verbose
 ```
 
 ## Build with MinGW
@@ -128,38 +128,39 @@ environment:
 By default, MinGW is not included to Windows' `PATH` variable. Ok, it is not a problem for us:
 
 ```yaml
-- cmd: set PATH=%MINGW_ROOT%;%MINGW_ROOT%\bin;C:\msys64\usr\bin\;"C:\Program Files\LLVM\bin";%PATH%
+- set PATH=%MINGW_ROOT%;%MINGW_ROOT%\bin;C:\msys64\usr\bin\;"C:\Program Files\LLVM\bin";%PATH%
 ```
 
 Also, we need to download libraries. They are fetched by Msys2's package manager. Don't forget to use right target architecture name for downloading.
 
 ```yaml
-- cmd: bash -lc "pacman --needed --noconfirm -S mingw-w64-%MINGW_ARCH%-libelf"
-- cmd: bash -lc "pacman --needed --noconfirm -S mingw-w64-%MINGW_ARCH%-boost"
+- bash -lc "pacman --needed --noconfirm -S mingw-w64-%MINGW_ARCH%-libelf"
+- bash -lc "pacman --needed --noconfirm -S mingw-w64-%MINGW_ARCH%-boost"
 ```
 
 As in Linux, MinGW uses `CPATH`, `C_INCLUDE_PATH`, and `CPLUS_INCLUDE_PATH` variables to search for includes and libraries. It is worth to mention that environment variables are shared by Msys2 and Windows CMD, so you can set them in CMD and use in bash later.
 
 ```yaml
-- cmd: set CPATH=%LIBELF_INCLUDE%;%CPATH%
-- cmd: set CPLUS_INCLUDE_PATH=%LIBELF_INCLUDE%;%BOOST_ROOT%;%CPLUS_INCLUDE_PATH%
+- set CPATH=%LIBELF_INCLUDE%;%CPATH%
+- set CPLUS_INCLUDE_PATH=%LIBELF_INCLUDE%;%BOOST_ROOT%;%CPLUS_INCLUDE_PATH%
 ```
 
 #### Build
 
-Build is run under the Msys2 bash. Note that I had to add `-mt` suffix to boost libraries as Pacman doesn't fetch signle-threaded versions.
+Build is run under the Msys2 bash, so we generate MSYS Makefiles with CMake:
 
 ```yaml
 build_script:
-- cmd: if not "%build%"=="msvc" bash -lc "cd /c/projects/mipt-mips/simulator/; make BOOST_POSTFIX=-mt mipt-mips test"
+- cd C:\projects\MIPT-MIPS\simulator\build
+- if not "%build%"=="msvc" cmake .. -G "MSYS Makefiles"
+- if not "%build%"=="msvc" bash -lc "cd /c/projects/mipt-mips/simulator/build; make"
 ```
 
-We use same dummy scenario for 'testing':
+We use same scenario for testing:
 
 ```yaml
 test_script:
-- cmd: cd C:\projects\MIPT-MIPS\simulator
-- cmd: dir mipt-mips.exe
+- ctest -C Release --verbose
 ```
 
 ## Clang
