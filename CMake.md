@@ -151,3 +151,10 @@ and use special comand `target_link_libraries` to link libary:
 **Notice: not all libraries can be linked in that way.** Only those which have `Find%libraryname%.cmake` could be found using `find_package`. For example, libelf doesn't have. But in that case plan is the same: find path to headers and path to binary library and then `include_directories` and `target_link_libraries`. How to find these paths watch: `find_path`, `find_library`.
 
 ### How make an library in subdirectory and link it with the main program
+
+
+# Further Reading
+[CMake latest documentation](https://cmake.org/cmake/help/latest/)
+[CMake Tutorials](https://cmake.org/cmake-tutorial/)
+[CMake Tutorial](https://neerc.ifmo.ru/wiki/index.php?title=CMake_Tutorial) (RUS)
+[Введение в CMake / Хабрахабр](https://habrahabr.ru/post/155467/) (RUS)
