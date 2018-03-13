@@ -1,7 +1,8 @@
 _This page is maintained by [Konstantin Soshin](https://github.com/soshink)_
 
 ----
-# About CMake
+![](https://habrastorage.org/getpro/habr/post_images/629/110/019/6291100193702d4032d7e69ecc4f04f4.png)
+# About CMake 
 
 **CMake** is a cross-platform free and open-source software for managing the build process of software. It is used in conjunction with native build environments such as make, Apple's Xcode, and Microsoft Visual Studio. It has minimal dependencies, requiring only a C++ compiler on its own build system
 
@@ -122,13 +123,11 @@ Moreover, there are a lot of built-in variables, that provide information, chang
 Watch [MOAR](https://cmake.org/cmake/help/latest/manual/cmake-variables.7.html) variables.
 
 ### Including directories with headers
-
 If you want your header-files (*.h) to be searched in special directories, you can list it in `include_directories`:
 ```CMake
    include_directories("headers/myheaders" "/usr/include" "blahblah")
 ```
-### Very important: including libraries
-
+### Very important: searching and including libraries
 Let's learn how to search and connect libraries with cmake using Boost as an example
 ```CMake
    set(Boost_USE_STATIC_LIBS OFF)
@@ -144,17 +143,157 @@ Suppose we need the components of boost called `chrono` (a library for working w
    include_directories(${Boost_INCLUDE_DIRS})
 ```
 
-and use special comand `target_link_libraries` to link libary:
+and use special comand `target_link_libraries` to link library:
 ```CMake
    target_link_libraries(Myproject ${Boost_LIBRARIES})
 ```
 **Notice: not all libraries can be linked in that way.** Only those which have `Find%libraryname%.cmake` could be found using `find_package`. For example, libelf doesn't have. But in that case plan is the same: find path to headers and path to binary library and then `include_directories` and `target_link_libraries`. How to find these paths watch: `find_path`, `find_library`.
 
-### How make an library in subdirectory and link it with the main program
+### How make a library in a subdirectory and link it with the main program
+For example, in `./` we have `main.cpp`, in `./mymath` we have `mymath.h` where our math functions are declared and `mymath1.cpp`, `mymath2.cpp`, `mymath3.cpp` where they are realized. So, how should we build that project? The first solution seems obvious: put all sources to `add_executable` and that's all.
+
+./CMakeLists.txt:
+```CMake
+   # First variant
+   cmake_minimum_required (VERSION 2.6)
+   project (calc)
+
+   set(SRC main.cpp mymath/mymath1.cpp mymath/mymath2.cpp mymath/mymath3.cpp)
+   set(HEADERS mymath/mymath.h)
+
+   add_executable(cartcalc ${SRC})
+   include_directories(${HEADERS})
+```
+But it is more convenient to organize our math files to one library using `add_library` and then just link it using `target_link_library`:
+
+./CMakeLists.txt
+```CMake
+   # Second variant
+   cmake_minimum_required (VERSION 2.6)
+   project (calc)
+
+   set(SRC mymath/mymath1.cpp mymath/mymath2.cpp mymath/mymath3.cpp)
+   set(HEADERS mymath/mymath.h)
+   
+   add_library(math STATIC ${SRC})
+
+   add_executable(calc main.cpp)
+   target_link_library(calc math)
+
+   include_directories(${HEADERS})
+```
+
+Another and the most well-styled variant is to have two `CMakeLists.txt`: the first is for our `math` library, and the second is the main `CMakeLists.txt` for the whole project, which will call the first one using `add_subdirectory`:
+
+./CMakeLists.txt
+```CMake
+   #Third variant
+   cmake_minimum_required (VERSION 2.6)
+   project (calc)
+
+   set(SRC main.cpp)
+   set(HEADERS mymath/mymath.h)
+
+   add_executable(calc ${SRC})
+
+   add_subdirectory(mymath)
+   target_link_library(calc math)
+
+   include_directories(${HEADERS})
+```
+
+./mymath/CMakeLists.txt
+```CMake
+   cmake_minimum_required (VERSION 2.6)
+   project (math)
+
+   set(SRC mymath1.cpp mymath2.cpp mymath3.cpp)
+   set(HEADERS mymath/mymath.h)
+
+   add_library(math STATIC ${SRC})
+```
+
+### Defining macroses for compiler (-D flag)
+`add_definitions(-DSOME_IMPORTANT_DEFINITION)` this command adds -D define flags to the compilation of source files. It is intended to add preprocessor definitions.
+
+# We need to go deeper
+## Сonditions, cycles, and other features 
+
+### if(), else(), elseif()
+Conditionally execute a group of commands. Typical usage:
+```CMake
+   if(expression1)
+     COMMAND1(...)
+     COMMAND2(...)
+   elseif(expression2)
+     COMMAND3(...)
+     COMMAND4(...)
+   else(expression3)
+     COMMAND5(...)
+     COMMAND6(...)
+   endif()
+```
+Possible expressions are: 
+  * `if(<constant>)`
+  * `if(<variable>)`
+  * `if(NOT <expr>)`
+  * `if(<expr1> OR/AND <expr2>)`
+
+Whatch more in [documentation](https://cmake.org/cmake/help/latest/command/if.html)
+
+### list()
+It is quite easy to handle a lot of objects (for example source files) organizing them into lists. [`list`](https://cmake.org/cmake/help/latest/command/list.html) provide operations with them.
+
+### foreach()
+It is a good way to process a lot objects (for example source files). [`foreach()`](https://cmake.org/cmake/help/latest/command/foreach.html) evaluates a group of commands for each value in a list.
+
+### string()
+Sometimes you need to do some operations with strings. For example you want to transform source file's name to object file's, our to replace some part(s) of filename. [`string()`](https://cmake.org/cmake/help/latest/command/string.html) may help you.
+
+### Example
+[`CMakeLists.txt`](https://github.com/MIPT-ILab/mipt-mips/blob/master/simulator/CMakeLists.txt) in [our](https://github.com/MIPT-ILab/mipt-mips) project can serve as an example of usage `foreach` and `string`.
+
+```CMake
+   # Here TESTS contains all source directories with unit tests
+   foreach(ITER IN LISTS TESTS) # cycle begins
+       
+       # each name from TESTS is concatinates with string "/t/*.*"
+       string(CONCAT GLOBBING_EXPR ${ITER} "/t/*.*")
+       
+       # watch below about file manupulations. Here in INPFILES we get all files from the current directory from 
+       # TESTS
+       file(GLOB INPFILES LIST_DIRECTORIES false ${GLOBBING_EXPR})
+
+
+       foreach(ITER2 IN LISTS INPFILES)
+           # copy each name from INPFILES to directory where building is happening now
+           file(COPY ${ITER2} DESTINATION ./.)
+       endforeach()
+       
+       # each name from TESTS concatinates with the string "/t/unit_test.cpp"
+       string(CONCAT SRC_UNIT_TEST ${ITER} "/t/unit_test.cpp")
+
+       # replace all "/" to "_" in each filename
+       string(REGEX REPLACE "/" "_"  EXEC_NAME_NOTFULL ${ITER})
+
+       # another concatination
+       string(CONCAT EXEC_NAME ${EXEC_NAME_NOTFULL} "_test")
+    
+       add_executable(${EXEC_NAME} ${SRC_UNIT_TEST})
+       target_link_libraries(${EXEC_NAME} gtest mipt-mips-src ${Boost_LIBRARIES} ${LIBELF_LIBRARIES})
+       add_test(NAME ${EXEC_NAME} COMMAND ${EXEC_NAME})
+
+   endforeach()
+```
+
+### File manipulations
+Someties it really necessary to work with files (searching, copying, creating, reading and writing them).
+Copying, creating, etc are provided by function [`file`](https://cmake.org/cmake/help/latest/command/file.html)(watch example above).
+For searching files there are some specialized functions:[`find_file`](https://cmake.org/cmake/help/latest/command/find_file.html), [`find_library`](https://cmake.org/cmake/help/latest/command/find_library.html), [`find_path`](https://cmake.org/cmake/help/latest/command/find_path.html), [`find_program`](https://cmake.org/cmake/help/latest/command/find_program.html) 
+
+## Testing and CTest
 
 _WIP on that part_
-
-----
 
 # Further Reading
 
