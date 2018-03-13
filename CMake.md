@@ -29,7 +29,7 @@ For example you have `src.cpp` source file. First, you need to create a file for
 ## Building the project
 
 ### Simple variant
-Type `cmake CMakeLists.txt` (you can also pass directory path to CMakeLists.txt by cmake argument `cmake ./.` or `cmake ./path/to/my/cmake/` - watch below). CMake will generate all necessary files and create Makefile in the __***current directory***__:
+Type `cmake CMakeLists.txt` (you can also pass directory path to CMakeLists.txt by cmake argument `cmake ./.` or `cmake ./path/to/my/cmake/` - see below). CMake will generate all necessary files and create Makefile in the __***current directory***__:
 
 ```bash
    default_user@default-user:~/myproject$ cmake CMakeLists.txt
@@ -87,7 +87,7 @@ If the version of cmake is less than 2.6, it will not work. To write this comman
    project(Myproject)
 ```
 
-Indicates that this cmake file is the root of some project. Stores the name in the `PROJECT_NAME` variable. Additionally this sets variables `PROJECT_SOURCE_DIR`, `<PROJECT-NAME>_SOURCE_DIR`, `PROJECT_BINARY_DIR`, `<PROJECT-NAME>_BINARY_DIR`(watch next paragraph about variables).
+Indicates that this cmake file is the root of some project. Stores the name in the `PROJECT_NAME` variable. Additionally this sets variables `PROJECT_SOURCE_DIR`, `<PROJECT-NAME>_SOURCE_DIR`, `PROJECT_BINARY_DIR`, `<PROJECT-NAME>_BINARY_DIR`(see next paragraph about variables).
 
 ### Variables
 In CMake you can create text variables. Command
@@ -102,7 +102,7 @@ will write value `The variable's value` to variable `MYVAR`. To use the value so
    set(MYVAR "${MYVAR} is 42")
 ```
 
-**Variables are actively used by various libraries - to set flags, build / link parameters** (watch paragraph below about libraries). 
+**Variables are actively used by various libraries - to set flags, build / link parameters** (see paragraph below about libraries). 
 
 Quite beautiful variant of CMakeLists.txt with separate list of sources in vatiable:
 ```CMake
@@ -121,7 +121,7 @@ Moreover, there are a lot of built-in variables, that provide information, chang
   * `CMAKE_LIBRARY_OUTPUT_DIRECTORY` - Where to put all the `LIBRARY` target files when built
   * `CMAKE_ARCHIVE_OUTPUT_DIRECTORY` - Where to put all the ARCHIVE target files when built.
 
-Watch [MOAR](https://cmake.org/cmake/help/latest/manual/cmake-variables.7.html) variables.
+See [MOAR](https://cmake.org/cmake/help/latest/manual/cmake-variables.7.html) variables.
 
 ### Including directories with headers
 If you want your header-files (*.h) to be searched in special directories, you can list it in `include_directories`:
@@ -139,7 +139,7 @@ Suppose we need the components of boost called `chrono` (a library for working w
 ```CMake 
    find_package(Boost COMPONENTS chrono filesystem REQUIRED)
 ```
-`REQUIRED` indicates that the library is necessary for the project. Then we will have automatically defined such variables: `Boost_INCLUDE_DIRS` - path to headers connected with necessary components, `Boost_LIBRARIES` - path to binary library. Then we include directories with headers:
+`REQUIRED` indicates that the library is necessary for the project. Then we will have automatically defined these variables: `Boost_INCLUDE_DIRS` - path to headers connected with necessary components, `Boost_LIBRARIES` - path to binary library. Then we include directories with headers:
 ```CMake
    include_directories(${Boost_INCLUDE_DIRS})
 ```
@@ -148,7 +148,7 @@ and use special comand `target_link_libraries` to link library:
 ```CMake
    target_link_libraries(Myproject ${Boost_LIBRARIES})
 ```
-**Notice: not all libraries can be linked in that way.** Only those which have `Find%libraryname%.cmake` could be found using `find_package`. For example, libelf doesn't have. But in that case plan is the same: find path to headers and path to binary library and then `include_directories` and `target_link_libraries`. How to find these paths watch: `find_path`, `find_library`.
+**Notice: not all libraries can be linked in that way.** Only those which have `Find%libraryname%.cmake` could be found using `find_package`. For example, libelf doesn't have. But in that case plan is the same: find path to headers and path to binary library and then `include_directories` and `target_link_libraries`. How to find these paths see: `find_path`, `find_library`.
 
 ### How make a library in a subdirectory and link it with the main program
 For example, in `./` we have `main.cpp`, in `./mymath` we have `mymath.h` where our math functions are declared and `mymath1.cpp`, `mymath2.cpp`, `mymath3.cpp` where they are realized. So, how should we build that project? The first solution seems obvious: put all sources to `add_executable` and that's all.
@@ -241,13 +241,13 @@ Possible expressions are:
   * `if(NOT <expr>)`
   * `if(<expr1> OR/AND <expr2>)`
 
-Whatch more in [documentation](https://cmake.org/cmake/help/latest/command/if.html)
+Learn more in [documentation](https://cmake.org/cmake/help/latest/command/if.html)
 
 ### list()
 It is quite easy to handle a lot of objects (for example source files) organizing them into lists. [`list`](https://cmake.org/cmake/help/latest/command/list.html) provide operations with them.
 
 ### foreach()
-It is a good way to process a lot objects (for example source files). [`foreach()`](https://cmake.org/cmake/help/latest/command/foreach.html) evaluates a group of commands for each value in a list.
+It is a good way to process a lot of objects (for example source files). [`foreach()`](https://cmake.org/cmake/help/latest/command/foreach.html) evaluates a group of commands for each value in a list.
 
 ### string()
 Sometimes you need to do some operations with strings. For example you want to transform source file's name to object file's, our to replace some part(s) of filename. [`string()`](https://cmake.org/cmake/help/latest/command/string.html) may help you.
@@ -262,7 +262,7 @@ Sometimes you need to do some operations with strings. For example you want to t
        # each name from TESTS is concatinates with string "/t/*.*"
        string(CONCAT GLOBBING_EXPR ${ITER} "/t/*.*")
        
-       # watch below about file manupulations. Here in INPFILES we get all files from the current directory from 
+       # see below about file manupulations. Here in INPFILES we get all files from the current directory from 
        # TESTS
        file(GLOB INPFILES LIST_DIRECTORIES false ${GLOBBING_EXPR})
 
@@ -289,8 +289,8 @@ Sometimes you need to do some operations with strings. For example you want to t
 ```
 
 ### File manipulations
-Someties it really necessary to work with files (searching, copying, creating, reading and writing them).
-Copying, creating, etc are provided by function [`file`](https://cmake.org/cmake/help/latest/command/file.html)(watch example above).
+Someties it is really necessary to work with files (searching, copying, creating, reading and writing them).
+Copying, creating, etc are provided by function [`file`](https://cmake.org/cmake/help/latest/command/file.html)(see example above).
 For searching files there are some specialized functions:[`find_file`](https://cmake.org/cmake/help/latest/command/find_file.html), [`find_library`](https://cmake.org/cmake/help/latest/command/find_library.html), [`find_path`](https://cmake.org/cmake/help/latest/command/find_path.html), [`find_program`](https://cmake.org/cmake/help/latest/command/find_program.html) 
 
 ## Testing and CTest
