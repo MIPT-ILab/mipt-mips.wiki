@@ -15,6 +15,7 @@ _This page is maintained by [Konstantin Soshin](https://github.com/soshink)_
   * CMake can generate project files for several prominent IDEs, such as Microsoft Visual Studio, Xcode, and Eclipse CDT. It can also produce build scripts for MSBuild or NMake on Windows; Unix Make on Unix-like platforms such as Linux, macOS, and Cygwin; and Ninja on both Windows and Unix-like platforms.
 
 # Basics of CMake 
+
 ## First iteration
 
 For example you have `src.cpp` source file. First, you need to create a file for cmake, which is usually called `CMakeLists.txt`, and write this here:
@@ -217,6 +218,7 @@ Another and the most well-styled variant is to have two `CMakeLists.txt`: the fi
 `add_definitions(-DSOME_IMPORTANT_DEFINITION)` this command adds -D define flags to the compilation of source files. It is intended to add preprocessor definitions.
 
 # We need to go deeper
+
 ## Сonditions, cycles, and other features 
 
 ### if(), else(), elseif()
