@@ -31,7 +31,7 @@ We thank all the students participated in MIPT-MIPS through these years:
 | :----: | :----: | :----: | :----: | :----: | :----: |
 | Dmitry Borody | Andrey Alehin | Semyon Abramov | Grigoriy Chirkov | Ivan Karasev ||
 | Andrey Kochetygov | Fofanov Vladislav | Ilya Belikov | Dmitriy Gaynullin | Georgiy Korepanov ||
-| Alexander Kravtcov | Nikita Grevcev | Ermilov Dmitry | Taras Khakhulin | Aleksey Piskunov ||
+| Alexander Kravtcov | Nikita Grevcev | Dmitry Ermilov | Taras Khakhulin | Aleksey Piskunov ||
 | Elena Limonova | Aleksei Gusarov | Ilya Goncharov | Diana Kiseleva | Ilya Selnitsky ||
 | Timur Mullayanov | Sergey Isupov | Kirill Korolev | Denis Koposov | Aleksandr Seppar ||
 | Erwin Neufeld | Aleksandr Kayda | Ivan Kunakhov | Ilya Krotov | Anton Sidorenko ||
