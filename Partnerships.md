@@ -21,7 +21,7 @@ In 2017, two seminars were delivered to **[Lomonosov Moscow State University](ht
 
 ## MIPS
 
-**[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.mips.com/) University Programme visited MIPT-ILab in September 2017. _TBD_
+**[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.mips.com/) University Programme visited MIPT-ILab in September 2017.
 
 ## Related MIPT-ILab projects
 
