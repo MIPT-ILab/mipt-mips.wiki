@@ -19,10 +19,12 @@
     * [Iterators overview](Iterators-overview)
     * [Smart Pointers overview](Smart-Pointers-overview)
   * Simulator development tools
+    * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [C++ Build Flow](Cpp-Build)
     * [Makefiles](Makefiles)
     * [CMake](CMake)
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
+    * [Markdown BKMs](github-markdown-bkms)
   * Simulator development methodology
     * [Code guidelines](Code-guidelines)
     * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
@@ -39,9 +41,6 @@
      * [Data bypass and Scoreboard](Data-Bypass-and-Scoreboard)
   * Studies
      * [Cache associativity](cache-associativiy-studies)
-  * Team work
-     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
-     * [Markdown BKMs](github-markdown-bkms)
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
      * [Partnerships](Partnerships)
