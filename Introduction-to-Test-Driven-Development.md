@@ -166,3 +166,29 @@ q.pop();
 ASSERT_TRUE(queue.empty()); // Must be empty now
 ASSERT_EQ(queue.size(), 0); // Must have zero size
 ```
+
+## Testing internal methods of class
+
+Some classes have complicated internal methods which we might want to test prior to testing their interfaces. The good example is `RF` class: it has internal `std::array` and accessing methods, then it has `read` and `write` methods which operate with `MIPSRegister`, and externally visible methods communicating with `MIPSInstr`. MIPS instruction class is already complicated, so our intention is to test RF without it.
+
+How is it possible? There are two ways:
+
+1. Hacker way. Never do this at home.
+```c++
+#define private public
+#include "../rf.h"
+#undef private
+```
+
+2. More safe and elegant way is to move methods you want to test to **protected** scope and define a following class in `unit_test.cpp`:
+
+```c++
+class TestRF : public RF {
+public:
+    // ctors
+
+    // list of methods you want to use from basic class
+    using RF::read;
+    using RF::write;
+};
+```
