@@ -77,6 +77,7 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 | I             | 2                           | 16 bits            | `EEEEEEss sssttttt`<br/>`CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
 | J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA`<br/>`AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
 | Special2      | 3                           | 5 bits             | `011100ss sssttttt`<br/>`dddddSSS SSffffff` | MIPS32 extenstions |
+| Special3      | 3                           | 5 bits             | `011111ss sssttttt`<br/>`dddddSSS SSffffff` | MIPS32 secret instructions |
 
 ----
 # Cards
