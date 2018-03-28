@@ -6,8 +6,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ### Accumulating multiplication [(#282)](https://github.com/MIPT-ILab/mipt-mips/issues/282)
 
-* `madd`
-* `maddu`
 * `msub`
 * `msubu`
 
@@ -135,6 +133,8 @@ _No atomicity warranty provided_
 * `lhu`
 * `lui`
 * `lw`
+* `madd`
+* `maddu`
 * `mfhi`
 * `mflo`
 * `movn`
