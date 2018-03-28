@@ -157,7 +157,7 @@ You can always use _find and replace_ feature of editors or regular expression: 
 
 ## Exceptions and error handling
 
-We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed with [Google Code Style opinion on exceptions](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Exceptions).
+We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed with [Google Code Style opinion on exceptions](https://google.github.io/styleguide/cppguide.html#Exceptions).
 
 We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros
 
