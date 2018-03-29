@@ -18,7 +18,7 @@ _For the full simulator changelist, please check [our releases page](https://git
 * **2015:** MIPS disassembler, functional model
 * **2016:** Performance model, standalone cache simulator
 * **2017:** Branch prediction
-* **2018:** Simulation speed improvements, new instructions and traces
+* **2018:** Instruction cache, data bypass, new instructions
 
 ### Roadmap
 
