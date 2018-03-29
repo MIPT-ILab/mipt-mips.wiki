@@ -4,11 +4,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ## Unsupported Instructions
 
-### Accumulating multiplication [(#282)](https://github.com/MIPT-ILab/mipt-mips/issues/282)
-
-* `msub`
-* `msubu`
-
 ### Unaligned memory access [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
 
 * `lwl`
@@ -139,6 +134,8 @@ _No atomicity warranty provided_
 * `mflo`
 * `movn`
 * `movz`
+* `msub`
+* `msubu`
 * `mthi`
 * `mtlo`
 * `mul`
