@@ -14,5 +14,6 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR clang/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)** — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
   * **[PR clang/36284](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
  for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging [#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)
-* Visual Studio bugs:
-  * **[225040](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive UB shifting in unreachable code.
+* Bugs for bitwise operations:
+  * **[Visual Studio 225040](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
+  * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — Clang-Tidy blames common C++ expression "1u << 2" as it contains a signed integer literal
