@@ -1,3 +1,7 @@
+_This page is maintained by [Igor Smirnov](https://github.com/igorsmir-ilab)_
+
+---
+
 ### Introduction
 
 #### Git
