@@ -60,6 +60,8 @@
 
 #### Studies
 * [Cache associativity](Cache-associativiy-studies)
+* [IPC sensitivity to cache line size](IPC-sensitivity-to-cache-line-size)
+
 ---
 ### [Useful books](Useful-Books)
 ---
