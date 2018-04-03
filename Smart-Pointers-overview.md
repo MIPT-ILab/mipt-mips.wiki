@@ -1,5 +1,7 @@
 _This page was created by [Boris Belousov](https://github.com/b4be1) in 2011 for MDSP project. While it was published in GoogleCode, it had a great success on the Internet. I have updated things as C++11 was released since. — Pavel Kryukov_
 
+----
+
 # Introduction #
 
 Smart Pointers can greatly **simplify C++ development**. Chiefly, they provide **automatic memory management** close to more restrictive languages (like C# or VB), but there is much more they can do.
