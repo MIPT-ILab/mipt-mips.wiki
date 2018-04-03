@@ -1,5 +1,7 @@
 _This page is maintained by [George Korepanov](https://github.com/gkorepanov)_
 
+----
+
 # Introduction
 
 The Branch Prediction Unit is a digital circuit that tries to guess which way a branch (e.g. an if-then-else structure) will go before this is known for sure, thus enabling the **fetch** unit to continue fetching instructions without stalling the pipeline.
