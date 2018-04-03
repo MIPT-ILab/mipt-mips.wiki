@@ -9,6 +9,7 @@ _What is cache line size, what are expected effects and drawbacks?_
 ### Methodology
 
 _What cache do we study, what trace do we use?_
+_How can one reproduce your results?_
 
 ### Results
 
