@@ -41,6 +41,7 @@
      * [Data bypass and Scoreboard](Data-Bypass-and-Scoreboard)
   * Studies
      * [Cache associativity](cache-associativiy-studies)
+     * [IPC sensitivity to cache line size](IPC-sensitivity-to-cache-line-size)
   * [Useful Books](UsefulBooks)
   * [About Us](About-Us)
      * [Partnerships](Partnerships)
