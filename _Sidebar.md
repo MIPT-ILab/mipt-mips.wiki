@@ -42,7 +42,7 @@
   * Studies
      * [Cache associativity](cache-associativiy-studies)
      * [IPC sensitivity to cache line size](IPC-sensitivity-to-cache-line-size)
-  * [Useful Books](UsefulBooks)
+  * [Useful Books](Useful-Books)
   * [About Us](About-Us)
      * [Partnerships](Partnerships)
      * [Bugs reported](Bugs-reported)
