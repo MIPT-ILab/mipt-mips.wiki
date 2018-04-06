@@ -73,6 +73,13 @@ Now binary `myproject` and all build files(`CMakeCache.txt`, `cmake_install.cmak
 
 ***Briefly: `mkdir ./build && cd ./build`, then `cmake <path_to_CMakeLists.txt>`, then `make`***
 
+### Some remarks about rebuild 
+CMake designed in such way, that you may invoke it only once: when you first configure your project. 
+After the first configuration the only command you ever need to run is your build command (make). It will detect changes in the build system, 
+automatically regenerate all necessary files and compile the end result. The user does not need to care. 
+
+In other words, you shouldn't re-run CMake when you add new *.cpp, header, or have an intention to do some change inside.
+
 ## Second iteration
 
 ### Specifying the required version of cmake
@@ -293,9 +300,25 @@ Someties it is really necessary to work with files (searching, copying, creating
 Copying, creating, etc are provided by function [`file`](https://cmake.org/cmake/help/latest/command/file.html)(see example above).
 For searching files there are some specialized functions:[`find_file`](https://cmake.org/cmake/help/latest/command/find_file.html), [`find_library`](https://cmake.org/cmake/help/latest/command/find_library.html), [`find_path`](https://cmake.org/cmake/help/latest/command/find_path.html), [`find_program`](https://cmake.org/cmake/help/latest/command/find_program.html) 
 
-## Testing and CTest
+## CTest
 
-_WIP on that part_
+CMake has support for adding tests to a project: 
+
+[```enable_testing()```](https://cmake.org/cmake/help/latest/command/enable_testing.html?highlight=i)
+
+This adds another build target, which is test for Makefile generators, or RUN_TESTS for integrated development environments (like Visual Studio). From that point on, you can use the ADD_TEST command to add tests to the project: 
+
+[```add_test( testname Exename arg1 arg2 ... )```](https://cmake.org/cmake/help/latest/command/add_test.html#command:add_test)
+
+Once you have built the project, you can execute all tests via
+
+```make test```
+
+with Makefile generators, or by rebuilding the RUN_TESTS target in your IDE. Internally this runs CTest to actually perform the testing; you could just as well execute
+
+```ctest```
+
+in the binary directory of your build. 
 
 # Further Reading
 
