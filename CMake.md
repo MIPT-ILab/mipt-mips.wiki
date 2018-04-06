@@ -71,7 +71,7 @@ As it stated above, the main feature is that CMake can handle out-of-place build
 ```
 Now binary `myproject` and all build files(`CMakeCache.txt`, `cmake_install.cmake`, etc) are in `/build` and aren't mixed with other source files.
 
-***Briefly: `mkdir ./build && cd ./build`, then `cmake <path_to_CMakeLists>.txt`, then `make`***
+***Briefly: `mkdir ./build && cd ./build`, then `cmake <path_to_CMakeLists.txt>`, then `make`***
 
 ## Second iteration
 
