@@ -4,10 +4,8 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ## Unsupported Instructions
 
-### Unaligned memory access [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
+### Unaligned memory stores [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
 
-* `lwl`
-* `lwr`
 * `swl`
 * `swr`
 
@@ -128,6 +126,8 @@ _No atomicity warranty provided_
 * `lhu`
 * `lui`
 * `lw`
+* `lwl`
+* `lwr`
 * `madd`
 * `maddu`
 * `mfhi`
