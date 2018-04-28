@@ -17,4 +17,4 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Proposals for better detection of undefined behavior in bitwise operations:
   * **[Visual Studio 225040](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
   * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — Clang-Tidy blames common C++ expression `1u << 2` as it contains a signed integer literal.
-  * **[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)** — Clang-Tidy warns about signed operands of bitwise operators, but does not warn about signed operands of bitwise assignment operators (`&=, |=, ^=, <<=, >>=`)
+  * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — Clang-Tidy warns about signed operands of bitwise operators, but does not warn about signed operands of bitwise assignment operators (`&=, |=, ^=, <<=, >>=`)
