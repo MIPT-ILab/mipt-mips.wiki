@@ -1,8 +1,6 @@
   * [Main Page](Home)
   * Lectures
     * [Lectures 2017](https://mipt-ilab.github.io/mipt-mips/)
-    * [Lectures 2016](Lectures-on-the-computer-architecture-in-2016)
-    * [Lectures 2015](Lectures-on-the-computer-architecture-in-2015)
     * [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
     * [Archive](Lectures-archive)
   * Getting started
