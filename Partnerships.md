@@ -14,9 +14,9 @@ In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU
 
 ## MSU
 
-In 2017, two seminars were delivered to **[Lomonosov Moscow State University](https://www.msu.ru/en/)** students at the department of Mathematical Cybernetics at the faculty of Computational Mathematics and Cybernetics:
- * Day 1: Memory Hierarchy
- * Day 2: Out-of-Order Execution and Branch Prediction
+In 2017, two seminars were delivered to **[Lomonosov Moscow State University](https://www.msu.ru/en/)** students at the department of Mathematical Cybernetics at the faculty of Computational Mathematics and Cybernetics. Slides are available on GitHub:
+ * Day 1: [Memory Hierarchy](https://github.com/MIPT-ILab/ca-lectures/blob/master/msu/Seminar_01__24_Nov__Caches__No_audio.pptx?raw=true)
+ * Day 2: [Out-of-Order Execution and Branch Prediction](https://github.com/MIPT-ILab/ca-lectures/blob/master/msu/Seminar_02__15_Dec__Out-of-Order__No_audio.pptx?raw=true)
 
 ## MIPS
 
