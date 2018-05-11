@@ -49,6 +49,11 @@ We thank all the students participated in MIPT-MIPS through these years:
 |  |  | Alexey Sidorov | | ||
 |  |  | Mikhail Tvere | | ||
 
+
+| 2018/2019 |
+| :----: |
+||
+
 ## GitHub community
 
 Additionally, we thank GitHub users for their feedback and corrections:
