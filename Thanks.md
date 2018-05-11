@@ -29,17 +29,17 @@ We thank all the students participated in MIPT-MIPS through these years:
 
 | 2012/2013 | 2013/2014 | 2014/2015 | 2015/2016 | 2016/2017 | 2017/2018 |
 | :----: | :----: | :----: | :----: | :----: | :----: |
-| Dmitry Borody | Andrey Alehin | Semyon Abramov | Grigoriy Chirkov | Ivan Karasev ||
-| Andrey Kochetygov | Fofanov Vladislav | Ilya Belikov | Dmitriy Gaynullin | Georgiy Korepanov ||
-| Alexander Kravtcov | Nikita Grevcev | Dmitry Ermilov | Taras Khakhulin | Aleksey Piskunov ||
-| Elena Limonova | Aleksei Gusarov | Ilya Goncharov | Diana Kiseleva | Ilya Selnitsky ||
-| Timur Mullayanov | Sergey Isupov | Kirill Korolev | Denis Koposov | Aleksandr Seppar ||
-| Erwin Neufeld | Aleksandr Kayda | Ivan Kunakhov | Ilya Krotov | Anton Sidorenko ||
-| Alexander Patushin | Alex Khatskevich | Oleg Ladin | Igor Kuzmin | Vladislav Smirnov ||
-| Ilya Perepechkin | Konychev Valery| Mikhail Lyubogoschev | Ilya Levitskiy | ||
-| Pavel Poroshin | Petr Kurapov | Igor Matveev | Grigoriy Melnikov | ||
-| Alexander Rozhnyov |  Pavel Lysenko | Andrey Nasonov | Albert Nagapetyan | ||
-| Yuri Samarin | Anton Mitrokhin | Vladimir Panov | Aleksandr Paramonov | ||
+| Dmitry Borody | Andrey Alehin | Semyon Abramov | Grigoriy Chirkov | Ivan Karasev | Yan Logovsky |
+| Andrey Kochetygov | Fofanov Vladislav | Ilya Belikov | Dmitriy Gaynullin | Georgiy Korepanov | Denis Los |
+| Alexander Kravtcov | Nikita Grevcev | Dmitry Ermilov | Taras Khakhulin | Aleksey Piskunov | Aleksandr Misevich |
+| Elena Limonova | Aleksei Gusarov | Ilya Goncharov | Diana Kiseleva | Ilya Selnitsky | Kirill Nedostoev |
+| Timur Mullayanov | Sergey Isupov | Kirill Korolev | Denis Koposov | Aleksandr Seppar | Andrey Pokrovsky |
+| Erwin Neufeld | Aleksandr Kayda | Ivan Kunakhov | Ilya Krotov | Anton Sidorenko | Konstantin Soshin |
+| Alexander Patushin | Alex Khatskevich | Oleg Ladin | Igor Kuzmin | Vladislav Smirnov | Alexey Steksov |
+| Ilya Perepechkin | Konychev Valery| Mikhail Lyubogoschev | Ilya Levitskiy | | Andrew Sultan |
+| Pavel Poroshin | Petr Kurapov | Igor Matveev | Grigoriy Melnikov | | Ivan Tetyushkin |
+| Alexander Rozhnyov |  Pavel Lysenko | Andrey Nasonov | Albert Nagapetyan | | Aleksandr Timofeev |
+| Yuri Samarin | Anton Mitrokhin | Vladimir Panov | Aleksandr Paramonov | | Daniil Yarovoy |
 |  | Stephan Rybakov | Denis Prokopenko | Viktor Prutyanov | ||
 |  | Ilya Solomatin | Alexander Pronin | Aleksandr Shashev | ||
 |  |  | Andrey Romanenkov | Rafael Tvelov | ||
