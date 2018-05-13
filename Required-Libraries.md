@@ -56,4 +56,6 @@ pacman --needed --noconfirm -S mingw-w64-x86_64-boost # 64 bit
 
 ### MS Visual Studio
 
-You have to build Boost manually, but there is a full manual on [Boost web site](http://www.boost.org/doc/libs/1_64_0/more/getting_started/windows.html) 
+You have to download Boost manually, but there is a full manual on [Boost web site](http://www.boost.org/doc/libs/1_64_0/more/getting_started/windows.html) 
+
+We do not link MIPT-MIPS to Boost libraries, so there is no need to build them, you need just set up Boost includes headers.
