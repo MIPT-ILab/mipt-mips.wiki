@@ -5,7 +5,7 @@ For creating MIPS test traces we use GNU binutils: assembler, linker, and objdum
 ----
 ## Get GNU Binutils from package repository
 
-If you use Debian or Ubuntu, you may get package with APT:
+If you use Debian or Ubuntu (including Windows Linux Subsystem), you may get package with APT:
 
 ```bash
 sudo apt-get install binutils-mips-linux-gnu
@@ -20,7 +20,7 @@ deb http://www.emdebian.org/debian squeeze main
 ----
 ## Build Binutils manually
 
-If you use OS X, Windows, or other operating systems, you have to build GNU binutils by your own.
+If you use OS X, MSys, or other operating systems, you have to build GNU binutils by your own.
 
 This cheat-sheet is based on this following instruction: <http://www.linux-mips.org/wiki/Toolchains#Roll-your-own>. See it if you have any problem or need more information.
 
