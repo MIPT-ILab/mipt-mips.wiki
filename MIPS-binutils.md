@@ -27,49 +27,34 @@ This cheat-sheet is based on this following instruction: <http://www.linux-mips.
 |Note: this instruction works only for Linux machines. It was verified on `Ubuntu 12.04.1 LTS (GNU/Linux 2.6.32-042stab084.26 x86_64)`.|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
-* Install prerequisties
-
-Binutils build requires some tools which may be not installed on your home system. It is advised to run a following command before build:
 ```bash
+# Install prerequisites 
 sudo apt-get install bison flex texinfo
-```
 
-* Get binutils sources
-
-Binutils sources are available as submodule in MIPT-MIPS:  
-```bash
+# Binutils sources are available as submodule in MIPT-MIPS
 git submodule init
 git submodule update
 cd binutils
-```
-Alternatively, you may download sources [from gnu.org FTP server](https://ftp.gnu.org/gnu/binutils/)
 
-* Create a folder where the binutils will be installed (can be any):  
-```bash
+# Alternatively, you may download sources from gnu.org FTP server: https://ftp.gnu.org/gnu/binutils/
+
+# Create a folder where the binutils will be installed (can be any)
 mkdir /opt/cross
-```  
-* Create a folder for a build process (can be any):  
-```bash
+
+# Create a folder for a build process (can be any):  
 cd /tmp
 mkdir build-binutils && cd build-binutils
-```  
-* Configure build (can dump a lot of info):
-```bash
+
+# Configure build (can dump a lot of info):
 /path/to/binutils/configure --target=mips-linux-gnu --prefix=/opt/cross --disable-gprof --disable-gdb --disable-werror
-```
-Note that we disabled build of `gprof` and `gdb` as we do not use them.
+# Note that we disabled build of `gprof` and `gdb` as we do not use them.
 
-* Make sources (can dump a lot of info):  
-```bash
+# Make sources (can dump a lot of info):  
 make
-```  
-* Install (can dump a lot of info, usually requires sudo):  
-```bash
-make install
-```
+  
+# Install (can dump a lot of info, usually requires sudo):  
+sudo make install
 
-After that you should now have the cross-binutils installed under `/opt/cross/bin/` with names prefixed by `mips-linux-gnu-`. Add them to `PATH` variable to have available:
-
-```
+# Update PATH variable to have binaries available:
 export PATH=$PATH;/opt/cross/bin
 ```
