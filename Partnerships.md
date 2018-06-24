@@ -4,6 +4,8 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 * 🇹🇷 **„CENG 2032 Computer Organization“** at [Muğla Sıtkı Koçman University](http://www.mu.edu.tr/)
 * 🇸🇰 **[„Architektúra počítačových systémov“](http://www2.fiit.stuba.sk/~bernat/aps/)** course at [Slovak University of Technology in Bratislava](http://www.stuba.sk/english.html).
 * 🇺🇦 **[Відкрита лабораторія електроніки „Lampa“](https://vk.com/kpi_lampa)** at [Igor Sikorsky Kyiv Polytechnic Institute](http://kpi.ua/en).
+* Additionally, we are thankful to **[Yuri Panchul](https://github.com/yuri-panchul)** who often promotes our course in social media.
+
 
 ## Yandex
 
@@ -20,9 +22,7 @@ In 2017, two seminars were delivered to **[Lomonosov Moscow State University](ht
 
 ## MIPS
 
-* MIPS keeps an eye on MIPT-MIPS project:
-  * **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.mips.com/) University Programme visited MIPT-ILab in September 2017.
-  * We are thankful to **[Yuri Panchul](https://github.com/yuri-panchul)** who often promotes our course in social media.
+* MIPS keeps an eye on MIPT-MIPS project. **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.mips.com/) University Programme visited MIPT-ILab in September 2017.
 
 ## Related MIPT-ILab projects
 
