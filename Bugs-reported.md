@@ -11,7 +11,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * ~~**[PR clang/35466](https://bugs.llvm.org/show_bug.cgi?id=35466)**~~ — Type deduction failure for explicit conversion operator with auto-deduced return type
   * ~~**[PR clang-tidy/35468](https://bugs.llvm.org/show_bug.cgi?id=35468)**~~ — Bogus warning about return type for templated assignment operator
 * C++17 bugs in LLVM
-  * **[PR clang/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)** — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
+  * ~~**[PR clang/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
   * **[PR clang/36284](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
  for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging [#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)
 * Proposals for better detection of undefined behavior in bitwise operations:
