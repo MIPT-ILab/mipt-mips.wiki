@@ -155,6 +155,25 @@ Tools\Options\Text Editor\C/C++\Tabs\Tab size: 4, Indent size 4:, Insert spaces 
 
 You can always use _find and replace_ feature of editors or regular expression: `%s/\t/    /g`
 
+## Memory management
+
+We do not use 'new'/'delete', except the lower-level classes.
+Instead, RAII memory management classes should be used, see our manual for [smart pointers](Smart-Pointers-overview).
+
+```c++
+void avoid()
+{ 
+    auto pointer = new MyClass(arg1, arg2);
+    // ...
+    delete pointer;
+}
+
+void prefer()
+{
+    auto pointer = std::make_unique<MyClass>(arg1, arg2);
+}
+```
+
 ## Exceptions and error handling
 
 We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed with [Google Code Style opinion on exceptions](https://google.github.io/styleguide/cppguide.html#Exceptions).
