@@ -14,6 +14,7 @@
     * [Pseudo-instructions](MIPS-pseudo-instructions)
     * [MARS syscalls](MARS-syscalls)
   * C++
+    * [C++ guidelines](Cpp-guidelines)
     * [Iterators overview](Iterators-overview)
     * [Smart Pointers overview](Smart-Pointers-overview)
   * Simulator development tools
@@ -24,7 +25,7 @@
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
     * [Markdown BKMs](github-markdown-bkms)
   * Simulator development methodology
-    * [Code guidelines](Code-guidelines)
+    * [Code style guidelines](Code-style-guidelines)
     * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
   * Functional simulator internals
      * [Functional memory model](Functional-memory-model)
