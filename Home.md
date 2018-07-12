@@ -40,7 +40,7 @@
 
 #### Simulator development methodology
 
-* [Code guidelines](Code-guidelines): code style that we use in our project.
+* [Code style guidelines](Code-style-guidelines): code style that we use in our project.
 * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
 #### Functional simulator internals
