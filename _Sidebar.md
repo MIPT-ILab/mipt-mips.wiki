@@ -17,16 +17,15 @@
     * [C++ guidelines](Cpp-guidelines)
     * [Iterators overview](Iterators-overview)
     * [Smart Pointers overview](Smart-Pointers-overview)
-  * Simulator development tools
-    * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
+  * Build and tools
     * [C++ Build Flow](Cpp-Build)
     * [Makefiles](Makefiles)
     * [CMake](CMake)
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
-    * [Markdown BKMs](github-markdown-bkms)
-  * Simulator development methodology
-    * [Code style guidelines](Code-style-guidelines)
     * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
+  * Communication
+    * [Code style guidelines](Code-style-guidelines)
+    * [Markdown BKMs](github-markdown-bkms)
   * Functional simulator internals
      * [Functional memory model](Functional-memory-model)
      * [MIPS Disassembler](MIPS-disassembler)
