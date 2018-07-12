@@ -31,16 +31,17 @@
 * [Iterators](Iterators-overview): a guide to C++ iterators.
 * [Smart Pointers](Smart-Pointers-overview): a guide to C++11 smart pointers with some motivation examples.
 
-#### Simulation development tools
+#### Communication
+
+* [Code style guidelines](Code-style-guidelines): code style that we use in our project.
+* [Markdown](Markdown-BKMs): best know methods to work with Markdown Wiki
+
+#### Build and tests
 
 * [C++ build](Cpp-Build): short introduction into C++ project build organization.
 * [Makefiles](Makefiles)
 * [CMake](CMake)
 * [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
-
-#### Simulator development methodology
-
-* [Code style guidelines](Code-style-guidelines): code style that we use in our project.
 * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
 #### Functional simulator internals
