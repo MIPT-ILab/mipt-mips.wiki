@@ -14,7 +14,7 @@ auto[flag, value] = foo( argument); // also nice
 
 ```
 
-### Integer types
+## Integer types
 
 We do not use predefined C++ types as they have bad-defined sizes. Instead, we use `<infra/types.h>` types:
 * `int8, int16, int32, int64`
@@ -25,11 +25,11 @@ For the most of the cases you have to use `uint32`. Smaller types must be used o
 * when they are explicitly required — like keeping an array of bytes or performing sign extension.
 * when you have to keep the data really dense — so far there are no such needs.
 
-### Namespaces
+## Namespaces
 
 To avoid namespace pollution and possible interference between libraries (e.g. Boost and STL) constructions like `using namespace std` are strictly prohibited.
 
-### Type deduction
+## Type deduction
 
 We use C++11 type deduction wherever possible:
 
@@ -38,7 +38,7 @@ auto inst = rp_decode_2_memory->read( cycle); // good
 FuncInstr inst = rp_decode_2_memory->read( cycle); // worse
 ```
 
-### Memory management
+## Memory management
 
 We do not use 'new'/'delete', except the lower-level classes.
 Instead, RAII memory management classes should be used, see our manual for [smart pointers](Smart-Pointers-overview).
@@ -57,7 +57,7 @@ void prefer()
 }
 ```
 
-### Exceptions and error handling
+## Exceptions and error handling
 
 We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed with [Google Code Style opinion on exceptions](https://google.github.io/styleguide/cppguide.html#Exceptions).
 
