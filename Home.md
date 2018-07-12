@@ -27,6 +27,7 @@
 
 #### C++
 
+* [C++ guidelines](Cpp-guidelines): what we use and what we do not use in C++
 * [Iterators](Iterators-overview): a guide to C++ iterators.
 * [Smart Pointers](Smart-Pointers-overview): a guide to C++11 smart pointers with some motivation examples.
 
