@@ -4,19 +4,26 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ## Unsupported Instructions
 
-### Unaligned memory stores [(#132)](https://github.com/MIPT-ILab/mipt-mips/issues/132)
-
-* `swl`
-* `swr`
-
 ### System call [(#122)](https://github.com/MIPT-ILab/mipt-mips/issues/122)
 
 * `syscall`
 * `break`
 * `sdbbp`
 
-### Double word arithmetic instructions [(#214)](https://github.com/MIPT-ILab/mipt-mips/issues/214)
+### MIPS IV Prefetches [(#235)](https://github.com/MIPT-ILab/mipt-mips/issues/235)
 
+* `pref`
+
+### Cache control
+
+* `cache`
+* `sync`
+* `synci`
+
+## Partially supported instructions
+
+### Double word arithmetic instructions [(#214)](https://github.com/MIPT-ILab/mipt-mips/issues/214)
+_No proper testing was performed, please report bugs if found_
 * `dadd`
 * `daddi`
 * `daddiu`
@@ -40,7 +47,7 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `dsubu`
 
 ### Double word memory instructions [(#215)](https://github.com/MIPT-ILab/mipt-mips/issues/215)
-
+_No proper testing was performed, please report bugs if found_
 * `ld`
 * `ldl`
 * `ldr`
@@ -50,18 +57,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 * `sd`
 * `sdl`
 * `sdr`
-
-### MIPS IV Prefetches [(#235)](https://github.com/MIPT-ILab/mipt-mips/issues/235)
-
-* `pref`
-
-### Cache control
-
-* `cache`
-* `sync`
-* `synci`
-
-## Partially supported instructions
 
 ### MIPS II conditional traps [(#130)](https://github.com/MIPT-ILab/mipt-mips/issues/130)
 
@@ -159,5 +154,7 @@ _No atomicity warranty provided_
 * `sub`
 * `subu`
 * `sw`
+* `swl`
+* `swr`
 * `xor`
 * `xori`
