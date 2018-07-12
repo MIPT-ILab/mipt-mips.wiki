@@ -64,22 +64,6 @@ if ( condition)
 }
 ```
 
-## Passing arguments
-
-We try to return all objects from functions using pairs or tuples:
-
-```c++
-int value;
-bool flag = foo( argument, &value); // worse
-
-std::pair<bool, int> result = foo( argument); // better
-
-auto result = foo( argument); //even better
-
-auto[flag, value] = foo( argument); // also nice
-
-```
-
 If using pair or tuple is not possible, we agreed with Google Convention:
 * Input objects are passed by const-reference
 * Returned objects are passed by pointer
@@ -132,6 +116,23 @@ Tools\Options\Text Editor\C/C++\Tabs\Tab size: 4, Indent size 4:, Insert spaces 
 You can always use _find and replace_ feature of editors or regular expression: `%s/\t/    /g`
 
 ## Language features
+
+
+## Passing arguments
+
+We try to return all objects from functions using pairs or tuples:
+
+```c++
+int value;
+bool flag = foo( argument, &value); // worse
+
+std::pair<bool, int> result = foo( argument); // better
+
+auto result = foo( argument); //even better
+
+auto[flag, value] = foo( argument); // also nice
+
+```
 
 ### Integer types
 
