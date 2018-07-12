@@ -22,7 +22,7 @@
     * [Makefiles](Makefiles)
     * [CMake](CMake)
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
-    * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
+    * [TDD intro](Introduction-to-Test-Driven-Development)
   * Communication
     * [Code style guidelines](Code-style-guidelines)
     * [Markdown BKMs](github-markdown-bkms)
