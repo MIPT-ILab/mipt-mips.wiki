@@ -59,8 +59,6 @@ void prefer()
 
 ## Exceptions and error handling
 
-We do not use C++ exceptions (`try`, `catch`, `throw` keywords). We are agreed with [Google Code Style opinion on exceptions](https://google.github.io/styleguide/cppguide.html#Exceptions).
-
 We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros
 
-External errors are errors caused by incorrect user input, like unsupported instruction or invalid cache size setting. They must be reported to output with `serr << ... << critical` idiom.
+External errors are errors caused by incorrect user input, like unsupported instruction or invalid cache size setting. They must be reported via C++ exceptions.
