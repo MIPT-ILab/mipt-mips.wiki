@@ -61,4 +61,4 @@ void prefer()
 
 We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros
 
-External errors are errors caused by incorrect user input, like unsupported instruction or invalid cache size setting. They must be reported via C++ exceptions.
+External errors are errors caused by incorrect user input, like unsupported instruction, invalid cache size setting or ill-formed trace. They must be reported via C++ exceptions.
