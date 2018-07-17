@@ -56,19 +56,37 @@ Now we write what we expect from this class to do. For instance:
 1. We expect that serialization values of HI, LO, or HI_LO registers are not between 0 and 31
 etc.
 
-Such things can be easily expressed with GoogleTest environment:
+Such things can be easily expressed with Catch2 environment:
 
 ```c++
-TEST( MIPS_registers, Args_Of_Constr)
+TEST_CASE( "MIPS_registers: Equal")
 {
-    // Call a constructor
     for ( size_t i = 0; i < 32; ++i)
     {
-        GTEST_ASSERT_NO_DEATH( MIPSRegister reg( i); );
+        CHECK(MIPSRegister(i) == MIPSRegister(i));
+        if (i > 0) {
+            CHECK(MIPSRegister(i - 1) != MIPSRegister(i));
+        }
     }
+}
 
-    // Wrong parameter
-    ASSERT_EXIT( MIPSRegister reg( 32), ::testing::ExitedWithCode( EXIT_FAILURE), "ERROR: Invalid MIPS register id*");
+TEST_CASE( "MIPS_registers: Hi_Lo_impossible")
+{
+    for ( size_t i = 0; i < 32; ++i)
+    {
+        MIPSRegister reg(i);
+        CHECK_FALSE(reg.is_mips_hi());
+        CHECK_FALSE(reg.is_mips_lo());
+    }
+}
+
+TEST_CASE( "MIPS_registers: Zero")
+{
+    auto reg = MIPSRegister::zero;
+    CHECK(reg.is_zero());
+    CHECK_FALSE(reg.is_mips_hi());
+    CHECK_FALSE(reg.is_mips_lo());
+    CHECK(reg.to_size_t() == 0);
 }
 
 ```
@@ -148,23 +166,23 @@ In MIPSRegister example we tested getters mostly. How to test mutators? It would
 ```c++
 std::queue<int> q;
 q.push(2);
-ASSERT_EQ(queue.front(), 2); // We expect to see 2 at front of the queue
-ASSERT_EQ(queue.back(), 2); // We expect to see the same value at back
-ASSERT_FALSE(queue.empty());
-ASSERT_EQ(queue.size(), 1);
+CHECK(queue.front() == 2); // We expect to see 2 at front of the queue
+CHECK(queue.back() == 2); // We expect to see the same value at back
+CHECK_FALSE(queue.empty());
+CHECK(queue.size(), 1);
 q.push(3)
-ASSERT_EQ(queue.front(), 2); // We still expect to see 2 at front of the queue
-ASSERT_EQ(queue.back(), 3); // We expect to see new value at back
-ASSERT_FALSE(queue.empty());
-ASSERT_EQ(queue.size(), 2);
+CHECK(queue.front() == 2); // We still expect to see 2 at front of the queue
+CHECK(queue.back() == 3); // We expect to see new value at back
+CHECK_FALSE(queue.empty());
+CHECK(queue.size(), 2);
 q.pop();
-ASSERT_EQ(queue.front(), 3); // There should be 3 at front of the queue
-ASSERT_EQ(queue.back(), 3); // We expect to see 3 at back
-ASSERT_FALSE(queue.empty());
-ASSERT_EQ(queue.size(), 1);
+CHECK(queue.front() == 3); // There should be 3 at front of the queue
+CHECK(queue.back() == 3); // We expect to see 3 at back
+CHECK_FALSE(queue.empty());
+CHECK(queue.size() == 1);
 q.pop();
-ASSERT_TRUE(queue.empty()); // Must be empty now
-ASSERT_EQ(queue.size(), 0); // Must have zero size
+CHECK(queue.empty()); // Must be empty now
+CHECK(queue.size() == 0); // Must have zero size
 ```
 
 ## Testing internal methods of class
