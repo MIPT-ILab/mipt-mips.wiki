@@ -31,12 +31,12 @@ This cheat-sheet is based on this following instruction: <http://www.linux-mips.
 # Install prerequisites 
 sudo apt-get install bison flex texinfo
 
-# Binutils sources are available as submodule in MIPT-MIPS
-git submodule init
-git submodule update
-cd binutils
+# Download binutils sources from gnu.org FTP server:
+wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.bz2
+tar xjf binutils-2.31.tar.bz2
 
-# Alternatively, you may download sources from gnu.org FTP server: https://ftp.gnu.org/gnu/binutils/
+# Alternatively, you may clone them with Git:
+# git clone git://sourceware.org/git/binutils-gdb.git --branch binutils-2_31
 
 # Create a folder where the binutils will be installed (can be any)
 mkdir /opt/cross
@@ -46,8 +46,8 @@ cd /tmp
 mkdir build-binutils && cd build-binutils
 
 # Configure build (can dump a lot of info):
-/path/to/binutils/configure --target=mips-linux-gnu --prefix=/opt/cross --disable-gprof --disable-gdb --disable-werror
 # Note that we disabled build of `gprof` and `gdb` as we do not use them.
+/path/to/binutils/configure --target=mips-linux-gnu --prefix=/opt/cross --disable-gprof --disable-gdb --disable-werror
 
 # Make sources (can dump a lot of info):  
 make
