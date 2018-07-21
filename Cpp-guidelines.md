@@ -14,6 +14,15 @@ auto[flag, value] = foo( argument); // also nice
 
 ```
 
+If object should be mutated inside a function, we use C raw pointer instead of C++ reference
+```c++
+void process_instruction(Instr* instr); // preferrable
+process_instruction(&fetched_instr); // '&' emphasizes object is mutated
+
+void process_instruction(Instr& instr); // avoid
+process_instruction(fetched_instr); // is fetched_instr mutated?
+```
+
 ## Integer types
 
 We do not use predefined C++ types as they have bad-defined sizes. Instead, we use `<infra/types.h>` types:
@@ -40,7 +49,7 @@ FuncInstr inst = rp_decode_2_memory->read( cycle); // worse
 
 ## Memory management
 
-We do not use 'new'/'delete', except the lower-level classes.
+We do not use 'new'/'delete'.
 Instead, RAII memory management classes should be used, see our manual for [smart pointers](Smart-Pointers-overview).
 
 ```c++
@@ -54,6 +63,7 @@ void avoid()
 void prefer()
 {
     auto pointer = std::make_unique<MyClass>(arg1, arg2);
+    // ...
 }
 ```
 
@@ -61,4 +71,4 @@ void prefer()
 
 We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros
 
-External errors are errors caused by incorrect user input, like unsupported instruction, invalid cache size setting or ill-formed trace. They must be reported via C++ exceptions.
+External errors are errors caused by incorrect user input, like unsupported instruction, invalid cache size setting or ill-formed trace. They must be reported via C++ exceptions. Exception classes must be inherited from `std::runtime_error`
