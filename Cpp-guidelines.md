@@ -14,7 +14,7 @@ auto[flag, value] = foo( argument); // also nice
 
 ```
 
-If object should be mutated inside a function, we use C raw pointer instead of C++ reference
+If an object should be mutated inside a function, we use C raw pointer instead of C++ reference
 ```c++
 void process_instruction(Instr* instr); // preferrable
 process_instruction(&fetched_instr); // '&' emphasizes object is mutated
@@ -30,7 +30,7 @@ We do not use predefined C++ types as they have bad-defined sizes. Instead, we u
 * `uint8, uint16, uint32, uint64`
 * `Addr` — to represent guest machine address and derived types like address masks, BPU targets etc.
 
-For the most of the cases you have to use `uint32`. Smaller types must be used only in two cases:
+For the most of cases you have to use `uint32`. Smaller types must be used only in two cases:
 * when they are explicitly required — like keeping an array of bytes or performing sign extension.
 * when you have to keep the data really dense — so far there are no such needs.
 
