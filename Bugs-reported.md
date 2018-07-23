@@ -19,3 +19,4 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — Clang-Tidy blames common C++ expression `1u << 2` as it contains a signed integer literal.
   * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — Clang-Tidy warns about signed operands of bitwise operators, but does not warn about signed operands of bitwise assignment operators (`&=, |=, ^=, <<=, >>=`)
 * We contribute to POPL option parser library. Most of our contribution is listed in [POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)
+* Minor fixes for ELFIO: https://github.com/serge1/ELFIO/issues/26, https://github.com/serge1/ELFIO/issues/27
