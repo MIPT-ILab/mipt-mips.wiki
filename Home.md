@@ -42,6 +42,7 @@
 * [Makefiles](Makefiles)
 * [CMake](CMake)
 * [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
+* How to write [unit tests](Unit-Tests)
 * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
 #### Functional simulator internals
