@@ -33,6 +33,56 @@ Usually unit test writers follow **the 3A rule**:
 2. **Act**: Now, do the action you want to test.
 3. **Assert**: Receive the outcome and check it matches our expectations.
 
+## Catch2 library
+
+Arrangement and act stages are performed in terms of common C++ code. The key point of testing is assertion, and it has to be easily readable, writeable, and debuggable: develop should immediately understand what test is failed, and proceed with analysis why it is happened.
+
+There are many C++ frameworks which provide convinient environment for assertion purposes, like GoogleTest, Boost.Test, etc.
+We are using [Catch2](https://github.com/catchorg/catch2): it is portable, easy to start, and goodly supported. To use it, you have to a include just a single header!
+
+```c++
+#include <catch.hpp>
+```
+
+As many other frameworks, Catch2 combines single assertions into **_test cases_**: a single function intended to have a single arrangement, act, and assertion phases:
+
+```c++
+TEST_CASE("Testing arithmetics")
+{
+    // Arrange
+    int a = 2;
+    int b = 2;
+
+    // Act
+    int result = 2 * 2;
+
+    // Assert
+    CHECK(result == 4);
+    CHECK_FALSE(result == 5);
+}
+```
+
+As you may see, there are no strict rules for phases breakdown, because violating the 3A rule may be preferrable sometimes &emdash; but do not misuse that feature.
+
+Test cases are intended to run separately and independently from each other. Ideally, you may run them in any order or in parallel, so avoid using static objects. The exception are static constants: it is much prettier to use some constant instead of numbers in your code:
+
+```c++
+TEST_CASE("Bad test case")
+{
+    Memory mem(65536);
+    CHECK(mem.address_size() == 16);
+}
+
+static const size_t memory_size = 64 * 1024;
+static const size_t address_size = 16; // to address 64 KB
+
+TEST_CASE("Better test case")
+{
+    Memory mem(memory_size);
+    CHECK(mem.size() == address_size);
+}
+```
+
 ## Testing getters
 
 If you want to test only getters, the first and second stages are combined.
