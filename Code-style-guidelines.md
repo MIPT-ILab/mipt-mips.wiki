@@ -64,19 +64,18 @@ if ( condition)
 }
 ```
 
-If using pair or tuple is not possible, we agreed with Google Convention:
-* Input objects are passed by const-reference
-* Returned objects are passed by pointer
+## Ternary operator
 
-Motivation by an example:
+Ternary operator must appear in two ways, depending on statement length:
 
 ```c++
-void copy_object( const Object& source, Object* destination);
-
-Object source;
-Object destination;
-copy_object( source, &destination); // Mutating destination is explicitly demonstrated
+auto variable = condition ? statement1 : statement2;
+auto variable = condition
+    ? extremely_long_statement_one
+    : extremely_long_statement_two;
 ```
+
+Nested ternary operators are not allowed.
 
 ## Indentation
 
