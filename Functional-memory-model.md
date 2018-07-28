@@ -60,7 +60,7 @@ with the following parameters:
 * **`page_num_size`** - the number of bits in the memory address that represent the page number inside the set.
 * **`offset_size`** - the number of bits in the memory address that represent the byte number inside the page.
 
-You can see how it works in `trunk/func_sim/func_memory/main.cpp`. This file implements `func_memory` program that downloads sections from an executable file given as the only parameter (e.g. `./elf_parser mips_bin_exmpl.out`) and prints the contents of the functional memory. To build `func_memory` just type `make` in `trunk/func_sim/func_memory/`.
+You can see how it works in unit tests: `infra/memory/t/unit_test.cpp`. Tests download sections from an executable file given as the only parameter, perform read and write operations, and print the contents of the functional memory.
 
 ---
 
