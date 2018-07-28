@@ -64,6 +64,18 @@ if ( condition)
 }
 ```
 
+## Order of `#include`'s
+
+We stick to [LLVM guidelines](http://llvm.org/docs/CodingStandards.html#include-style):
+
+> We prefer these #includes to be listed in this order:
+> * Main Module Header
+> * Local/Private Headers
+> * Project/Subproject headers (infra/..., modules/..., ...)
+> * System #includes
+>
+> and each category should be sorted lexicographically by the full path. 
+
 ## Ternary operator
 
 Ternary operator must appear in two ways, depending on statement length:
