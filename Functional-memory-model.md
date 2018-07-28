@@ -1,59 +1,6 @@
-### ELF Parser
+_This page is maintained by [Alexander Titov](https://github.com/alexander-titov)_
 
-The `class ElfSection` implements functionality to parse a MIPS executable file, download and store content of all their sections. The class is defined in `func_sim/elf_parser/elf_parser.h`.
-
-#### Download contents of an ELF section
-
-Functionality for parsing ELF executable files of the MIPS architecture is already implemented. To create a vector of objects of `ElfSection` class that contain the data of all the section in the binary, you have to invoke the following static function:
-
-```cpp
-static void getAllElfSections( const char* elf_file_name,
-                               std::list<ElfSection>& sections_array /*used as output*/);
-```
-
-with the following parameters:
-
-* **`elf_file_name`** - name of a MIPS executable file (e.g. `mips_bin_exmpl.out`). You can find examples of such files in `trunk/tests/samples/` or even create your own files (for more information see `README.txt` in that folder).
-* **`sections_array`** - [STL list](http://www.cplusplus.com/reference/list/list) that is used as output container
-
-You can see how it works in `trunk/func_sim/elf_parser/main.cpp`. This file implements `elf_parser` program that downloads and prints all the sections from the executable file given as the only parameter (e.g. `./elf_parser mips_bin_exmpl.out`). The output will be something like the following:
-```bash
-Dump ELF section ".reginfo"
-  size = 24 Bytes
-  start_addr = 0x400094
-  Content:
-    0x400094:    000c0000
-  ....
-    0x4000a8:    70814100
-
-Dump ELF section ".text"
-  size = 16 Bytes
-  start_addr = 0x4000b0
-  Content:
-    0x4000b0:    41000b3c
-    0x4000b4:    cc006b25
-    0x4000b8:    04006a8d
-  ....
-
-Dump ELF section ".data"
-  size = 192 Bytes
-  start_addr = 0x4100c0
-  Content:
-    0x4100c0:    00010203
-    0x4100c4:    04050607
-    0x4100c8:    08090000
-    0x4100cc:    07000000
-    0x4100d0:    0b000000
-    0x4100d4:    0d000000
-  ....
-```
-
-To build `elf_parser` just type `make` in `trunk/func_sim/elf_parser/`.
-
-Compare the output of this program with the data printed by the standard `mips-objdump` (`mips-objdump -D mips_bin_exmpl.out`). You can see that each byte has the same value, but bytes in a words are mirrored. It occurs, because `mips-objdump` prints each word as a value of 4 Bytes from left to right (the least significant byte on the left), but `elf_parser` prints each word per byte from right to the left.
-
----
-
+----
 ### Functional Memory
 
 The functional memory is an abstraction that present how the memory is defined in the **ISA**. In the other word, it is how a programmer sees the memory. Note that functional memory does not reflect the organization of the memory in the real machine.
@@ -100,10 +47,11 @@ In the simplified version the functional memory is just an static array of bytes
 An object of `FuncMemory` class is initialized taking the information from the binary ELF file. To create an object of `FuncMemory` class and download context of ELF sections, you have to invoke its constructor:
 
 ```cpp
-FuncMemory ( const char* executable_file_name,
-             uint64 addr_size = 32,
+FuncMemory ( uint64 addr_size = 32,
              uint64 page_num_size = 10,
              uint64 offset_size = 12);
+
+void load_elf_file( const std::string& elf_file_name);
 ```
 
 with the following parameters:
@@ -122,10 +70,11 @@ You can see how it works in `trunk/func_sim/func_memory/main.cpp`. This file imp
 
 Class `FuncMemory` contains only one method to read the data of the stored section:  
 ```cpp
-uint64 read( uint64 addr, unsigned short num_of_bytes = 4) const;
+template<typename T>
+T read( uint64 addr, T mask = all_ones<T>()) const;
 ```
 
-It returns a value stored in the byte sequence, which length is equal to `num_of_bytes` and the address of the first byte of which is equal to `addr`.
+It returns a value stored in the byte sequence, which length is equal to `sizeof(T)` and the address of the first byte of which is equal to `addr`.
 
 For example, if the functional memory has the following content (the order of bits into the bytes are **from left to right**):
 ```bash
@@ -151,11 +100,12 @@ It is used to know where the first instruction of the program is located.
 
 It is similar to the `read` despite the fact that the data is not read, but written by the specified address. The method has the following interface:  
 ```cpp
-void write( uint64 value, uint64 addr, unsigned short num_of_bytes = 4);
+template<typename T>
+void write( T value, uint64 addr, T mask = all_ones<T>());
 ```
 
 ##### `dump` method
 
-This method is used to display the contents of the functional memory. It should print the information in the format like `dump` method of the `ElfParser` class does.
+This method is used to display the contents of the functional memory.
 
 ---
