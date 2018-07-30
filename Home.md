@@ -36,12 +36,15 @@
 * [Code style guidelines](Code-style-guidelines): code style that we use in our project.
 * [Markdown](Markdown-BKMs): best know methods to work with Markdown Wiki
 
-#### Build and tests
+#### Build and deployment
 
 * [C++ build](Cpp-Build): short introduction into C++ project build organization.
 * [Makefiles](Makefiles)
 * [CMake](CMake)
 * [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
+
+#### Tools and frameworks
+
 * How to write [unit tests](Unit-Tests)
 * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
