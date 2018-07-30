@@ -17,11 +17,12 @@
     * [C++ guidelines](Cpp-guidelines)
     * [Iterators overview](Iterators-overview)
     * [Smart Pointers overview](Smart-Pointers-overview)
-  * Build and tools
+  * Build and Deployment
     * [C++ Build Flow](Cpp-Build)
     * [Makefiles](Makefiles)
     * [CMake](CMake)
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
+  * Tools
     * [Unit Tests](Unit-Tests)
     * [TDD intro](Introduction-to-Test-Driven-Development)
   * Communication
