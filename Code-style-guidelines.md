@@ -89,6 +89,29 @@ auto variable = condition
 
 Nested ternary operators are not allowed.
 
+## Redundant `else`
+
+We do not use `else` after `return` and `throw`.
+
+```c++
+// Avoid
+if ( condition)
+    return value;
+else if ( other_condition)
+    throw std::exception;
+else
+    do_work();
+
+// Prefer
+if ( condition)
+    return value;
+
+if ( other_condition)
+    throw std::exception;
+
+do_work();
+```
+
 ## Indentation
 
 Every indentation blank spaces is multiplier of 4 spaces.
