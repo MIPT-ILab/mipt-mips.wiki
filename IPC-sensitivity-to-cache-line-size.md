@@ -62,10 +62,10 @@ For big cache line size, function may be approximated with logarithm. Cache line
 IPC = 1 / (1 + 2^(2 - N) * miss_penalty) ≈
     ≈ 1 - 2^(2 - N) * miss_penalty = 1 - exp((2 - N)*ln(2) + ln(miss_penalty)) ≈
     ≈ ln(2) * (N - 2) - ln(miss_penalty)
-    = ln(2) * ln(cache_line_size) - ln(2 * miss_penalty)
+    = ln(2) * N - ln(2 * miss_penalty)
 ```
 
-It can be easily demonstrated on a chart:
+Linear dependency to logarithm is clearly visible on a chart:
 ![image](https://user-images.githubusercontent.com/11466405/37398016-2ea48238-278e-11e8-8715-de5fa0795032.png)
 
 
