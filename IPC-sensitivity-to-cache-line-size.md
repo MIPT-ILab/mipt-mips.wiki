@@ -57,13 +57,12 @@ CPI = (4 / cache_line_size) * (miss_penalty + 1) + (1 - 4 / cache_line_size) * 1
 IPC = 1 / (1 + 4 * miss_penalty / cache_line_size))
 ```
 
-For big cache line size, function may be approximated with logarithm. Cache line size is a power of 2: `cache_line_size = 2^N`, so:
+If miss penalty is around cache line size, function is linear to cache line size logarithm `N`, as one may see expanding the formula with Tailor series:
 ```
-IPC = 1 / (1 + 2^(2 - N) * miss_penalty) ≈
-    ≈ 1 - 2^(2 - N) * miss_penalty =
-    = 1 - exp((2 - N)*ln(2) + ln(miss_penalty)) ≈
-    ≈ ln(2) * (N - 2) - ln(miss_penalty)
-    = ln(2) * N - ln(4 * miss_penalty)
+IPC = 1 / (1 + 4 * miss_penalty / 2^N) =
+    = 1 / (1 + exp(ln(4 * miss_penalty) - N * ln(2)) ≈
+    ≈ 0.5 + (N * ln(2) - ln(4 * miss_penalty)) / 4 =
+    = N * ln(2) / 4 + const
 ```
 
 Linear dependency to logarithm is clearly visible on a chart:
