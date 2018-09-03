@@ -12,34 +12,22 @@ Secondly, if there are too big blocks, we may fetch unused data, while possibly 
 
 ### Methodology
 
-This page is devoted to the study of the **L1 Instruction Cache**. Instruction cache is controlled by 3 values, which are configurable with Config objects: 
+This page is devoted to the study of the **L1 Instruction Cache**. Instruction cache is controlled by 5 values, which are configurable with Config objects: 
 - cache size in bytes;
 - cache associativity;
 - size of cache line;
-
+- cache penalty
 
 Class `CacheTagArray`(to get more information read [Cache-model ](https://github.com/MIPT-ILab/mipt-mips/wiki/Cache-model)) and subsidiary functions are used to reproduce the work of a real cache. On cache miss, _bubble_ occurs in pipeline and special long-latency loop port models memory access. Special thread `clock_instr_cache(Cycle cycle)` listens to that port and fill cache with actual data. 
 
 The main target of the research is to determine the correlation between the **IPC**(instructions per cycle) and the cache parameters. Performance studies are made on instruction stress trace. Sensitivity to cache line size is demonstrated with dc_ic_stress.s. Since `dc_ic_stress.s` does not contain loops, there is not much sensitivity to cache size and/or number of ways. So, the only effective parameter is cache line size which corresponds to throughput of our fictitious memory->cache interface. Next table proves what was said before:
 
-<table align="center">
-    <tr>
-        <td align="center"><img src="docs/img1.png?raw=true" alt="Cache size, bytes"></td>
-        <td align="center">512</td>
-        <td align="center">1024</td>
-        <td align="center">2048</td>
-        <td align="center">4096</td>
-    </tr>
-    <tr>
-        <td align="center"><img src="docs/img2.png?raw=true" alt="IPC"></td>
-        <td align="center">0.410101</td>
-        <td align="center">0.410101</td>
-        <td align="center">0.410101</td>
-        <td align="center">0.410101</td>
-    </tr>
-</table>
-
-
+| Cache size, bytes | IPC |
+| :---- | :--- |
+| 512 | 0.41 |
+| 1K | 0.41 |
+| 2K | 0.41 |
+| 4K | 0.41 |
 
 ### Results
 
@@ -47,37 +35,38 @@ Constant parameters of the simulation:
 - instruction cache size in bytes = 2048;
 - cache associativity = 4;
 - number of instructions = 400.000.
+- cache miss penalty
 
 The following results were obtained during the study:
 
-<table align="center">
-    <tr>
-        <td align="center"><img src="docs/img1.png?raw=true" alt="Cache line size, bytes"></td>
-        <td align="center">4</td>
-        <td align="center">8</td>
-        <td align="center">16</td>
-        <td align="center">32</td>
-        <td align="center">64</td>
-        <td align="center">128</td>
-        <td align="center">256</td>
-        <td align="center">512</td>
-    </tr>
-    <tr>
-        <td align="center"><img src="docs/img2.png?raw=true" alt="IPC"></td>
-        <td align="center">0.041842</td>
-        <td align="center">0.0803065</td>
-        <td align="center">0.148593</td>
-        <td align="center">0.25847</td>
-        <td align="center">0.410101</td>
-        <td align="center">0.580328</td>
-        <td align="center">0.732299</td>
-        <td align="center">0.842629</td>
-    </tr>
-</table>
+| Cache line size, bytes | IPC |
+| :---- | :--- |
+| 4   | 0.042 |
+| 8   | 0.080 |
+| 16  | 0.149 |
+| 32  | 0.258 |
+| 64  | 0.410 |
+| 128 | 0.580 |
+| 256 | 0.732 |
+| 512 | 0.842 |
 
-Visually it looks like this:
+Result can be achieved analytically as well. In case of ideal cache, each instruction is fetched immediately and `CPI == 1`. If cache is not ideal, then each Nth instruction is a cache miss, where N is amount of instructions in a cache line. Since each instruction is 4 bytes long, `N = cache_line_size / 4`. In case of cache miss, CPI is equal to miss penalty plus 1 cycle. Averaging CPI, we have the following formula:
+```
+CPI = (4 / cache_line_size) * (miss_penalty + 1) + (1 - 4 / cache_line_size) * 1 =
+    = 1 + 4 * miss_penalty / cache_line_size
+IPC = 1 / (1 + 4 * miss_penalty / cache_line_size))
+```
 
+For big cache line size, function may be approximated with logarithm. Cache line size is a power of 2: `cache_line_size = 2^N`, so:
+```
+IPC = 1 / (1 + 2^(2 - N) * miss_penalty) ≈
+    ≈ 1 - 2^(2 - N) * miss_penalty = 1 - exp((2 - N)*ln(2) + ln(miss_penalty)) ≈
+    ≈ ln(2)*(N - 2) - ln(miss_penalty)
+    = ln(2)*N - ln(2 * miss_penalty)
+```
+
+It can be easily demonstrated on a chart:
 ![image](https://user-images.githubusercontent.com/11466405/37398016-2ea48238-278e-11e8-8715-de5fa0795032.png)
-### Conclusion
 
-The result obtained in the course of the study is quite expected. `dc_ic_stress.s` is just a simple stream of instructions without any loops, so all cache misses are 'cold' misses. In this case, larger cache line size causes more information in the cache that can be used in the future. As the result, IPC increases.
+
+### Variable miss penalty
