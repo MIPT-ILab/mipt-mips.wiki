@@ -60,7 +60,8 @@ IPC = 1 / (1 + 4 * miss_penalty / cache_line_size))
 For big cache line size, function may be approximated with logarithm. Cache line size is a power of 2: `cache_line_size = 2^N`, so:
 ```
 IPC = 1 / (1 + 2^(2 - N) * miss_penalty) ≈
-    ≈ 1 - 2^(2 - N) * miss_penalty = 1 - exp((2 - N)*ln(2) + ln(miss_penalty)) ≈
+    ≈ 1 - 2^(2 - N) * miss_penalty =
+    = 1 - exp((2 - N)*ln(2) + ln(miss_penalty)) ≈
     ≈ ln(2) * (N - 2) - ln(miss_penalty)
     = ln(2) * N - ln(4 * miss_penalty)
 ```
