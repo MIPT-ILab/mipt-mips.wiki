@@ -16,7 +16,7 @@ This page is devoted to the study of the **L1 Instruction Cache**. Instruction c
 - cache size in bytes;
 - cache associativity;
 - size of cache line;
-- cache penalty
+- cache miss penalty latency;
 
 Class `CacheTagArray`(to get more information read [Cache-model ](https://github.com/MIPT-ILab/mipt-mips/wiki/Cache-model)) and subsidiary functions are used to reproduce the work of a real cache. On cache miss, _bubble_ occurs in pipeline and special long-latency loop port models memory access. Special thread `clock_instr_cache(Cycle cycle)` listens to that port and fill cache with actual data. 
 
@@ -32,10 +32,10 @@ The main target of the research is to determine the correlation between the **IP
 ### Results
 
 Constant parameters of the simulation:
-- instruction cache size in bytes = 2048;
-- cache associativity = 4;
-- number of instructions = 400.000.
-- cache miss penalty
+- instruction cache size in bytes = 2048
+- cache associativity = 4
+- number of instructions = 400.000
+- cache miss penalty = 30 cycles
 
 The following results were obtained during the study:
 
@@ -65,7 +65,7 @@ IPC = 1 / (1 + 4 * miss_penalty / 2^N) =
     = N * ln(2) / 4 + const
 ```
 
-Linear dependency to logarithm is clearly visible on a chart:
+Linear dependency to cache line exponent is clearly visible on a chart:
 ![image](https://user-images.githubusercontent.com/11466405/37398016-2ea48238-278e-11e8-8715-de5fa0795032.png)
 
 
