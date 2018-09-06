@@ -13,6 +13,10 @@
 
 ## Simulation
 
+### Integration
+
+* Interactive simulation with GDB
+
 ### Functional simulator internals
 
 * [Functional memory model](Functional-memory-model)
