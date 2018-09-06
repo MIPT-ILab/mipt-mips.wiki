@@ -3,7 +3,7 @@
 * [2016/2017](Lectures-on-the-computer-architecture-in-2016)
 * [Older lectures](Lectures-archive)
 * [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
-* Assignments of 2012-2016 are available on [Assignments 2015 page](Assignments-2015)
+* [Assignments of 2012-2016](Assignments-2015)
 ---
 
 ## Simulation
