@@ -42,6 +42,8 @@
   * Studies
      * [Cache associativity](cache-associativiy-studies)
      * [IPC sensitivity to cache line size](IPC-sensitivity-to-cache-line-size)
+  * Integration
+     * Interactive simulation with GDB
   * [Useful Books](Useful-Books)
   * [About Us](About-Us)
      * [Partnerships](Partnerships)
