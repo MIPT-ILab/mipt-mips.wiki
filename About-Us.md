@@ -10,6 +10,7 @@ The aim of the project is to teach the students the computer architecture throug
  * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander started his [Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT), the new mentors team consists of Pavel Kryukov and Igor Smirnov.
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
  * **2017:** The focus is moved to development of fast and versatile simulator. Lectures are delivered by Igor Smirnov.
+ * **2018:** Computer Architecture and Teamwork Basics courses are diverging. 
 
 ### Brief simulator changelist
 
@@ -24,18 +25,21 @@ _For the full simulator changelist, please check [our releases page](https://git
 
 The nearest objective is to create performance model of classical 5-stage MIPS CPU using most of the features described by Hennessy and Patterson:
 
-* Data and Instruction caches
-* Data bypassing and non-unified pipelines
-* Interrupts and system calls
+* [x] Instruction caches
+* [x] Data bypassing and non-unified pipelines
+* [ ] Data caches
+* [ ] Interrupts and system calls
+
+Mid-term targets are integration to existing simulation environments  
+* [x] Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, OpenRISC, and ARM.
+* [ ] Visualization with EduMIPS
+* [ ] Interactive simulation through GDB
 
 Then, possible main directions are:
-
 * Forking project to create model of out-of-order superscalar MIPS, like R10000.
 * Align model with [MIPSfpga](https://github.com/MIPSfpga).
 * Verilog model of 5-stage MIPS CPU aligned with performance model.
 * Multicore/Multithread modeling support with cache coherence models.
-* Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, and ARM.
-* Integration with existing simulation environments.
 
 ### Current mentors
 
