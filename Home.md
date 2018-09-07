@@ -10,7 +10,7 @@
 
 ### Integration
 
-* Interactive simulation with GDB
+* [Interactive simulation with GDB](Interactive-simulation-with-GDB)
 
 ### Functional simulator internals
 
