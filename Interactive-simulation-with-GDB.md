@@ -3,10 +3,8 @@
 ## Build
 Firstly, you have to get our [GDB fork](https://github.com/MIPT-ILab/mipt-sim-gdb) with submodule and configure it:
 ```sh
-git clone https://github.com/MIPT-ILab/mipt-sim-gdb
+git clone --recursive https://github.com/MIPT-ILab/mipt-sim-gdb
 cd mipt-sim-gdb
-git submodule init
-git submodule update
 ./configure --target=mips
 ```
 If you are confused how to work with git submodules, you may have a look at [this](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
