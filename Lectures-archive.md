@@ -1,4 +1,7 @@
 ## MIPT-MIPS lectures of 2013-2015
+* [2017/2018](Lectures-on-the-computer-architecture-in-2016)
+* [2016/2017](Lectures-on-the-computer-architecture-in-2016)
+* [2015/2016](Lectures-on-the-computer-architecture-in-2015)
 * [2014/2015](Lectures-on-the-computer-architecture-in-2014)
 * [2013/2014](Lectures-on-the-computer-architecture-in-2013)
 
