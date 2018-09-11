@@ -1,7 +1,6 @@
 ## Lectures
 * [2018/2017](https://mipt-ilab.github.io/mipt-mips/) on the web site
-* [2017/2016](Lectures-on-the-computer-architecture-in-2016)
-* [Older lectures](Lectures-archive)
+* [2017/2016](Lectures-on-the-computer-architecture-in-2017)
 * [Instructions to use downloaded lectures](Instructions-to-use-downloaded-lectures)
 * [Assignments of 2012-2016](Assignments-2015)
 ---
