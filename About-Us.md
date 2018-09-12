@@ -43,10 +43,11 @@ Then, possible main directions are:
 
 ### Current mentors
 
-| [Igor Smirnov](https://github.com/igorsmir-ilab) | [Pavel Kryukov](https://github.com/pavelkryukov) |
-| :----: | :----: |
-| _lectures_ | _supervising and simulation_ |
-| ![](https://avatars3.githubusercontent.com/u/13997956?s=150) | ![](https://avatars3.githubusercontent.com/u/11466405?s=150) |
+| [Igor Smirnov](https://github.com/igorsmir-ilab) | [Kirill Korolev](https://github.com/kkorolev) | [Oleg Ladin](https://github.com/oladin) | [Pavel Kryukov](https://github.com/pavelkryukov) |
+| :----: | :----: | :----: | :----: |
+| _Computer Architecture lectures_ | _Software lectures_ | _Code reviews_ | _Project manager_ |
+| ![](https://avatars3.githubusercontent.com/u/13997956?s=150) | ![](https://avatars0.githubusercontent.com/u/5587190?s=150) |  | ![](https://avatars3.githubusercontent.com/u/11466405?s=150) |
+
 
 ### Legal information
 
