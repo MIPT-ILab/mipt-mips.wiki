@@ -34,6 +34,7 @@ Mid-term targets are integration to existing simulation environments
 * [x] Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, OpenRISC, and ARM.
 * [ ] Visualization with EduMIPS
 * [ ] Interactive simulation through GDB
+* [ ] Intergration to CEN64 simulation
 
 Then, possible main directions are:
 * Forking project to create model of out-of-order superscalar MIPS, like R10000.
