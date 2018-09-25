@@ -46,7 +46,7 @@ Then, possible main directions are:
 
 | [Igor Smirnov](https://github.com/igorsmir-ilab) | [Kirill Korolev](https://github.com/kkorolev) | [Oleg Ladin](https://github.com/oladin) | [Pavel Kryukov](https://github.com/pavelkryukov) |
 | :----: | :----: | :----: | :----: |
-| _Computer Architecture lectures_ | _Software lectures_ | _Code reviews_ | _Project manager_ |
+| _Computer Architecture lectures_ | _Software lectures_, _Code reviews_ | _Software lectures_, _Code reviews_ | _Project manager_, _Code reviews_ |
 | ![](https://avatars3.githubusercontent.com/u/13997956?s=150) | ![](https://avatars0.githubusercontent.com/u/5587190?s=150) |  | ![](https://avatars3.githubusercontent.com/u/11466405?s=150) |
 
 
