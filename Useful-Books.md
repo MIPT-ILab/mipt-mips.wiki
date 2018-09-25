@@ -14,8 +14,7 @@
 ## Performance Simulation
  * *[Asim: A Performance Model Framework](http://www.ckluk.org/ck/papers/asim_ieeecomputer.pdf)* (Eng) is a paper about framework for CPU performance modeling, including features that we're reusing for MIPT-MIPS simulator.
 
-### MIPS
-
+## MIPS
  * *[MIPS Instruction Reference](http://www.mrc.uidaho.edu/mrc/people/jff/digital/MIPSir.html)* — the detailed list of MIPS instructions.
  * *[MIPS Instruction Converter](http://www.mipshelper.com/mips-converter.php)* — the good tool investigate MIPS instruction encoding.
  * *[MARS Syscalls Funstions](http://courses.missouristate.edu/kenvollmar/mars/help/syscallhelp.html)* — system calls that are implemented in MARS MIPS simulator and we re-use
