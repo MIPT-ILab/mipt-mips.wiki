@@ -10,7 +10,7 @@ The aim of the project is to teach the students the computer architecture throug
  * **2015:** Project moves from GoogleCode SVN to GitHub. Since Alexander started his [Digital Design course](https://github.com/alexander-titov/teaching/tree/master/courses/digital_design/MIPT), the new mentors team consists of Pavel Kryukov and Igor Smirnov.
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
  * **2017:** The focus is moved to development of fast and versatile simulator. Lectures are delivered by Igor Smirnov.
- * **2018:** Computer Architecture and Teamwork Basics courses are diverging. 
+ * **2018:** Computer Architecture and Simulation Development courses are diverging. Lectures on Simulation Development are delivered by Kirill Korolev and Oleg Ladin.
 
 ### Brief simulator changelist
 
