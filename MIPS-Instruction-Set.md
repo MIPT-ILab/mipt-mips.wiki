@@ -27,6 +27,7 @@ _If you want to see instructions in alphabet order, you may want to use [MIPS IV
   - [Prefetch](#prefetch-mips-iv)
   - [Memory Order](#memory-order-mips-ii)
 - [Operating system](#operating-system)
+  - [Coprocessor 0](#coprocessor-0)
   - [Special instructions](#special-instructions)
   - [Conditional traps](#conditional-traps-mips-ii)
 
@@ -38,7 +39,7 @@ MIPS is a RISC processor, so every instruction has the same length — 32 bits (
 |:---------|:---------|:-----------|:-------------|
 | Opcode   | 6  | `E`        | Specification of instruction |
 | Register specifications | 5 | `s`,`t`,`d` | _see below_  |
-| Register-immediate  | 5 | `R` | Second part of opcode for instructions with 0x1 opcode |
+| Register-immediate  | 5 | `R` | Second part of opcode for RI and CP instructions |
 | Shamt    | 5    | `S`        | Constant value for shifts |
 | Immediate constant value | 16  | `C`        | Immediate value for arithmetic and logical (AL) operations |
 | Address  | 26    | `A`        | Address for jumps and procedure calls |
@@ -76,6 +77,7 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 | RI            | 1                           | 16 bits            | `000001ss sssRRRRR`<br/>`CCCCCCCC CCCCCCCC` |Branches|
 | I             | 2                           | 16 bits            | `EEEEEEss sssttttt`<br/>`CCCCCCCC CCCCCCCC` | AL operations with immediate values, load/stores, branches|
 | J             | 0                           | 26 bits            | `EEEEEEAA AAAAAAAA`<br/>`AAAAAAAA AAAAAAAA` | Unconditional branches, procedure calls|
+| COP0          | 2                           | 5 bits             | `010000RR RRRttttt`<br/>`dddddAAA AAAAAAAA` | Interaction with coprocessor 0 |
 | Special2      | 3                           | 5 bits             | `011100ss sssttttt`<br/>`dddddSSS SSffffff` | MIPS32 extenstions |
 | Special3      | 3                           | 5 bits             | `011111ss sssttttt`<br/>`dddddSSS SSffffff` | MIPS32 secret instructions |
 
@@ -114,6 +116,15 @@ MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 | 01               | tgei   | jalr   | tlti    | tltiu   | teqi  |        | tnei   |        |
 | 10               | bltzal | bgezal | bltzall | bgezall | dsllv |        |        |        |
 | 11               |        |        |         |         |       |        |        | synci  |
+
+### Functor COP0 type
+
+| left\right digit | 000    | 001    | 010     | 011   | 100     | 101    | 110    | 111    |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+| 00               | mfc0   |        |         |         | mtc0  |        |        |        |
+| 01               |        |        |         |         |       |        |        |        |
+| 10               | eret   |        |         |         |       |        |        |        |
+| 11               |        |        |         |         |       |        |        |        |
 
 ### Special2
 | left\right digit | 000   | 001   | 010  | 011  | 100     | 101    | 110    | 111    |
@@ -344,6 +355,16 @@ All R-type
 
 ----
 # Operating system
+
+## Coprocessor 0
+
+All COP0-type
+
+| **Name** | **Syntax** | **C code** | **Functor** | **Full format** |
+|:---------|:--------------------|:---------|:-----------------|:----------------|
+| move to CP0   | mtc0 | CP0[rd] = rt | 0x00 | `01000000`<br/>`000ttttt`<br/>`ddddd---`<br/>`--------` |
+| move from CP0 | mfc0 | rd = CP0[rt] | 0x04 | `01000000`<br/>`100ttttt`<br/>`ddddd---`<br/>`--------` |
+| exception return | eret | PC = CP0[EPC];<br/>EXL = 0 | 0x10 | `01000010`<br/>`0000000`<br/>`00000000`<br/>`00011000` |
 
 ## Special instructions
 
