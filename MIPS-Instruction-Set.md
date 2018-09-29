@@ -362,8 +362,8 @@ All COP0-type
 
 | **Name** | **Syntax** | **C code** | **Functor** | **Full format** |
 |:---------|:--------------------|:---------|:-----------------|:----------------|
-| move to CP0   | mtc0 | CP0[rd] = rt | 0x00 | `01000000`<br/>`000ttttt`<br/>`ddddd---`<br/>`--------` |
-| move from CP0 | mfc0 | rd = CP0[rt] | 0x04 | `01000000`<br/>`100ttttt`<br/>`ddddd---`<br/>`--------` |
+| move to CP0   | mtc0 rt, rd | CP0[rd] = rt | 0x00 | `01000000`<br/>`000ttttt`<br/>`ddddd---`<br/>`--------` |
+| move from CP0 | mfc0 rt, rd | rd = CP0[rt] | 0x04 | `01000000`<br/>`100ttttt`<br/>`ddddd---`<br/>`--------` |
 | exception return | eret | PC = CP0[EPC];<br/>EXL = 0 | 0x10 | `01000010`<br/>`0000000`<br/>`00000000`<br/>`00011000` |
 
 ## Special instructions
