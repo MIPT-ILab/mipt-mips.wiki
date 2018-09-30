@@ -7,10 +7,6 @@
 
 ## Simulation
 
-### Integration
-
-* [Interactive simulation with GDB](Interactive-simulation-with-GDB)
-
 ### Functional simulator internals
 
 * [Functional memory model](Functional-memory-model)
@@ -25,6 +21,10 @@
 * [Cache model](Cache-model)
 * [BPU model](BPU-model)
 * [Data bypass and scoreboard](Data-Bypass-and-Scoreboard)
+
+### Integration
+
+* [Interactive simulation with GDB](Interactive-simulation-with-GDB)
 
 ### Studies
 * [Cache associativity](Cache-associativiy-studies)
