@@ -60,3 +60,4 @@ Additionally, we thank GitHub users for their feedback and corrections:
 * [Patrik Sčensný](https://github.com/SecoWWW)
 * [@sierrakn](https://github.com/sierrakn)
 * [@snoewflaek](https://github.com/snoewflaek)
+* [Cody Tilkins](https://github.com/tilkinsc)
