@@ -320,7 +320,7 @@ All R-type
 | load word | lw $t, C($s) | `t = *(int32*)(s + C)` | 0x23 | `100011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load byte unsigned | lbu $t, C($s) | `t = *(uint8*)(s + C)` | 0x24 | `100100ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 | load half word unsigned | lhu $t, C($s) | `t = *(uint16*)(s + C)` | 0x25 | `100101ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| load word right | lwl $t, C($s) | — | 0x26 | `100010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| load word right | lwr $t, C($s) | — | 0x26 | `100010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ## Stores
 
