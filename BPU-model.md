@@ -70,7 +70,7 @@ The branch predictor settings adjustin via command-line arguments. Currently all
 
 `bp-mode` option defines the type of predictor used (see description below). Currently supported modes are
 
-* Simplest static predictor `static_always_taken`
+* Simplest static predictor `static_always_taken` and `static_always_not_taken`
 * "Advanced" static predictor predicting only *backward jumps* to be taken `static_backward_jumps`
 * Dynamic predictor keeping only last branch outcome `dynamic_one_bit`
 * **Default:** Saturating dynamic predictor keeping only last branch outcome `dynamic_two_bit`
