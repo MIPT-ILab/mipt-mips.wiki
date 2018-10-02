@@ -70,10 +70,10 @@ The branch predictor settings adjustin via command-line arguments. Currently all
 
 `bp-mode` option defines the type of predictor used (see description below). Currently supported modes are
 
-* Simplest static predictor `static_always_taken` and `static_always_not_taken`
-* "Advanced" static predictor predicting only *backward jumps* to be taken `static_backward_jumps`
-* Dynamic predictor keeping only last branch outcome `dynamic_one_bit`
-* **Default:** Saturating dynamic predictor keeping only last branch outcome `dynamic_two_bit`
+* Simplest static predictor `always_taken` and `always_not_taken`
+* "Advanced" static predictor predicting only *backward jumps* to be taken `backward_jumps`
+* Dynamic predictor keeping with 1 bit FSM `saturating_one_bit`
+* **Default:** Saturating dynamic predictor with 2 bit FSM `saturating_two_bit`
 * Two-level adaptive predictor keeping *last two branch outcomes* `adaptive_two_level`
 
 `bp-size` and `bp-ways` parameters are responsible for BTB size and associativity respectively.
@@ -97,12 +97,12 @@ j loop               # jump back to the top
 end:
 ```
 
-In given example **fetch** stage after fetching `j loop` instruction does not know which instrcution to fetch next. However, when we enable static predictor, it predicts that jump will be taken and will also provide next IP (IP of `loop` label). And next cycle the right `beq  $t1, $t0, end` instruction will be fetched.
+In given example **fetch** stage after fetching `j loop` instruction does not know which instruction to fetch next. However, when we enable static predictor, it predicts that jump will be taken and will also provide next IP (IP of `loop` label). And next cycle the right `beq  $t1, $t0, end` instruction will be fetched.
 
-### "Smart" static predictor
+### "Backward only" static predictor
 Above example also illustrates the first flaw of plain static predictor: each time the `beq  $t1, $t0, end` instruction is fetched, the predictor will wrongly tell that the branch will be taken and thus the pipeline will be flushed each time the loop is executed.
 
-You may easily see that in the given loop example the "smart" static predictor would usually predict right direction. 
+You may easily see that in the given loop example the "backward only" static predictor would usually predict right direction. 
 
 Static prediction is the simplest branch prediction technique because it does not rely on information about the dynamic history of code executing. Instead, it predicts the outcome of a branch based solely on the branch instruction.
 
