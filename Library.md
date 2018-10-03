@@ -2,16 +2,16 @@
 
  * **Computer Organization and Design: The Hardware/Software Interface**, *David Patterson and John Hennessy*
    * The main book for this course. It contains all that you need to know about the computer architecture and MIPS ISA.
-   * **MIPT Library:** [English, 3rd Edition](http://lib.mipt.ru/book/267604/)
+   * [English, 3rd Edition](http://lib.mipt.ru/book/267604/) (MIPT Library)
  * **Computer Architecture: A Quantitative Approach**, *John Hennessy and David Patterson*
    * The classic book about state-of-the-art high-performance computing microarchitectures.
-   * **MIPT Library:** [English, 4th Edition](http://lib.mipt.ru/book/266081/)
+   * [English, 4th Edition](http://lib.mipt.ru/book/266081/) (MIPT Library)
 
 ## Digital Circuits
 
  * **Digital Design and Computer Architecture**, *David Harris and Sarah Harris*
    * The best book for beginners about digital design, covers basics of computer architecture as well.
-   * **Free on MIPS website:** [Russian, 2nd Edition](https://www.mips.com/downloads/digital-design-and-computer-architecture-russian-edition-second-edition/)
+   * [Russian, 2nd Edition](https://www.mips.com/downloads/digital-design-and-computer-architecture-russian-edition-second-edition/) (free on MIPS website)
    * English, 2nd Edition
    * **NB** The 3rd edition of the book is less informative than the 2nd one.
  * by Anatoly Larin
@@ -20,8 +20,6 @@
 ## Git
  * **Pro Git**
    * Free and very detailed document about Git.
-   * For you it is more than enough to read the chapters 1, 2 and review the beginning of chapter 3 (to be familiar with "branches").
-   * Note that chapter A3 contains descriptions of all the git commands.
    * [English, 2nd edition](https://git-scm.com/book/en/v2)
    * [Russian, 2nd edition](https://git-scm.com/book/ru/v2)
  * **Git Flight Rules** 
