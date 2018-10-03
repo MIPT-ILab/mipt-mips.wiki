@@ -2,10 +2,10 @@
 
  * **Computer Organization and Design: The Hardware/Software Interface**, *David Patterson and John Hennessy*
    * The main book for this course. It contains all that you need to know about the computer architecture and MIPS ISA.
-   * [MIPT Library: English, 3rd Edition](http://lib.mipt.ru/book/267604/)
+   * **MIPT Library:** [English, 3rd Edition](http://lib.mipt.ru/book/267604/)
  * **Computer Architecture: A Quantitative Approach**, *John Hennessy and David Patterson*
    * The classic book about state-of-the-art high-performance computing microarchitectures.
-   * [MIPT Library: English, 4th Edition](http://lib.mipt.ru/book/266081/)
+   * **MIPT Library:** [English, 4th Edition](http://lib.mipt.ru/book/266081/)
 
 ## Digital Circuits
 
@@ -27,12 +27,14 @@
  * **Git Flight Rules** 
    * Good explanation what to do when things go wrong.
    * [English](https://github.com/k88hudson/git-flight-rules)
-   * [Russian](https://github.com/k88hudson/git-flight-rules/blob/master/README_ru.md
+   * [Russian](https://github.com/k88hudson/git-flight-rules/blob/master/README_ru.md)
  * **[git-magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/ch01.html)**
    * Provides you more details about Git.
 
-## C++
- * **[C++ manual, Herbert Schildt, 3rd edition](http://lib.mipt.ru/book/27518/)** (Rus) — this is the main book for studing C++ in this project. The complexity growths from the zero level, thus, even if you don't know C you can learn C++ using this book.
+## Programming
+ * **Teach Yourself C++** by *Herbert Schildt*
+   * The best to study C++ to participate in the project
+   * [MIPT Library: Russian, 3rd edition](http://lib.mipt.ru/book/27518/)
 
 ## Performance Simulation
  * **[Asim: A Performance Model Framework](http://www.ckluk.org/ck/papers/asim_ieeecomputer.pdf)** (Eng) is a paper about framework for CPU performance modeling, including features that we're reusing for MIPT-MIPS simulator.
