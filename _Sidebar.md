@@ -44,7 +44,7 @@
      * [IPC sensitivity to cache line size](IPC-sensitivity-to-cache-line-size)
   * Integration
      * [Interactive simulation with GDB](Interactive-simulation-with-GDB)
-  * [Useful Books](Useful-Books)
+  * [Library](Library)
   * [About Us](About-Us)
      * [Partnerships](Partnerships)
      * [Bugs reported](Bugs-reported)
