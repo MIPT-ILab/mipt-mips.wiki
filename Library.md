@@ -11,7 +11,7 @@
 
  * **Digital Design and Computer Architecture**, *David Harris and Sarah Harris*
    * The best book for beginners about digital design, covers basics of computer architecture as well.
-   * Russian, 2nd Edition
+   * **Free on MIPS website:** [https://www.mips.com/downloads/digital-design-and-computer-architecture-russian-edition-second-edition/](Russian, 2nd Edition)
    * English, 2nd Edition
    * **NB** The 3rd edition of the book is less informative than the 2nd one.
  * by Anatoly Larin
