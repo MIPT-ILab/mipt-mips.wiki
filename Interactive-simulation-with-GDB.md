@@ -15,7 +15,7 @@ cd mipt-mips/cmake-build
 cmake ..
 make mipt-mips-gdb
 ```
-You may check if `libsim.a` exists in `mipt-mips/gdb/bin`.
+You may check if `libsim.a` exists in `mipt-mips/interface/gdb/bin`.
 After that, you can build GDB:
 ```sh
 cd ../../
@@ -32,4 +32,4 @@ So, you launch GDB with some executable file:
 target sim [simulator-args]
 load
 ```
-`target sim` tells GDB that we are going to execute program via built-in simulator (in our case it's MIPT-MIPS). You may pass arguments to simulator as well if needed. `load` loads program to simulator memory. _To be continued_
+`target sim` tells GDB that we are going to execute program via built-in simulator (in our case it's MIPT-MIPS). You may pass arguments to simulator as well if needed. `load` loads program to simulator memory. If `target sim` fails with "Undefined target command: sim", make sure you are running the GDB you built with simulator, not the system installed one. _To be continued_
