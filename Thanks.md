@@ -15,6 +15,8 @@ We're very pleased to thank everybody who worked together with us on this and re
   * [Grigory Rechistov](https://github.com/grigory-rechistov) (2010 — 2011)
   * [Alexandr Titov](https://github.com/alexander-titov) (2009 — 2015)
 
+We thank [Igor Gorban](https://github.com/sUtop) who established video recording of our lectures in 2018/2019.
+
 Our special thanks are dedicated to MIPT-ILab laboratory leaders who makes our work with student possible and efficient:
 
   * Ivan Sidorenko (2009 — 2010)
