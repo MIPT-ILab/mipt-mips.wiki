@@ -23,6 +23,7 @@
     * [CMake](CMake)
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
   * Tools
+    * [GDB](GDB)
     * [Unit Tests](Unit-Tests)
     * [TDD intro](Introduction-to-Test-Driven-Development)
   * Communication
