@@ -66,6 +66,7 @@
 
 ### Tools and frameworks
 
+* [GNU Debugger](GDB)
 * How to write [unit tests](Unit-Tests)
 * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
