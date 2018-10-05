@@ -1,16 +1,17 @@
 ## Passing arguments
 
-We try to return all objects from functions using pairs or tuples:
+We try to return all objects from functions using structures, or, at least pairs and tuples:
 
 ```c++
 int value;
 bool flag = foo( argument, &value); // worse
 
-std::pair<bool, int> result = foo( argument); // better
+FooResult result = foo( argument); // better
+auto result = foo( argument); // even better
 
-auto result = foo( argument); //even better
+std::pair<bool, int> result = foo( argument); // acceptable, but not the best
 
-auto[flag, value] = foo( argument); // also nice
+auto[flag, value] = foo( argument); // might be nice
 
 ```
 
@@ -25,7 +26,7 @@ process_instruction(fetched_instr); // is fetched_instr mutated?
 
 ## Integer types
 
-We do not use predefined C++ types as they have bad-defined sizes. Instead, we use `<infra/types.h>` types:
+We do not use predefined C++ types as they have badly defined sizes. Instead, we use `<infra/types.h>` types:
 * `int8, int16, int32, int64`
 * `uint8, uint16, uint32, uint64`
 * `Addr` — to represent guest machine address and derived types like address masks, BPU targets etc.
