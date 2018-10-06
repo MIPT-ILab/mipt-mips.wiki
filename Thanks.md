@@ -2,9 +2,9 @@
 
 Many sources of information have been used to develop the course. We are grateful to the authors of these courses:
 
- * 🇮🇱 **[Digital Computer Architecture (MAMAS)](http://webcourse.cs.technion.ac.il/234267)** at [Technion](http://www.technion.ac.il/en/).
- * 🇺🇸 **[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)** at [University of Washington](http://www.washington.edu/).
- * 🇺🇸 **[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch)** at [coursera.org](http://www.coursera.org) — one of the best online course on Computer Architecture.
+ * 🇮🇱 **[Digital Computer Architecture (MAMAS)](https://webcourse.cs.technion.ac.il/234267)** at [Technion](https://www.technion.ac.il/en/).
+ * 🇺🇸 **[CSE 378](https://courses.cs.washington.edu/courses/cse378/10sp/)** at [University of Washington](https://www.washington.edu/).
+ * 🇺🇸 **[Computer Architecture Online Course by David Wentzlaff](https://www.coursera.org/course/comparch)** at [coursera.org](https://www.coursera.org) — one of the best online course on Computer Architecture.
 
 ## MIPT-ILab Staff
 

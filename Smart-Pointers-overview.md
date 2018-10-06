@@ -90,7 +90,7 @@ If we use a **smart pointer**, however, **p** **will be cleaned up whenever it g
 
 ### Why: Garbage collection ###
 
-The simplest garbage collection scheme is **reference counting** or **reference linking**, but it is quite possible to implement more sophisticated garbage collection schemes with smart pointers. For more information see [the garbage collection FAQ](http://www.iecc.com/gclist/GC-faq.html).
+The simplest garbage collection scheme is **reference counting** or **reference linking**, but it is quite possible to implement more sophisticated garbage collection schemes with smart pointers. For more information see [the garbage collection FAQ](https://www.iecc.com/gclist/GC-faq.html).
 
 ### Why: Efficiency ###
 
@@ -109,7 +109,7 @@ t += " there!";     // a new buffer is allocated for t before
 
 The C++ standard library includes a set of containers and algorithms known as the standard template library (STL). STL is designed to be _generic_ (can be used with any kind of object) and _efficient_ (does not incur time overhead compared to alternatives). To achieve these two design goals, STL containers **store** their **objects by value**. This means that if you have an STL container that **stores objects** of class **Base**, it cannot **store objects** of classes **derived** from Base. To have a **collection** of objects from **different classes** you can use a **collection of pointers** and since the smart pointer automatically cleans up after itself, there is **no need to manually delete the pointed objects**.
 
-**NOTE:** STL containers may copy and delete their elements behind the scenes (for example, when they resize themselves). Therefore, **all copies of an element must be equivalent**, or the wrong copy may be the one to survive all this copying and deleting. This means that **some smart pointers cannot be used within STL containers**, specifically the standard **unique\_ptr** and any **ownership-transferring** pointer. For more info about this issue, see [C++ Guru of the Week #25](http://www.gotw.ca/gotw/025.htm).
+**NOTE:** STL containers may copy and delete their elements behind the scenes (for example, when they resize themselves). Therefore, **all copies of an element must be equivalent**, or the wrong copy may be the one to survive all this copying and deleting. This means that **some smart pointers cannot be used within STL containers**, specifically the standard **unique\_ptr** and any **ownership-transferring** pointer. For more info about this issue, see [C++ Guru of the Week #25](https://www.gotw.ca/gotw/025.htm).
 
 ## Which one should I use? ##
 
@@ -229,15 +229,15 @@ void Sample2_Shared()
 
 Here are some use cases for a **shared\_ptr**:
   * use in containers
-  * using the pointer-to-implementation idiom [(PIMPL)](http://c2.com/cgi/wiki?PimplIdiom)
-  * Resource-Acquisition-Is-Initialization idiom [(RAII)](http://www.hackcraft.net/raii/)
+  * using the pointer-to-implementation idiom [(PIMPL)](https://c2.com/cgi/wiki?PimplIdiom)
+  * Resource-Acquisition-Is-Initialization idiom [(RAII)](https://www.hackcraft.net/raii/)
   * Separating Interface from Implementation
 
 ### Important features of std::shared\_ptr ###
 
   * **shared\_ptr`<T>` works with an incomplete type:** when declaring or using a **shared\_ptr`<T>`**, **T** may be an "incomplete type". E.g., you do only a forward declaration using `class T;` but do not yet define how **T** really looks like. Only where you dereference the pointer, the compiler needs to know "everything".
   * **shared\_ptr`<T>` works with any type:** there are virtually **no** requirements towards **T** (such as deriving from a base class).
-  * **shared\_ptr`<T>` supports a custom deleter:** so you can store objects that need a different cleanup than `delete p`. For more information, see [the std documentation](http://en.cppreference.com/w/cpp/memory/shared_ptr).
+  * **shared\_ptr`<T>` supports a custom deleter:** so you can store objects that need a different cleanup than `delete p`. For more information, see [the std documentation](https://en.cppreference.com/w/cpp/memory/shared_ptr).
   * **Implicit conversion:** if a type **`U*`** can be implicitly converted to **`T*`** (e.g., because **T** is base class of **U**), a **shared\_ptr`<U>`** can also be converted to **shared\_ptr`<T>`** implicitly.
   * **shared\_ptr is thread safe:** this is a design choice rather than an advantage, however, it is a necessity in multithreaded programs, and the overhead is low.
   * **Works on many platforms, proven and peer-reviewed,** the usual things.
@@ -300,11 +300,11 @@ A few things can go wrong with smart pointers (most prominent is an invalid refe
   * You cannot even write ptr = NULL. Use **ptr.reset()** for that.
   * To retrieve the raw pointer, use **ptr.get()**. Of course, you must not delete this pointer, or use it after the smart pointer it comes from is destroyed, reset or reassigned. Use get() only when you have to **pass the pointer to a function** that expects a raw pointer.
   * You cannot pass a **`T*`** to a function that expects a **`_`ptr`<T>`** directly. You have to **construct** a smart pointer **explicitly**, which also makes it clear that you transfer ownership of the raw pointer to the smart pointer. (See also Rule 4)
-  * There is no generic way to find the smart pointer that "holds" a given raw pointer. However, [the boost: smart pointer programming techniques](http://www.boost.org/doc/libs/1_46_1/libs/smart_ptr/sp_techniques.html) illustrate solutions for many common cases.
+  * There is no generic way to find the smart pointer that "holds" a given raw pointer. However, [the boost: smart pointer programming techniques](https://www.boost.org/doc/libs/1_46_1/libs/smart_ptr/sp_techniques.html) illustrate solutions for many common cases.
 
 **Rule 3: No circular references** - If you have two objects referencing each other through a reference counting pointer, they are never deleted. Boost provides **weak\_ptr** to **break** such **cycles** (see below).
 
-**Rule 4: No temporary shared\_ptr** - Do not construct temporary **shared\_ptr** to pass them to functions, always **use a named (local) variable**. (This makes your code safe in case of exceptions. See the [boost: shared\_ptr best practices](http://www.boost.org/doc/libs/1_46_1/libs/smart_ptr/shared_ptr.htm) for a detailed explanation.)
+**Rule 4: No temporary shared\_ptr** - Do not construct temporary **shared\_ptr** to pass them to functions, always **use a named (local) variable**. (This makes your code safe in case of exceptions. See the [boost: shared\_ptr best practices](https://www.boost.org/doc/libs/1_46_1/libs/smart_ptr/shared_ptr.htm) for a detailed explanation.)
 
 ## Using weak\_ptr to break cycles ##
 
@@ -390,13 +390,13 @@ Smart pointers are useful tools for writing safe and efficient code in C++. Like
 ## Additional reading ##
 
 The main source of information:
-http://www.boost.org/doc/libs/1_46_1/libs/smart_ptr/smart_ptr.htm
+https://www.boost.org/doc/libs/1_46_1/libs/smart_ptr/smart_ptr.htm
 
 About smart pointers in general:
-http://ootips.org/yonat/4dev/smart-pointers.html
+https://ootips.org/yonat/4dev/smart-pointers.html
 
 About implementation of smart pointers in details:
-http://www.davethehat.com/articles/smartp.htm
+https://www.davethehat.com/articles/smartp.htm
 
 About the Boost smart pointers:
-http://www.codeproject.com/KB/stl/boostsmartptr.aspx
+https://www.codeproject.com/KB/stl/boostsmartptr.aspx

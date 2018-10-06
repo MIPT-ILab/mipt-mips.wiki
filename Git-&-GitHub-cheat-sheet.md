@@ -32,7 +32,7 @@ ___
 
 First, you’ll need to sign up for an account on GitHub.com.
 
-![GitHub's signup page](http://a3.files.readwrite.com/image/upload/c_fit,cs_srgb,w_460/MTIyMzA0MjE1Mzc1NzY4ODU3.png)
+![GitHub's signup page](https://a3.files.readwrite.com/image/upload/c_fit,cs_srgb,w_460/MTIyMzA0MjE1Mzc1NzY4ODU3.png)
 
 It’s as simple as signing up for any other social network. Please, use **\<name\>.\<surname\>@phystech** e-mail account for registration. Also, don't forget to point out you **name** and **surname** in account settings.
 
@@ -43,20 +43,20 @@ It’s as simple as signing up for any other social network. Please, use **\<nam
 
 You could stop there and GitHub would work fine. But if you want to work on your project on your local computer, you need to have Git installed. In fact, GitHub won’t work on your local computer if you don’t install Git. Below you will see receipts for Linux and Windows (_source: <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>_)
 
-#### ![](http://mlug.linux.by/wp-content/plugins/wp-useragent/img/16/os/linux.png) Installing on Linux
+#### ![](https://mlug.linux.by/wp-content/plugins/wp-useragent/img/16/os/linux.png) Installing on Linux
 If you want to install Git on Linux via a binary installer, you can generally do so through the basic package-management tool that comes with your distribution. If you’re on Fedora for example, you can use yum:  
 `$ sudo yum install git`
 
 If you’re on a Debian-based distribution like Ubuntu, try apt-get:  
 `$ sudo apt-get install git`
 
-For more options, there are instructions for installing on several different Unix flavors on the Git website, at <http://git-scm.com/download/linux>.
+For more options, there are instructions for installing on several different Unix flavors on the Git website, at <https://git-scm.com/download/linux>.
 
 _**Note**: Our project uses GitHub for code hosting. To work with it Linux users might be required to generate SSH keys. Follow [this](https://help.github.com/articles/generating-ssh-keys/#platform-all) procedure if you face any troubles with cloning project repository at first time_
 
-#### ![](http://res1.windows.microsoft.com/resbox/en/6.3/main/aa922834-ed43-40f1-8830-d5507badb56c_39.jpg) Installing on Windows
+#### ![](https://res1.windows.microsoft.com/resbox/en/6.3/main/aa922834-ed43-40f1-8830-d5507badb56c_39.jpg) Installing on Windows
 
-There are also a few ways to install Git on Windows. The most official build is available for download on the Git website: <http://git-scm.com/download/win>. Note that this is a project called **Git for Windows**, which is separate from Git itself; for more information on it, go to <https://git-for-windows.github.io/>.
+There are also a few ways to install Git on Windows. The most official build is available for download on the Git website: <https://git-scm.com/download/win>. Note that this is a project called **Git for Windows**, which is separate from Git itself; for more information on it, go to <https://git-for-windows.github.io/>.
 
 Another easy way to get Git installed is by installing **GitHub Desktop**: <https://desktop.github.com/>. The installer includes a command line version of Git as well as the GUI. It also works well with Powershell (for Windows), and sets up solid credential caching and sane CRLF settings. **This option is preferable for project members**.
 
@@ -120,7 +120,7 @@ If you’re working on your local computer and want the most up-to-date version 
 ##### `git clone`
 
 **Special command to which you should pay attention, since our project relies heavily on its usage**  
-Documentation - <http://git-scm.com/docs/git-clone>
+Documentation - <https://git-scm.com/docs/git-clone>
 
 Cloning is operation of copying a repository on local drive  
 `git clone <repository-url> [<local-folder>]`
@@ -136,7 +136,7 @@ For practice, do a tiny exercise: add your name in members.txt file. It can be m
 
 1. Sign up on [[GitHub|https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet#-sign-up-on-github]]
 
-2. Install [Git](http://git-scm.com/downloads) / [GitHub application](https://desktop.github.com/) (see [[wiki|https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet#-installing-on-linux]])
+2. Install [Git](https://git-scm.com/downloads) / [GitHub application](https://desktop.github.com/) (see [[wiki|https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet#-installing-on-linux]])
 
 3. In terminal/Git Shell clone our repo using this command:  
 `git clone git@github.com:MIPT-ILab/mipt-mips.git`

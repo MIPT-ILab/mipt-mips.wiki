@@ -161,7 +161,7 @@ In C++, *Iterator* is a concept of class which supports following operations:
 
 ### Input and output iterators
 
-Derived concepts are *[InputOperator](http://en.cppreference.com/w/cpp/concept/InputIterator)* and *[OutputOperator](http://en.cppreference.com/w/cpp/concept/OutputIterator)*. In addition, they must support following:
+Derived concepts are *[InputOperator](https://en.cppreference.com/w/cpp/concept/InputIterator)* and *[OutputOperator](https://en.cppreference.com/w/cpp/concept/OutputIterator)*. In addition, they must support following:
 * equality comparability (`operator==`, `operator!=`): `==` returns true if the same object is iterated
 * dereferencing (`operator*`, `operator->`): returns reference to underlying element for input/output
 * dereferenceable increment (`operator++`, `operator++(int)`): returns an iterator to the consequent element
@@ -170,19 +170,19 @@ Such iterators are used for `std::istreambuf` and `std::ostreambuf` classes resp
 
 ### Forward iterator
 
-[*ForwardIterator*](http://en.cppreference.com/w/cpp/concept/ForwardIterator) is derived from InputIterator and OutputIterator (if mutable). It is used by `std::forward_list`
+[*ForwardIterator*](https://en.cppreference.com/w/cpp/concept/ForwardIterator) is derived from InputIterator and OutputIterator (if mutable). It is used by `std::forward_list`
 
 ### Bidirectional iterator
 
-[*BidirectionalIterator*](http://en.cppreference.com/w/cpp/concept/BidirectionalIterator) is an extension of *ForwardIterator* by addition of decrement operations (`operator--`). It is used by majority of STL containers: `std::list`, `std::map`, `std::unordered_map`, `std::set`, `std::unordered_set` etc.
+[*BidirectionalIterator*](https://en.cppreference.com/w/cpp/concept/BidirectionalIterator) is an extension of *ForwardIterator* by addition of decrement operations (`operator--`). It is used by majority of STL containers: `std::list`, `std::map`, `std::unordered_map`, `std::set`, `std::unordered_set` etc.
 
 ### Random access iterator
 
-[*RandomAccessIterator*](http://en.cppreference.com/w/cpp/concept/RandomAccessIterator) following operations must be defined:
+[*RandomAccessIterator*](https://en.cppreference.com/w/cpp/concept/RandomAccessIterator) following operations must be defined:
 * addition/subtraction with numbers: advances iterator to amount of elements forward or backward
 * subtraction of iterators: returns distance between elements in container
 * greater-less comparison of iterators: expresses precedence relations
 
 Obviously, such functions are available only for random access structures, like `std::vector` and `std::array`.
 
-For details, you may check [the table on C++ reference site](http://en.cppreference.com/w/cpp/iterator).
+For details, you may check [the table on C++ reference site](https://en.cppreference.com/w/cpp/iterator).

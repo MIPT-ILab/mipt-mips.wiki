@@ -23,9 +23,9 @@
 In this assignment you will implement the main interfaces of the functional memory. They include initialization from a MIPS executable file in the ELF format, reading/writing data and others. </font></td>
 <td><b>Programming technology:</b><br />
 
-Read about <a href='http://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>.<br />
+Read about <a href='https://en.wikipedia.org/wiki/Revision_control'>Revision control</a> and <a href='https://en.wikipedia.org/wiki/Git_(software)'>Git</a>.<br />
 
-Read first two chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C++" by Herbert Schildt</a>:<br>
+Read first two chapters of <a href='https://lib.mipt.ru/book/27518/'>"Teach Yourself C++" by Herbert Schildt</a>:<br>
 <ul><li>1. An Overview of C++<br>
 </li><li>2. Introducing Classes<br>
 </td>
@@ -43,9 +43,9 @@ In this assignment you will implement a static disassembler of main MIPS instruc
 <hr /></li></ul>
 <b>Programming language skills:</b><br />
 
-Revise C-style unions and bit structures from <a href='http://lib.mipt.ru/book/266005'>classic K&amp;R book</a>
+Revise C-style unions and bit structures from <a href='https://lib.mipt.ru/book/266005'>classic K&amp;R book</a>
 
-Read next chapters of <a href='http://lib.mipt.ru/book/27518/'>"Teach Yourself C++" by Herbert Schildt</a>:<br>
+Read next chapters of <a href='https://lib.mipt.ru/book/27518/'>"Teach Yourself C++" by Herbert Schildt</a>:<br>
 <ul><li>3. A Closer Look at Classes.<br>
 </li><li>4. Arrays, Pointers, and References.<br>
 </li><li>5. Function Overloading.<br>
@@ -65,7 +65,7 @@ In this assignment you will implement a simpliest simulator of MIPS CPU. Instruc
 <hr /></li></ul>
 <b>Programming technology skills:</b><br />
 
-<ul><li>Revise C-style pointers to functions from <a href='http://lib.mipt.ru/book/266005'>classic K&amp;R book</a>
+<ul><li>Revise C-style pointers to functions from <a href='https://lib.mipt.ru/book/266005'>classic K&amp;R book</a>
 </li><li>Read our guide to <a href='https://github.com/MIPT-ILab/mipt-mips/wiki/CPP-Build-And-Make'>Makefiles</a>.<br>
 <blockquote></td>
 </blockquote></li></ul><blockquote></tr>

@@ -1,6 +1,6 @@
-This project is a part of [ILab](https://mipt-ilab.github.io/) activity at [Moscow Institute of Physics and Technology](http://mipt.ru/english) (MIPT) led by [Intel](http://www.intel.com) employees.
+This project is a part of [ILab](https://mipt-ilab.github.io/) activity at [Moscow Institute of Physics and Technology](https://mipt.ru/english) (MIPT) led by [Intel](https://www.intel.com) employees.
 
-The aim of the project is to teach the students the computer architecture through development of a microprocessor implementing the [MIPS](http://en.wikipedia.org/wiki/MIPS32) instruction set in both functional and performance simulators.
+The aim of the project is to teach the students the computer architecture through development of a microprocessor implementing the [MIPS](https://en.wikipedia.org/wiki/MIPS32) instruction set in both functional and performance simulators.
 
 ### Brief project history
 

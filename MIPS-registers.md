@@ -35,7 +35,7 @@ MIPS instruction uses 5 bits for register addressing, so there can be 2^5 = 32 r
 
 Registers marked as _not used_ are not used in our simulator now.
 
-|Note: the whole table is available by [this link](http://msdn.microsoft.com/en-us/library/ms253512(v=vs.80).aspx)|
+|Note: the whole table is available by [this link](https://msdn.microsoft.com/en-us/library/ms253512(v=vs.80).aspx)|
 |:------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 #### Zero register - `$zero` ####

@@ -66,7 +66,7 @@ if ( condition)
 
 ## Order of `#include`'s
 
-We stick to [LLVM guidelines](http://llvm.org/docs/CodingStandards.html#include-style):
+We stick to [LLVM guidelines](https://llvm.org/docs/CodingStandards.html#include-style):
 
 > We prefer these #includes to be listed in this order:
 > * Main Module Header

@@ -14,15 +14,15 @@ sudo apt-get install binutils-mips-linux-gnu
 For Ubuntu 12.04 and older and Debian, you have to add repositories:
 
 ```bash
-deb http://ftp.de.debian.org/debian squeeze main
-deb http://www.emdebian.org/debian squeeze main
+deb https://ftp.de.debian.org/debian squeeze main
+deb https://www.emdebian.org/debian squeeze main
 ```
 ----
 ## Build Binutils manually
 
 If you use OS X, MSys, or other operating systems, you have to build GNU binutils by your own.
 
-This cheat-sheet is based on this following instruction: <http://www.linux-mips.org/wiki/Toolchains#Roll-your-own>. See it if you have any problem or need more information.
+This cheat-sheet is based on this following instruction: <https://www.linux-mips.org/wiki/Toolchains#Roll-your-own>. See it if you have any problem or need more information.
 
 |Note: this instruction works only for Linux machines. It was verified on `Ubuntu 12.04.1 LTS (GNU/Linux 2.6.32-042stab084.26 x86_64)`.|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -32,7 +32,7 @@ This cheat-sheet is based on this following instruction: <http://www.linux-mips.
 sudo apt-get install bison flex texinfo
 
 # Download binutils sources from gnu.org FTP server:
-wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.bz2
+wget https://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.bz2
 tar xjf binutils-2.31.tar.bz2
 
 # Alternatively, you may clone them with Git:

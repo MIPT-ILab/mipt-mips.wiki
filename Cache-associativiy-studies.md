@@ -34,7 +34,7 @@ Your program (located in `miss_rate_sim.cpp`) should take as the first parameter
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ## Output data ##
-Output data should be presented in [the CSV format](http://en.wikipedia.org/wiki/Comma-separated_values) where numbers in a row are miss rates for a certain cache size and they are separated by commas. Each row corresponds to the certain associativity.
+Output data should be presented in [the CSV format](https://en.wikipedia.org/wiki/Comma-separated_values) where numbers in a row are miss rates for a certain cache size and they are separated by commas. Each row corresponds to the certain associativity.
 
 In fact, it will be the table from the [Configurations](Assignment-5#configurations) chapter above.
 

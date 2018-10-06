@@ -12,7 +12,7 @@ For this assignment you should create a **fork** of our repo as it is described 
 * You should work in **forked** repository. See [Git&GitHub cheat sheet](https://github.com/MIPT-ILab/mipt-mips/wiki/Git-&-GitHub-cheat-sheet) for instructions.
 * In forked repository create **branch** _task_1_: `git branch task_1`. See [Pro Git](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) about branching in Git
 * Switch to your new branch with `git checkout task_1` command. Your **Assignment 1** should be done in this branch.
-* Use `assert` macro from `assert.h` to handle wrong parameters and to protect your code from hidden errors. For more information about `assert` usage visit [this page](http://www.cplusplus.com/reference/clibrary/cassert/assert/).
+* Use `assert` macro from `assert.h` to handle wrong parameters and to protect your code from hidden errors. For more information about `assert` usage visit [this page](https://www.cplusplus.com/reference/clibrary/cassert/assert/).
 * You have to follow our [code guidelines](Code-guidelines). Don't violate them!
 * Set tabs as 4 spaces in your text editor.
 
@@ -40,7 +40,7 @@ static void getAllElfSections( const char* elf_file_name,
 with the following parameters:
 
 * **`elf_file_name`** - name of a MIPS executable file (e.g. `mips_bin_exmpl.out`). You can find examples of such files in `trunk/tests/samples/` or even create your own files (for more information see `README.txt` in that folder).
-* **`sections_array`** - [STL vector](http://www.cplusplus.com/reference/vector/vector/) that is used as output container (don't worry you will be able to complete this task even if you don't know STL).
+* **`sections_array`** - [STL vector](https://www.cplusplus.com/reference/vector/vector/) that is used as output container (don't worry you will be able to complete this task even if you don't know STL).
 
 You can see how it works in `trunk/func_sim/elf_parser/main.cpp`. This file implements `elf_parser` program that downloads and prints all the sections from the executable file given as the only parameter (e.g. `./elf_parser mips_bin_exmpl.out`). The output will be something like the following:
 ```bash
@@ -197,7 +197,7 @@ This method is used to display the contents of the functional memory. It should 
 
 ### Unit Testing
 
-The [Google C++ Testing Framework](http://code.google.com/p/googletest/) is used in our project to check the quality of our code. The classes `ElfParser` and `FuncMemory` have already been covered by unit tests, which are located in `trunk/func_sim/elf_parser/unit_test.cpp` and `trunk/func_sim/func_memory/unit_test.cpp` correspondently. To run the tests just type `make test`. It builds the tests and run them. The test log will be printed and you will see passed and failed (if they are) tests.
+The [Google C++ Testing Framework](https://code.google.com/p/googletest/) is used in our project to check the quality of our code. The classes `ElfParser` and `FuncMemory` have already been covered by unit tests, which are located in `trunk/func_sim/elf_parser/unit_test.cpp` and `trunk/func_sim/func_memory/unit_test.cpp` correspondently. To run the tests just type `make test`. It builds the tests and run them. The test log will be printed and you will see passed and failed (if they are) tests.
 
 For example, for `ElfParser` the output will be something like:  
 ```bash
