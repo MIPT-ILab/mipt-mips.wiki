@@ -1,5 +1,5 @@
 MIPT MIPS — Cycle-accurate pre-silicon simulator of MIPS CPU
-#If you didn't face with this process ever you have to know main definitions. 
+# If you didn't face with this process ever you have to know main definitions. 
 ## Debugging is the process of finding and resolving defects or problems within a computer program that prevent correct operation of computer software or a system.
 ### Two tactics of debugging exists:
 1. By using debugging programs which includes user interface for step-by-step program running e.g. GNU Debugger.
