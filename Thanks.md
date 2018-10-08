@@ -29,32 +29,46 @@ and to Dr. Arnold Plotkin who organized collaboration between Intel and MIPT.
 
 We thank all the students participated in MIPT-MIPS through these years:
 
-| 2012/2013 | 2013/2014 | 2014/2015 | 2015/2016 | 2016/2017 | 2017/2018 |
-| :----: | :----: | :----: | :----: | :----: | :----: |
-| Dmitry Borody | Andrey Alehin | Semyon Abramov | Grigoriy Chirkov | Ivan Karasev | Yan Logovsky |
-| Andrey Kochetygov | Fofanov Vladislav | Ilya Belikov | Dmitriy Gaynullin | Georgiy Korepanov | Denis Los |
-| Alexander Kravtcov | Nikita Grevcev | Dmitry Ermilov | Taras Khakhulin | Aleksey Piskunov | Aleksandr Misevich |
-| Elena Limonova | Aleksei Gusarov | Ilya Goncharov | Diana Kiseleva | Ilya Selnitsky | Kirill Nedostoev |
-| Timur Mullayanov | Sergey Isupov | Kirill Korolev | Denis Koposov | Aleksandr Seppar | Andrey Pokrovsky |
-| Erwin Neufeld | Aleksandr Kayda | Ivan Kunakhov | Ilya Krotov | Anton Sidorenko | Konstantin Soshin |
-| Alexander Patushin | Alex Khatskevich | Oleg Ladin | Igor Kuzmin | Vladislav Smirnov | Alexey Steksov |
-| Ilya Perepechkin | Konychev Valery| Mikhail Lyubogoschev | Ilya Levitskiy | | Andrew Sultan |
-| Pavel Poroshin | Petr Kurapov | Igor Matveev | Grigoriy Melnikov | | Ivan Tetyushkin |
-| Alexander Rozhnyov |  Pavel Lysenko | Andrey Nasonov | Albert Nagapetyan | | Aleksandr Timofeev |
-| Yuri Samarin | Anton Mitrokhin | Vladimir Panov | Aleksandr Paramonov | | Daniil Yarovoy |
-|  | Stephan Rybakov | Denis Prokopenko | Viktor Prutyanov | ||
-|  | Ilya Solomatin | Alexander Pronin | Aleksandr Shashev | ||
-|  |  | Andrey Romanenkov | Rafael Tvelov | ||
-|  |  | Anna Saenko | Vadim Yarmuhametov | ||
-|  |  | Valery Saydumarov | Roman Zavodskikh | ||
-|  |  | Anvar Shakirov | | ||
-|  |  | Alexey Sidorov | | ||
-|  |  | Mikhail Tvere | | ||
-
+| 2012/2013 | 2013/2014 | 2014/2015 | 2015/2016 | 2016/2017 |
+| :---- | :---- | :---- | :---- | :---- |
+| Dmitry Borody | Andrey Alehin | Semyon Abramov | Grigoriy Chirkov | Ivan Karasev |
+| Andrey Kochetygov | Fofanov Vladislav | Ilya Belikov | Dmitriy Gaynullin | Georgiy Korepanov |
+| Alexander Kravtcov | Nikita Grevcev | Dmitry Ermilov | Taras Khakhulin | Aleksey Piskunov |
+| Elena Limonova | Aleksei Gusarov | Ilya Goncharov | Diana Kiseleva | Ilya Selnitsky |
+| Timur Mullayanov | Sergey Isupov | Kirill Korolev | Denis Koposov | Aleksandr Seppar |
+| Erwin Neufeld | Aleksandr Kayda | Ivan Kunakhov | Ilya Krotov | Anton Sidorenko |
+| Alexander Patushin | Alex Khatskevich | Oleg Ladin | Igor Kuzmin | Vladislav Smirnov |
+| Ilya Perepechkin | Konychev Valery| Mikhail Lyubogoschev | Ilya Levitskiy |
+| Pavel Poroshin | Petr Kurapov | Igor Matveev | Grigoriy Melnikov | **2017/2018** |
+| Alexander Rozhnyov |  Pavel Lysenko | Andrey Nasonov | Albert Nagapetyan | Denis Los |
+| Yuri Samarin | Anton Mitrokhin | Vladimir Panov | Aleksandr Paramonov | Aleksandr Misevich |
+|  | Stephan Rybakov | Denis Prokopenko | Viktor Prutyanov | Kirill Nedostoev |
+|  | Ilya Solomatin | Alexander Pronin | Aleksandr Shashev | Andrey Pokrovsky |
+|  |  | Andrey Romanenkov | Rafael Tvelov | Konstantin Soshin |
+|  |  | Anna Saenko | Vadim Yarmuhametov | Alexey Steksov |
+|  |  | Valery Saydumarov | Roman Zavodskikh | Andrew Sultan |
+|  |  | Anvar Shakirov | |  Ivan Tetyushkin |
+|  |  | Alexey Sidorov | | Ivan Uteshev ||
+|  |  | Mikhail Tvere | | Daniil Yarovoy ||
+|  |  |               | | Aleksandr Timofeev ||
 
 | 2018/2019 |
-| :----: |
-||
+| :---- |
+| Andrey Agrachev |
+| Kirill Anokhin |
+| Ivan Babkin |
+| Egor Bova |
+| Alexander Chernyavskiy |
+| Arsen Davtyan |
+| Yakov Gazizov |
+| Vyacheslav Kompan |
+| Vlad Korovin |
+| Yan Logovskiy |
+| Vsevolod Pukhov |
+| Yauheni Sharamed |
+| Ivan Startsev |
+| Mikita Stryzhak |
+
 
 ## GitHub community
 
