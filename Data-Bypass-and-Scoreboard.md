@@ -1,4 +1,4 @@
-This page is maintained by [Denis Los](https://github.com/denislos)
+_This page is maintained by [Denis Los](https://github.com/denislos)_
 
 ----
 # Data bypassing #
