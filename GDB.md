@@ -2,7 +2,7 @@ _This page is maintained by [Ivan ...](https://github.com/UserVanya)_
 
 ----
 
-## Definitions. 
+## Definitions
 **Debugging** is the process of finding and resolving defects or problems within a computer program that prevent correct operation of computer software or a system.
 
 Two tactics of debugging exists:
