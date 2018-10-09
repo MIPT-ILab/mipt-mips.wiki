@@ -85,6 +85,18 @@ In this regard, there is another console command "**tbreak**" with the same usag
 
 If you want to track some variable you must be in position where this variable is defined and enter in console:
 
+**watch 'expr'** - set up a Watchpoint for expression _expr_. 
+
+//GDB will interrupt the program when _expr_ changes the value.
+
+**rwatch expr** - Set a watchpoint that will break when the value of expr is read by the program.
+
+**awatch expr** - Set a watchpoint that will break when expr is either read from or written into by the program.
+
+**info watchpoints** - This  command  prints  a  list  of  watchpoints,  using  the  same  format  as info break
+
+Also you can use:
+
 **display 'expr'** - add expression _expr_ to automatically displaying list. Each one expression receiving his own number.
 
 //The expression will display after each program stopping.
@@ -98,4 +110,8 @@ If you want to track some variable you must be in position where this variable i
 **display** - Print the values of all automatically displayed expressions, as it happens when the program stops.
 
 **info display** - Display a list of automatically displayed expressions. 
+
+## How to catch exceptions?
+
+You can use capture points to cause the debugger to stop in response to certain types of events in your program,such as exceptions in C++ or loading a shared library.
 
