@@ -48,6 +48,7 @@
      * [Interactive simulation with GDB](Interactive-simulation-with-GDB)
   * [Library](Library)
   * [About Us](About-Us)
+     * [Roadmap](Roadmap)
      * [Partnerships](Partnerships)
      * [Bugs reported](Bugs-reported)
      * [Thanks](Thanks)
