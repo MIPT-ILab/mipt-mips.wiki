@@ -55,6 +55,7 @@
 ### Communication
 
 * [Code style guidelines](Code-style-guidelines): code style that we use in our project.
+* [How to write Wiki manuals](How-to-write-Wiki-manuals)
 * [Markdown](Markdown-BKMs): best know methods to work with Markdown Wiki
 
 ### Build and deployment
