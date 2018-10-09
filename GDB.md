@@ -35,13 +35,11 @@ Two tactics of debugging exists:
 
 **continue (c)** - continue running the program until the next stop or error point.
 
-**step (s)**/ **step (s) n** - execute the following line/ n lines of program source text (even if this line is inside the called function) and stop.
+**step (s)**/ **step (s) n** - execute the following line/ _n_ lines of program source text (even if this line is inside the called function) and stop.
 
-**next (n) n** - execute the following line/ n lines of the program source code (the lines of the called functions are not included in the number n and there is no stop in them) and stop.
+**next (n) n** - execute the following line/ _n_ lines of the program source code (the lines of the called functions are not included in the number n and there is no stop in them) and stop.
 
 **finish** - Continue running current program till the returning, display returned value.
-
-if you want to use comand step or next **i** times you must type **stepi (si)**
 
 ## What is a breakpoint? 
 
@@ -65,6 +63,8 @@ It means that command "break" sets up the breakpoint for permanent using.
 
 In this regard, there is another console command "**tbreak**" with the same usage but it sets up the breakpoint only once.
 
+**break 'line' if 'cond'** Set a conditional breakpoint. Execution stops on this line or function if the _cond_ condition is met. Example: break 120 if a==15. 
+
 **delete 'interval'** - removing all points in pointed interval.
 
 **disable 'interval'** - disabling all points in pointed interval.
@@ -75,13 +75,27 @@ In this regard, there is another console command "**tbreak**" with the same usag
 
 **enable delete 'interval'** - breakpoints from this interval are included before the first operation, and then removed.
 
-**condition n 'cond'** - Turning a breakpoint with number **n** into a conditional breakpoint with a condition **cond**.
+**condition n 'cond'** - Turning a breakpoint with number _n_ into a conditional breakpoint with a condition **cond**.
 
-**condition n** - Turning a breakpoint with number **n** into an unconditional breakpoint.
+**condition n** - Turning a breakpoint with number _n_ into an unconditional breakpoint.
 
 **info break** - Display information about all available breakpoints.
 
+## Watchpoints: how to track what writes to a variable?
 
+If you want to track some variable you must be in position where this variable is defined and enter in console:
 
+**display 'expr'** - add expression _expr_ to automatically displaying list. Each one expression receiving his own number.
 
+//The expression will display after each program stopping.
+
+**delete display n** - delete the expression with number _n_ from automatically displaying list.
+
+**disable display n** - Disable displaying element with number _n_ from the list, but not delete.
+
+**enable display n** - To enable the display element _n_ from the list that were previously disabled.
+
+**display** - Print the values of all automatically displayed expressions, as it happens when the program stops.
+
+**info display** - Display a list of automatically displayed expressions. 
 
