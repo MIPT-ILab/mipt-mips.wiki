@@ -12,9 +12,7 @@ Some registers stores stack pointer, frame pointer, program counter etc.; they a
 
 ---
 
-### MIPS registers ###
-
-#### User accessible registers ####
+### General purpose registers ##
 
 MIPS instruction uses 5 bits for register addressing, so there can be 2^5 = 32 registers. They are not equal.
 
@@ -59,7 +57,7 @@ Return address register is updated by "jump and link" (`jal`, `jalr`) commands. 
 
 ---
 
-### User implicitly accessible registers ###
+### Implicitly accessible registers ###
 
 #### `HI/LO` ####
 
