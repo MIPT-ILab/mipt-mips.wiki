@@ -73,8 +73,7 @@
 * How to write [unit tests](Unit-Tests)
 * [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
----
-## [Library: useful books and articles](Library)
+### [Library: useful books and articles](Library)
 
 ---
 ## [About Us](About-Us)
