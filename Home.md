@@ -77,6 +77,7 @@
 
 ---
 ## [About Us](About-Us)
+* [Roadmap](Roadmap)
 * [Partnerships](Partnerships)
 * [Bugs reported](Bugs-reported)
 * [Thanks](Thanks)
