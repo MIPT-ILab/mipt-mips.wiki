@@ -12,7 +12,7 @@ Two tactics of debugging exists:
 **[The GNU Project Debugger (GDB)](https://www.gnu.org/s/gdb/)** is a portable debugger that runs on many Unix-like systems and works for many programming languages, including Ada, C, C++, Objective-C, Free Pascal, Fortran, Go, Java and partially others.
 
 ## How to build a program to be used by GDB?
-### If you are using Linux, you probably already have gdb. You only have to follow the guide below. But if you are using Windows, you will need to use this [guide on YouTube](https://www.youtube.com/watch?v=BoB-4O3ZyhQ) or this one [there](http://rpg.hamsterrepublic.com/ohrrpgce/GDB_on_Windows).
+### If you are using Linux, you probably already have GDB. You only have to follow the guide below. But if you are using Windows, you will need to use this [guide on YouTube](https://www.youtube.com/watch?v=BoB-4O3ZyhQ) to install and this one to build program to be used by GDB [there](http://rpg.hamsterrepublic.com/ohrrpgce/GDB_on_Windows).
 
 **1.** Open console. (**Ctrl + Alt + T** for Linux)
 
@@ -23,4 +23,4 @@ Two tactics of debugging exists:
 
 // GNU Debugger is usually used to debug C or C++ files. 
 
-**4.** And then you can upload your program into gdb. Write in console "**gdb 'NameOfRunFile'**" for Linux. If it works you will instantly appear in (gdb) console.
+**4.** And then you can upload your program into GDB. Write in console "**gdb 'NameOfRunFile'**" for Linux. If it works you will instantly appear in (gdb) console.
