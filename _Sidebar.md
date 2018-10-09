@@ -28,7 +28,7 @@
     * [TDD intro](Introduction-to-Test-Driven-Development)
   * Communication
     * [Code style guidelines](Code-style-guidelines)
-    * [How to write Wiki pages](How-to-write-Wiki-pages)
+    * [How to write Wiki manuals](How-to-write-Wiki-manuals)
     * [Markdown BKMs](github-markdown-bkms)
   * Functional simulator internals
      * [Functional memory model](Functional-memory-model)
