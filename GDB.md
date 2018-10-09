@@ -25,25 +25,63 @@ Two tactics of debugging exists:
 
 **4.** And then you can upload your program into GDB. Write in console "**gdb 'NameOfRunFile'**" for Linux. If it works you will instantly appear in (gdb) console.
 
+## Main commands:
+
+// You can use only one symbol pointed in parenthesis too. These are synonyms.
+
+**run (r)** - starts running the program till the first breakpoint or error e.g. _Floating point exception_ or _Segmentation fault_.
+
+**run <'Input'  >'Output'** - redirecting input/output.
+
+**continue (c)** - continue running the program until the next stop or error point.
+
+**step (s)**/ **step (s) n** - execute the following line/ n lines of program source text (even if this line is inside the called function) and stop.
+
+**next (n) n** - execute the following line/ n lines of the program source code (the lines of the called functions are not included in the number n and there is no stop in them) and stop.
+
+**finish** - Continue running current program till the returning, display returned value.
+
+if you want to use comand step or next **i** times you must type **stepi (si)**
+
 ## What is a breakpoint? 
 
-Breakpoint is a point in your program where GNU Debugger stops the program and then you can receive all current variables at this stage.
+**Breakpoint** is a point in your program where GNU Debugger stops the program and then you can receive all current variables at this stage.
 
 ## How to set up a breakpoint?
 
 Type in (gdb) console: 
 
-**break 'NumberOfLine'** to set up the breakpoint at any line in your code;
+**break 'NumberOfLine' (b)** to set up the breakpoint at any line in your code.
 
 **break 'NameOfFunction'** to set up the breakpoint at any function in your code you want.
 
 and
 
-**clear 'NumberOfLine'** to delete the breakpoint at any line in your code;
+**clear 'NumberOfLine'** to delete the breakpoint at any line in your code.
 
 **clear 'NameOfFunction'** to delete the breakpoint at any function in your code you want.
 
 It means that command "break" sets up the breakpoint for permanent using.
+
+In this regard, there is another console command "**tbreak**" with the same usage but it sets up the breakpoint only once.
+
+**delete 'interval'** - removing all points in pointed interval.
+
+**disable 'interval'** - disabling all points in pointed interval.
+
+**enable 'interval'** - enable breakpoints from this interval.
+
+**enable once 'interval'** - breakpoints from this interval are enabled until the first operation, and then disabled.
+
+**enable delete 'interval'** - breakpoints from this interval are included before the first operation, and then removed.
+
+**condition n 'cond'** - Turning a breakpoint with number **n** into a conditional breakpoint with a condition **cond**.
+
+**condition n** - Turning a breakpoint with number **n** into an unconditional breakpoint.
+
+**info break** - Display information about all available breakpoints.
+
+
 
 
 
