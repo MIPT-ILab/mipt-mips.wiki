@@ -24,3 +24,26 @@ Two tactics of debugging exists:
 // GNU Debugger is usually used to debug C or C++ files. 
 
 **4.** And then you can upload your program into GDB. Write in console "**gdb 'NameOfRunFile'**" for Linux. If it works you will instantly appear in (gdb) console.
+
+## What is a breakpoint? 
+
+Breakpoint is a point in your program where GNU Debugger stops the program and then you can receive all current variables at this stage.
+
+## How to set up a breakpoint?
+
+Type in (gdb) console: 
+
+**break 'NumberOfLine'** to set up the breakpoint at any line in your code;
+
+**break 'NameOfFunction'** to set up the breakpoint at any function in your code you want.
+
+and
+
+**clear 'NumberOfLine'** to delete the breakpoint at any line in your code;
+
+**clear 'NameOfFunction'** to delete the breakpoint at any function in your code you want.
+
+It means that command "break" sets up the breakpoint for permanent using.
+
+
+
