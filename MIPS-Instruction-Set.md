@@ -71,7 +71,7 @@ Address of register consists of 5 bits, so there can be 32 usable logical regist
 
 MIPS supports 5 main types of instruction format: R, I, RI, J, and SPECIAL2
 
-| **Type name** | **Max # of registers** | **Immediate** | **Instruction bits** | **Used for** |
+| **Type** | **# of registers** | **Immediate** | **Instruction bits** | **Used for** |
 |:--------------|:----------------------------|:-------------------|:---------------------|:-------------|
 | R             | 3                           | 5 bits             | `000000ss sssttttt`<br/>`dddddSSS SSffffff` | AL and shift operations on registers |
 | RI            | 1                           | 16 bits            | `000001ss sssRRRRR`<br/>`CCCCCCCC CCCCCCCC` |Branches|
