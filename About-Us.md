@@ -23,15 +23,20 @@ _For the full simulator changelist, please check [our releases page](https://git
 
 ### Roadmap
 
-The nearest objective is to create performance model of classical 5-stage MIPS CPU using most of the features described by Hennessy and Patterson:
+The nearest objectives are to create performance model of classical 5-stage MIPS CPU using most of the features described by Hennessy and Patterson:
 
 * [x] Instruction caches
 * [x] Data bypassing and non-unified pipelines
 * [ ] Data caches
-* [ ] Interrupts and system calls
+
+and system-level compatibility
+
+* [ ] Interrupts
+* [ ] MARS System calls
+* [ ] Memory translation
 
 Mid-term targets are integration to existing simulation environments  
-* [x] Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, OpenRISC, and ARM.
+* [ ] Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, OpenRISC, and ARM.
 * [ ] Visualization with EduMIPS
 * [ ] Interactive simulation through GDB
 * [ ] Intergration to CEN64 simulation
