@@ -16,10 +16,11 @@ Two tactics of debugging exists:
 
 **1.** Open console. (**Ctrl + Alt + T** for Linux)
 
-**2.** Open directory with your program file. (Use command "ls -al" to view your directory list. Use "cd 'path'")
+**2.** Open directory with your program file. (Use command "**ls -al**" to view your directory list. Use "**cd 'path'**")
 
-**3.** Compile your program with "-g" key in order to include information about debugging into your running file. Write in console "gcc -g 'NameOfFile.c' -o 'NameOfRunFile'".
+**3.** Compile your program with "-g" key in order to include information about debugging into your running file. Write in console 
+"**gcc -g 'NameOfFile.c' -o 'NameOfRunFile'**".
 
 // GNU Debugger is usually used to debug C or C++ files. 
 
-**4.** And then you can upload your program into gdb. Write in console "gdb 'NameOfRunFile'" for Linux. If it works you will instantly appear in (gdb) console.
+**4.** And then you can upload your program into gdb. Write in console "**gdb 'NameOfRunFile'**" for Linux. If it works you will instantly appear in (gdb) console.
