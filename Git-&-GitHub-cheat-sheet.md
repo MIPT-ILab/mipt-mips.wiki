@@ -43,22 +43,15 @@ It’s as simple as signing up for any other social network. Please, use **\<nam
 
 You could stop there and GitHub would work fine. But if you want to work on your project on your local computer, you need to have Git installed. In fact, GitHub won’t work on your local computer if you don’t install Git. Below you will see receipts for Linux and Windows (_source: <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>_)
 
-#### ![](https://mlug.linux.by/wp-content/plugins/wp-useragent/img/16/os/linux.png) Installing on Linux
-If you want to install Git on Linux via a binary installer, you can generally do so through the basic package-management tool that comes with your distribution. If you’re on Fedora for example, you can use yum:  
-`$ sudo yum install git`
+### Install git
 
-If you’re on a Debian-based distribution like Ubuntu, try apt-get:  
-`$ sudo apt-get install git`
+There are instructions for installing on several different Unix flavors on the Git website, at <https://git-scm.com/download/linux>.
 
-For more options, there are instructions for installing on several different Unix flavors on the Git website, at <https://git-scm.com/download/linux>.
+There are also a few ways to install Git on Windows. <https://git-scm.com/download/win>, but we recommend to install **GitHub Desktop**: <https://desktop.github.com/>. It includes command line version of Git as well as the GUI. It also works well with Powershell (for Windows), and sets up solid credential caching and sane CRLF settings.
 
-_**Note**: Our project uses GitHub for code hosting. To work with it Linux users might be required to generate SSH keys. Follow [this](https://help.github.com/articles/generating-ssh-keys/#platform-all) procedure if you face any troubles with cloning project repository at first time_
+#### Authentication on GitGub 
 
-#### ![](https://res1.windows.microsoft.com/resbox/en/6.3/main/aa922834-ed43-40f1-8830-d5507badb56c_39.jpg) Installing on Windows
-
-There are also a few ways to install Git on Windows. The most official build is available for download on the Git website: <https://git-scm.com/download/win>. Note that this is a project called **Git for Windows**, which is separate from Git itself; for more information on it, go to <https://git-for-windows.github.io/>.
-
-Another easy way to get Git installed is by installing **GitHub Desktop**: <https://desktop.github.com/>. The installer includes a command line version of Git as well as the GUI. It also works well with Powershell (for Windows), and sets up solid credential caching and sane CRLF settings. **This option is preferable for project members**.
+Our project uses GitHub for code hosting. To work with it Linux users might be required to generate SSH keys. Follow [this](https://help.github.com/articles/generating-ssh-keys/#platform-all) procedure if you face any troubles with cloning project repository at first time_
 
 |Don't forget to [set up authentication to GitHub from Git](https://help.github.com/articles/set-up-git#next-steps-authenticating-with-github-from-git) as well.|
 |---------|
