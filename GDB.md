@@ -75,7 +75,7 @@ In this regard, there is another console command "**tbreak**" with the same usag
 
 **enable delete 'interval'** - breakpoints from this interval are included before the first operation, and then removed.
 
-**condition n 'cond'** - Turning a breakpoint with number _n_ into a conditional breakpoint with a condition **cond**.
+**condition n 'cond'** - Turning a breakpoint with number _n_ into a conditional breakpoint with a condition _cond_.
 
 **condition n** - Turning a breakpoint with number _n_ into an unconditional breakpoint.
 
@@ -140,6 +140,15 @@ exceptional situations handled by the program.
 
 // Currently, there are some limitations in the use of "catch". Be attentive.
 
+Also you can use **tcatch** which works like **tbreak**.
 
+## What useful information do backtraces contain?
 
+**The call chain** provides information about how your program ended up where it is. It displays one line for each frame, starting with the currently running frame (frame 0), followed by the frame from which it was called (frame 1), and then up the stack.
 
+You can use some commands below:
+
+**backtrace (bt)** - Print a backtrace of the entire stack:  one line per frame for all frames in the
+stack.
+
+//You can stop the backtrace at any time by typing the system interrupt character, normally _Ctrl-c_.
