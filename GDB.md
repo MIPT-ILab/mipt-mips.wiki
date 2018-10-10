@@ -27,7 +27,7 @@ Two tactics of debugging exists:
 
 ## Working with GDB 
 
-_I expect some words about the general interface here, like "GDB is a command line, it accepts its own commands etc."
+_I expect some words about the general interface here, like "GDB is a command line, it accepts its own commands etc." -- <Pavel Kryukov>_
 
 ### Main commands
 
