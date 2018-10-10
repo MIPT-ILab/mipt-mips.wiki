@@ -30,9 +30,11 @@ Two tactics of debugging exists:
 
 # Working with GDB 
 
-GDB is a command line, it accepts its own commands etc.
+GDB is a command line, it accepts its own commands. In this particular Wiki we will discuss most important commands to understand what is going on there.
 
 ## Main commands
+
+This part of commands will help you to use GDB at the most primitive level.
 
 _You can use only one symbol pointed in parenthesis too. These are synonyms._
 
@@ -123,7 +125,7 @@ Also you can use:
 
 You can use GDB to investigate the cause the occurrence of an exceptional situation in your program and list exceptional situations prepared by your program for processing at this point in time.
 
-- `catch` 'exceptions'** setting a **breakpoint** when the program responds actively to an exception. The exception can be one of following:
+- `catch 'event'` setting a **breakpoint** when the program responds actively to an event. The event can be one of following:
   - `throw` - Throwing a C++ exception. 
   - `catch` - Catching a C++ exception.
   - `exec` - call the exec command.
@@ -132,10 +134,20 @@ You can use GDB to investigate the cause the occurrence of an exceptional situat
   - `load` 'LibName' - Dynamically load any shared library, or load a library _LibName_.
   - `unload` 'LibName' - Upload any dynamically loaded shared library, or upload a library _LibName_.
 
-// You can use `info catch` or `info exceptions` to list all
-exceptional situations handled by the program.
+If you want to catch all exceptions you must only type in GDB console:
 
-// Currently, there are some limitations in the use of "catch". Be attentive.
+`catch catch`
+
+But if you want to catch particular exception you must type:
+
+`catch catch 'exception'`
+
+It concerns `throw` too. 
+
+// You can use `info break` to list all
+situations handled by the program.
+
+// Currently, there are some limitations in the use of "catch". Be attentive. Look Full GDB manual at the top of the page if it is essential.
 
 Also you can use `tcatch` which works like `tbreak`.
 
