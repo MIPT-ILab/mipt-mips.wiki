@@ -85,7 +85,7 @@ In this regard, there is another console command "**tbreak**" with the same usag
 
 If you want to track some variable you must be in position where this variable is defined and enter in console:
 
-**watch 'expr'** - set up a Watchpoint for expression _expr_. 
+**watch 'expr'** - set up a Watchpoint for expression _expr_. **Watchpoint is a modified breakpoint**.
 
 //GDB will interrupt the program when _expr_ changes the value.
 
@@ -113,5 +113,33 @@ Also you can use:
 
 ## How to catch exceptions?
 
-You can use capture points to cause the debugger to stop in response to certain types of events in your program,such as exceptions in C++ or loading a shared library.
+You can use GDB to investigate the cause the occurrence of an exceptional situation in your program and list exceptional situations prepared by your program for processing at this point in time.
+
+**catch 'exceptions'** setting a **breakpoint** when the program responds actively to an exception.
+
+// _exceptions_ - list of identified exceptional situations.
+
+// The exception can be one of following:
+
+throw - Throwing a C++ exception. 
+
+catch - Catching a C++ exception.
+ 
+exec - call the exec command.
+  
+fork - call the fork command.
+ 
+vfork - call the vfork command.
+
+load 'LibName' - Dynamically load any shared library, or load a library _LibName_.
+ 
+unload 'LibName' - Upload any dynamically loaded shared library, or upload a library name library.
+
+// You can use '**info catch**' or '**info exceptions**' to list all
+exceptional situations handled by the program.
+
+// Currently, there are some limitations in the use of "catch". Be attentive.
+
+
+
 
