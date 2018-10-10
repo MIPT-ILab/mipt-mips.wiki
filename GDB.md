@@ -25,23 +25,22 @@ Two tactics of debugging exists:
 
 **4.** And then you can upload your program into GDB. Write in console "**gdb 'NameOfRunFile'**" for Linux. If it works you will instantly appear in (gdb) console.
 
-## Main commands:
+## Working with GDB 
 
-// You can use only one symbol pointed in parenthesis too. These are synonyms.
+_I expect some words about the general interface here, like "GDB is a command line, it accepts its own commands etc."
 
-**run (r)** - starts running the program till the first breakpoint or error e.g. _Floating point exception_ or _Segmentation fault_.
+### Main commands
 
-**run <'Input'  >'Output'** - redirecting input/output.
+_You can use only one symbol pointed in parenthesis too. These are synonyms._
 
-**continue (c)** - continue running the program until the next stop or error point.
+ * `run (r)` - starts running the program till the first breakpoint or error e.g. _Floating point exception_ or _Segmentation fault_.
+ * `run <'Input'  >'Output'` - redirecting input/output.
+ * `continue (c)` - continue running the program until the next stop or error point.
+ * `step (s)`/`step (s) n` - execute the following line/ _n_ lines of program source text (even if this line is inside the called function) and stop.
+ * `next (n) n` - execute the following line/ _n_ lines of the program source code (the lines of the called functions are not included in the number n and there is no stop in them) and stop.
+ * `finish` - continue running current program till the returning, display returned value.
 
-**step (s)**/ **step (s) n** - execute the following line/ _n_ lines of program source text (even if this line is inside the called function) and stop.
-
-**next (n) n** - execute the following line/ _n_ lines of the program source code (the lines of the called functions are not included in the number n and there is no stop in them) and stop.
-
-**finish** - Continue running current program till the returning, display returned value.
-
-## What is a breakpoint? 
+### Breakpoints
 
 **Breakpoint** is a point in your program where GNU Debugger stops the program and then you can receive all current variables at this stage.
 
