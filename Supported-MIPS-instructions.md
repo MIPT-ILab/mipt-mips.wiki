@@ -4,11 +4,14 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ## Unsupported Instructions
 
-### System call [(#122)](https://github.com/MIPT-ILab/mipt-mips/issues/122)
+### System call and CP0 [(#122)](https://github.com/MIPT-ILab/mipt-mips/issues/122)
 
 * `syscall`
 * `break`
 * `sdbbp`
+* `mtc0`
+* `mfc0`
+* `eret`
 
 ### MIPS IV Prefetches [(#235)](https://github.com/MIPT-ILab/mipt-mips/issues/235)
 
