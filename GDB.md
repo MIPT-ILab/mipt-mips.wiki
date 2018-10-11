@@ -1,3 +1,4 @@
+
 _This page is maintained by [Ivan ...](https://github.com/UserVanya)_
 
 ----
@@ -97,6 +98,16 @@ If you want to track some variable you must be in position where this variable i
 
  * `watch 'expr'` - set up a Watchpoint for expression _expr_. **Watchpoint is a modified breakpoint**.
 
+But sometimes we need to track some variable like my_object.my_field, GDB can`t set up a watchpoint for this one, but you can set up a watchpoint for its adress. Use 
+
+ * `print &(my_object.my_field)`
+
+to find it out and then use
+
+ * `watch *((Type*)(&(my_object.my_field)))` 
+
+to set it up.
+
 //GDB will interrupt the program when _expr_ changes the value.
 
  * `rwatch expr` - Set a watchpoint that will break when the value of expr is read by the program.
@@ -151,13 +162,29 @@ situations handled by the program.
 
 Also you can use `tcatch` which works like `tbreak`.
 
-## What useful information do backtraces contain?
-
+## Backtraces
 **The call chain** provides information about how your program ended up where it is. It displays one line for each frame, starting with the currently running frame (frame 0), followed by the frame from which it was called (frame 1), and then up the stack.
 
 You can use some commands below:
 
- * `backtrace (bt)` - Print a backtrace of the entire stack:  one line per frame for all frames in the
-stack.
+ * `backtrace (bt)` - Print a backtrace of the entire stack:  one line per frame for all frames in the stack.
+ * `backtrace 'n'/'-n'`  Print a backtrace of the n first frames(use -n instead n to print n last frames)
+
 
 //You can stop the backtrace at any time by typing the system interrupt character, normally _Ctrl-C_.
+
+### What useful information do backtraces contain?
+
+Each line in the backtrace shows the frame number and the function name.  The program counter value is also shown unless you use set print address off.  The backtrace also shows the source file name and line number, as well as the arguments to the function.  The program counter value is omitted if it is at the beginning of the code for that line number. Here is an example of a backtrace.  It was made with the command ‘bt 3’, so it shows the innermost three frames.
+
+`#0  m4_traceon (obs=0x24eb0, argc=1, argv=0x2b8c8)`
+
+`at builtin.c:993`
+
+`#1  0x6e38 in expand_macro (sym=0x2b600, data=...) at macro.c:242`
+
+`#2  0x6840 in expand_token (obs=0x0, t=177664, td=0xf7fffb08)`
+
+`at macro.c:71`
+
+`(More stack frames follow...)`
