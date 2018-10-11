@@ -1,5 +1,5 @@
 
-_This page is maintained by [Ivan ...](https://github.com/UserVanya)_
+_This page is maintained by [Ivan Startsev](https://github.com/UserVanya)_
 
 ----
 # Full [gdb manual](ftp://ftp.equation.com/gdb/manual/gdb.pdf).
