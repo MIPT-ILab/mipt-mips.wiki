@@ -54,7 +54,7 @@ struct RegisterInfo
     bool is_traced;
 };
 ````
-It means that for each register we keep the accurate information about a specific stage it is being processed in at the moment of the investigation and about a pipeline stage when a functional unit is expected to be ready with a result, so that a register can be considered as ready for bypass as soon as the instruction which exploits it as a destination target has a result of execution ready too. Moreover, the information about the execution flow is kept as well in order to be able to update a state of the scoreboard properly with respect to a particular type of an instruction. Different execution flows will be discussed in detail in the chapter, dedicated to the implementation of [non-unified pipeline](https://github.com/denislos/MIPT-Computer-Science-Seminars/wiki#non-unified-pipeline).
+It means that for each register we keep the accurate information about a specific stage it is being processed in at the moment of the investigation and about a pipeline stage when a functional unit is expected to be ready with a result, so that a register can be considered as ready for bypass as soon as the instruction which exploits it as a destination target has a result of execution ready too. Moreover, the information about the execution flow is kept as well in order to be able to update a state of the scoreboard properly with respect to a particular type of an instruction. Different execution flows will be discussed in detail in the chapter, dedicated to the implementation of [non-unified pipeline](https://github.com/MIPT-ILab/mipt-mips/Data-Bypass-and-Scoreboard/MIPT-Computer-Science-Seminars/wiki#non-unified-pipeline).
 
 ### Interface ###
 
@@ -65,7 +65,7 @@ It means that for each register we keep the accurate information about a specifi
 
 #### `bool is_stall( const Instr& instr)` ####
 
-Determines whether the pipeline should be stalled due to data hazards, structural hazards or the support for precise exceptions. This method returns `true`, if an instruction `instr` can be successfully processed in the pipeline, and `false` otherwise. Please, refer to [Stalling the pipeline](https://github.com/denislos/MIPT-Computer-Science-Seminars/wiki#stalling-the-pipeline) for more details.
+Determines whether the pipeline should be stalled due to data hazards, structural hazards or the support for precise exceptions. This method returns `true`, if an instruction `instr` can be successfully processed in the pipeline, and `false` otherwise. Please, refer to [Stalling the pipeline](https://github.com/MIPT-ILab/mipt-mips/wiki/Data-Bypass-and-Scoreboard/_edit#stalling-the-pipeline) for more details.
 
 #### `bool is_in_RF( const Instr& instr, uint8 src_index)` ####
 
