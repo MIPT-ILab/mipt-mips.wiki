@@ -39,6 +39,7 @@
 
 * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
 * [Git Submodules](Git-Submodules): how to work with git submodules.
+* [C compilres](C-compilers): how to install newer version of C++ compilers (G++, Clang++ etc.)
 * [MIPS-binutils](MIPS-binutils) installation guide: how to install MIPS binutils to your own Linux machine.
 * [Required libraries](Required-Libraries) installation guide.
 
