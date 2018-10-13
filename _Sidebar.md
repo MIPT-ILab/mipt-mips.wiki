@@ -6,6 +6,7 @@
   * Getting started
     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [Git Submodules](Git-Submodules)
+    * [C compilers](C-compilers)
     * [MIPS binutils](MIPS-binutils)
     * [Required libraries](Required-libraries)
   * MIPS
