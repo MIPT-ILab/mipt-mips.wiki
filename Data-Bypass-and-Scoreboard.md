@@ -34,11 +34,11 @@ Control and bypass logic is mainly kept inside **DataBypass** class with some co
 
 ### Constructing an object ###
 
-An object of `DataBypass` class can be created using the following constructor with a latency of a long-latency execution unit passed as a parameter.
+An object of `DataBypass` class can be created using the following constructor with a latency of a long arithmetic logic unit passed as a parameter.
 
 ````C++
 template <typename ISA>
-explicit DataBypass( uint64 complex_alu_latency);
+explicit DataBypass( uint64 long_alu_latency);
 ````
 ### Entry in scoreboard ###
 
@@ -152,12 +152,12 @@ Now in our model of simulated CPU there are **three** major categories of instru
 
 2. Branch executions, memory accesses, etc. Note that EXE and MEM are only the names of pipeline stages, but not a detailed description of operations usually done. For instance, EXE_0 stage is an address generation in one of address generation units (AGU) for loads and stores, but a calculation of condition of a branch in one of branch execution units (BEU) for branch instructions.
 
-3. Arithmetic such as multiplication and division is processed in complicated long-latency arithmetic logic unit, which is simulated as fully pipelined. However, data bypassing from internal stages (EXE_1, EXE_2, ..., EXE_N-1) is not supported. 
+3. Arithmetic such as multiplication and division is processed in a long arithmetic logic unit, which is simulated as fully pipelined. However, data bypassing from internal stages (EXE_1, EXE_2, ..., EXE_N-1) is not supported. 
 
 ### Command line options ###
 
-A latency of arithmetic logic unit which operates on complicated arithmetic such as multiplication and division of integer numbers can be set from the command line with an integer number from 2 to 64 passed as a parameter
+A latency of arithmetic logic unit which operates on long arithmetic such as multiplication and division of integer numbers can be set from the command line with an integer number from 2 to 64 passed as a parameter
 
-`--complex-alu-latency` - latency of the complicated arithmetic logic unit
+`--long-alu-latency` - latency of a long arithmetic logic unit
 
 ### Stalling the pipeline ###
