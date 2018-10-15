@@ -31,7 +31,7 @@
    * Provides you more details about Git.
 
 ## Programming
- * **Teach Yourself C++** by *Herbert Schildt*
+ * **Teach Yourself C++**, *Herbert Schildt*
    * The best to study C++ to participate in the project
    * [MIPT Library: Russian, 3rd edition](https://lib.mipt.ru/book/27518/)
 
