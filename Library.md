@@ -13,7 +13,7 @@
    * The best book for beginners about digital design, covers basics of computer architecture as well.
    * [Russian, 2nd Edition](https://www.mips.com/downloads/digital-design-and-computer-architecture-russian-edition-second-edition/) (free on MIPS website)
    * **NB** The 3rd edition of the book is less informative than the 2nd one.
- * **Basics of Digital Circuits** by Anatoly Larin
+ * **Basics of Digital Circuits**, *Anatoly Larin*
    * Lectures for DREC 3rd grade students by MIPT
    * Covers most of the digital circuits basics.
    * [Russian](https://lib.mipt.ru/book/296955/) (MIPT Library)
