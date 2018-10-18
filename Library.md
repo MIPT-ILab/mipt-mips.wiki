@@ -3,6 +3,7 @@
  * **Computer Organization and Design: The Hardware/Software Interface**, *David Patterson and John Hennessy*
    * The main book for this course. It contains all that you need to know about the computer architecture and MIPS ISA.
    * [English, 3rd Edition](https://lib.mipt.ru/book/267604/) (MIPT Library)
+   * [Russian, 4th Edition](https://lib.mipt.ru/book/288088/) (MIPT Library)
  * **Computer Architecture: A Quantitative Approach**, *John Hennessy and David Patterson*
    * The classic book about state-of-the-art high-performance computing microarchitectures.
    * [English, 4th Edition](https://lib.mipt.ru/book/266081/) (MIPT Library)
