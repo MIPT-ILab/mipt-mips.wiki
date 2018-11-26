@@ -35,6 +35,8 @@
  * **Teach Yourself C++**, *Herbert Schildt*
    * The best to study C++ to participate in the project
    * [MIPT Library: Russian, 3rd edition](https://lib.mipt.ru/book/27518/)
+ * **Design Patterns: Elements of Reusable Object-Oriented Software** (mostly known as _Gang of Four_)
+   * [MIPT Library: Russian](https://lib.mipt.ru/book/25344/)
 
 ## Performance Simulation
  * **[Asim: A Performance Model Framework](https://www.ckluk.org/ck/papers/asim_ieeecomputer.pdf)** (Eng) is a paper about framework for CPU performance modeling, including features that we're reusing for MIPT-MIPS simulator.
