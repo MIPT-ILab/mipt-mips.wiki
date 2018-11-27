@@ -4,7 +4,7 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ## Unsupported Instructions
 
-### CP0 [(#122)](https://github.com/MIPT-ILab/mipt-mips/issues/122)
+### CP0 [(#588)](https://github.com/MIPT-ILab/mipt-mips/issues/588)
 
 * `sdbbp`
 * `mtc0`
