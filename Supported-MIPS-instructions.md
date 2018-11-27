@@ -4,10 +4,8 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ## Unsupported Instructions
 
-### System call and CP0 [(#122)](https://github.com/MIPT-ILab/mipt-mips/issues/122)
+### CP0 [(#122)](https://github.com/MIPT-ILab/mipt-mips/issues/122)
 
-* `syscall`
-* `break`
 * `sdbbp`
 * `mtc0`
 * `mfc0`
@@ -110,6 +108,7 @@ _No atomicity warranty provided_
 * `bltz`
 * `bltzal`
 * `bne`
+* `break`
 * `clo`
 * `clz`
 * `div`
@@ -159,5 +158,6 @@ _No atomicity warranty provided_
 * `sw`
 * `swl`
 * `swr`
+* `syscall`
 * `xor`
 * `xori`
