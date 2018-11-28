@@ -7,7 +7,7 @@ The nearest objectives are to create performance model of classical 5-stage MIPS
 and system-level compatibility
 
 * [ ] Interrupts
-* [ ] MARS System calls
+* [x] MARS System calls
 * [ ] Memory translation
 
 Mid-term targets are integration to existing simulation environments  
