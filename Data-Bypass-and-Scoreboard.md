@@ -1,7 +1,7 @@
 _This page is maintained by [Denis Los](https://github.com/denislos)_
 
 ----
-# Data bypassing #
+## Data bypassing ##
 
 **Data bypassing** (or data forwarding) is an optimization in pipelined CPUs to limit performance deficits which occur due to the pipeline stalls caused by RAW (Read after Write) dependencies.
 
@@ -14,7 +14,7 @@ sub R5, R8, R1 ; (R5 <- R8 - R1)
 The second instruction has to wait for the first one to write its result back to the register file. However, the result will be ready as soon as `sub` approaches the Decode stage (assuming that there are no cache misses and such arithmetic instructions as `add` require only one cycle of execution to be complete), hence there would be no need to stall the pipeline if data was able to be obtained before an actual execution of the second instruction.
 
 ### Scoreboard for data forwarding ###
-Control Unit should be aware of the current state of the pipeline so as to be able to decide whether the stall is needed and identify a specific pipeline unit where data should be get from. It can be achieved by the implementation of the following structure which has much in common with a scoreboard: 
+Control Unit should be aware of the current state of the pipeline so as to be able to decide whether the stall is needed and identify a specific pipeline unit which data should be get from. It can be achieved by the implementation of the following structure which has much in common with a scoreboard: 
 
 |Register| EXE_0 | ... | EXE_N |MEM| WB |is in RF?|is ready for bypass?|
 | :----: | :---: | --- | :---: |:---:|----|:-------:|        :---:       |      
@@ -28,9 +28,9 @@ The first column denotes a set of registers which are used by the simulated CPU,
 ## Implementation ##
 Control and bypass logic is mainly kept inside **DataBypass** class with some common interface features segregated into separate classes.
 
-* **RegisterStage** is the class which is used to represent an execution stage in the pipeline an instruction which writes a result of its execution back to a specific register is in. For example, with the simulation of only four following pipeline stages (fetch, decode, exec, writeback) for simple arithmetic instructions possible options of RegisterStage value for R1, being used in `add R1, R2, R3` pseudo-instruction,  would be exec and writeback stages, because of the reference to the first two being not informative in the current context.
+* **RegisterStage** is the class which is used to represent an execution stage in the pipeline in which an instruction that writes a result of its execution back to a specific register is. For example, with the simulation of only four following pipeline stages (fetch, decode, exec, writeback) for simple arithmetic instructions possible options of RegisterStage value for R1, used in `add R1, R2, R3` pseudo-instruction,  would be exec and writeback stages, because of the reference to the first two being not informative in the current context.
 
-* **BypassCommand** class is meant to be the tool of simulation connecting Decode stage with the first execution stage. Transferred through _ports_, its instances provide the execution stage with the information such as source registers which should obtain their values through bypass and ports of the simulator the corresponding data should be get from.
+* **BypassCommand** class is meant to be the tool of simulation connecting Decode stage with the first execution stage. Transferred through _ports_, its instances provide the execution stage with the information such as source registers which should obtain their values from bypass and ports of the simulator the corresponding data should be get from.
 
 ### Constructing an object ###
 
@@ -77,9 +77,9 @@ Determines whether a value of a source register with the index `src_index` of th
 
 #### `void trace_new_instr( const Instr& instr)` ####
 
-Garners information about new instruction `instr` and updates the scoreboard with its destination register.
+Garners information about new instruction `instr` and updates the scoreboard with its destination register. It sets an execution stage of the corresponding destination register to the first execution stage of the pipeline (EXE_0).
 
-> **Note**: This function should be invoked after calling `update` method, for a status of recently renewed register does not need to be updated.
+> **Note**: This function should be invoked **AFTER** calling `update` method, for a status of recently renewed register does not need to be updated.
 
 #### `void update()` ####
 
@@ -98,14 +98,14 @@ Returns an instance of BypassCommand class carrying the information which pipeli
 #### RegisterStage class ####
 
 ````C++
+void set_to_stage( Latency v);
 void set_to_first_execution_stage();
-void set_to_last_execution_stage( uint8 complex_alu_latency);
 void set_to_mem_stage();
 void set_to_writeback();
 void set_to_in_RF();
 
+bool is_same_stage( Latency v);
 bool is_first_execution_stage();
-bool is_last_execution_stage( uint8 complex_alu_latency);
 bool is_mem_stage();
 bool is_writeback();
 bool is_in_RF();
@@ -120,7 +120,7 @@ void inc();
 
 #### `uint8 get_bypass_direction()` ####
 
-Returns an integer number indicating which execution unit bypassing data should be get from.
+Returns an integer number indicating an execution unit which bypassing data should be get from.
 
 |Returned number|Type of bypass|
 |:---:|:------------:|
@@ -129,10 +129,11 @@ Returns an integer number indicating which execution unit bypassing data should 
 |2    |**MEM**   — **EXE_0**|
 |3    |**WB** — **EXE_0**| 
 
+
 ## Non-unified pipeline ##
 **Non-unified pipeline** is a term which is used in the current context to describe an architecture of a pipelined in-order machine with non-unified latencies of execution units. Exact latency of a functional unit is determined by specifications of the simulated machine and complexity of its operations.
 
-Now in our model of simulated CPU there are **three** major categories of instructions which can be distinguished on the basis of the set of pipeline stages they are in during the execution:
+Now in our model of simulated CPU there are **three** major categories of instructions, which can be distinguished on the basis of the set of pipeline stages they are in during the execution:
 
 **FE**  - fetch
 
@@ -152,7 +153,7 @@ Now in our model of simulated CPU there are **three** major categories of instru
 
 2. Branch executions, memory accesses, etc. Note that EXE and MEM are only the names of pipeline stages, but not a detailed description of operations usually done. For instance, EXE_0 stage is an address generation in one of address generation units (AGU) for loads and stores, but a calculation of condition of a branch in one of branch execution units (BEU) for branch instructions.
 
-3. Arithmetic such as multiplication and division is processed in a long arithmetic logic unit, which is simulated as fully pipelined. However, data bypassing from internal stages (EXE_1, EXE_2, ..., EXE_N-1) is not supported. 
+3. Arithmetic such as multiplication and division is processed in a long arithmetic logic unit, which is simulated as fully pipelined. Data bypassing for the long arithmetic logic unit is supported only for the last execution stage (EXE_N). 
 
 ### Command line options ###
 
@@ -160,4 +161,78 @@ A latency of arithmetic logic unit which operates on long arithmetic such as mul
 
 `--long-alu-latency` - latency of a long arithmetic logic unit
 
-### Stalling the pipeline ###
+## Stalling the pipeline ##
+
+According to the currently simulated model of in-order CPU, there are several reasons for an instruction to stall its dispatch to execution units. Let us look at some of them closely: 
+
+1. **Data hazards:** Data dependencies between operands of different instructions can cause data hazards, leading to necessity to stall the pipeline unless a corresponding dependency is resolved. Mishandling of data hazards can result in totally incorrect output of a program. Let us look at different types of data dependencies and consider a few approaches used in the simulated model of in-order CPU to tackle each of them.
+
+    * **RAW (Read after Write)**
+
+        In the example below the second instruction has to read a value of the register `R8` in order to 
+        dispatch to an execution unit. However, a valid value of the register `R8` is the one that is going to 
+        be produced by the first instruction. Hence, a dispatch of the second instruction to an execution unit 
+        will be postponed unless the first one is ready with a result.
+
+        ````asm
+        add R8, R5, R4 ; (R8 <- R5 + R4)
+        add R1, R8, R3 ; (R1 <- R8 + R3)
+        ````
+        As it has been previously mentioned, time length of the pipeline stall caused by some RAW data 
+        dependencies might be decreased with an application of an optimization technique called **data 
+        bypassing**. Its general idea is to forward data produced by an execution unit to other execution units 
+        before writing down a corresponding value to the register file. This optimization has a potential to 
+        significantly mitigate performance drop for instruction sequences with back-to-back exploitation of the 
+        result on short intervals.
+
+        Thus for our model of the simulated in-order machine RAW data dependencies will be resolved for an 
+        instruction if valid values of all its source registers are available in the register file or can be 
+        bypassed from one of execution units.    
+
+
+    * **WAW (Write after Write)**
+
+        As it can be seen from the example below, WAW data dependencies refer to the situation in which several 
+        instructions tend to write their results back to the same architectural register. According to the 
+        current architecture of the simulated in-order CPU, WAW data dependencies can be mainly caused by 
+        several instructions with distinct latencies accessing writeback stage as a reordered program sequence.    
+
+        ````asm
+        add R8, R2, R1 ; (R8 <- R2 + R1)
+        add R8, R7, R6 ; (R8 <- R7 + R6)
+        ````
+        Hence, in order to resolve WAW data dependencies in the currently simulated machine instructions should 
+        be prevented from writing down to a specific register in any order that is different from the one 
+        defined by a program sequence.
+
+    * **WAR (Write after Read)**
+
+        These data dependencies are mainly caused by an instruction writing down its result back to a register 
+        used as a source register in one of previous instructions. In the example below the second instruction 
+        writes its result to the register `R8` used as a source register in the first instruction.
+
+        ````asm
+        add R4, R8, R1 ; (R4 <- R8 + R1)
+        add R8, R2, R3 ; (R8 <- R2 + R3)
+        ````
+       WAR data dependencies, however, are not the case for simulated in-order CPU since all the corresponding 
+       reads of a particular architectural register are guaranteed to happen before any following write accesses 
+       to the register. 
+
+2. **Structural hazards**: Situations in which a request for access to one of machine resources cannot be approved due to a lack of available instances or the resource being already in use are referred to as structural hazards. Denial of access to CPU resources caused by structural hazards usually result in postponement of instruction execution, leading to performance drop. Let us look at some examples of structural hazards:
+
+    * A lack of available write ports to the register file can cause structural hazards. In accordance with the 
+      simulated model of in-order CPU it may happen for several instructions with distinct latencies of 
+      execution trying to access writeback stage at the same time. Thus availability of write ports to the 
+      register file should be checked before the dispatch of an instruction to execution units in the simulated 
+      model.
+
+    * Some of long arithmetic logic units may be not fully pipelined. It means that there can be only one 
+      instruction processed in these execution units at each moment. Hence, endeavor to send an instruction to 
+      these not fully pipelined units before completion of execution of instructions dispatched to these units
+      earlier will lead to the structural hazard. However, all arithmetic logic units are modeled as fully 
+      pipelined in the current version of simulated CPU. It might change in the future due to following 
+      enhancements of the simulated model. 
+ 
+
+3. **Precise exceptions:** Support for precise exceptions implies that the architectural state of the machine should be kept consistent when an exception (interrupt) is ready to be handled. It means that when an exception is raised in one of instructions, all previous instructions, but no latter one should be retired. Since the model of the simulated CPU is meant to fully support handling precise exceptions, all of the aforementioned conditions are checked to be satisfied.
