@@ -56,7 +56,7 @@ The most common operations are unified in **pseudo-instructions** — they can b
 
 
 
-In fact, every MIPS instruction that has `$zero` as its destination and doesn't touch memory, access I/O system, and/or call a trap, can be treated as a `nop`; but using `sll $zero, $zero, 0` is the most convinient because it's byte code is all-zeroes `0x00000000`.
+In fact, every MIPS instruction that has `$zero` as its destination and doesn't touch memory, access I/O system, and/or call a trap, can be treated as a `nop`; but using `sll $zero, $zero, 0` is the most convenient because it's byte code is all-zeroes `0x00000000`.
 
 ---
 
