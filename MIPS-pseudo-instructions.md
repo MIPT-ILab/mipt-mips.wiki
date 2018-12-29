@@ -26,7 +26,7 @@ The most common operations are unified in **pseudo-instructions** — they can b
 | branch if greater than<br/>unsigned | `bgtu $s, $t, C`    | `sltu $at, $t, $s`<br />`bne $at, $zero, C`|
 | branch if zero | `beqz $s, C`        | `beq $s, $zero, C`|
 | branch if equal to immediate | `beq $t, V, C` | `ori $at, $zero, V`<br />`beq $t, $at, C`|
-| branch if not equal to immediate | `bne $t, V, C` | `ori $at, $zero, V`<br />`beq $t, $at, C`|
+| branch if not equal to immediate | `bne $t, V, C` | `ori $at, $zero, V`<br />`bne $t, $at, C`|
 
 ### Multiplication/Division ###
 
