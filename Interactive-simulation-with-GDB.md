@@ -6,23 +6,20 @@ Firstly, you have to get our [GDB fork](https://github.com/MIPT-ILab/mipt-sim-gd
 git clone --recursive https://github.com/MIPT-ILab/mipt-sim-gdb
 cd mipt-sim-gdb
 ./configure --target=mips
+make
 ```
+
+First build may take long time, because external libraries are being built. Next time you may call `make` from `gdb/` directory and it would only re-link files.
+Finally, you should have `gdb` executable in `gdb/` directory.
+
 If you are confused how to work with git submodules, you may have a look at [this](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 Then, you have to build `libsim.a`, which contains MIPT-MIPS simulator and GDB interfaces and linked to GDB:
 ```sh
 mkdir mipt-mips/cmake-build
 cd mipt-mips/cmake-build
-cmake ..
-make mipt-mips-gdb
+cmake ../simulator
+make mipt-mips-src
 ```
-You may check if `libsim.a` exists in `mipt-mips/interface/gdb/bin`.
-After that, you can build GDB:
-```sh
-cd ../../
-make
-```
-First build may take long time, because external libraries are being built. Next time you may call `make` from `gdb/` directory and it would only re-link files.
-Finally, you should have `gdb` executable in `gdb/` directory.
 
 ## Run
 Unlike usual debugging with GDB, some additional steps are required to use the simulator.
