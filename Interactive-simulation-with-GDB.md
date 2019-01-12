@@ -9,16 +9,20 @@ cd mipt-sim-gdb
 make
 ```
 
-First build may take long time, because external libraries are being built. Next time you may call `make` from `gdb/` directory and it would only re-link files.
-Finally, you should have `gdb` executable in `gdb/` directory.
+First build may take long time, because external libraries are being built. Additionally, you have no `libsim.a` built in MIPT-MIPS, so linkage would fail. You have to build `libsim.a`, which contains MIPT-MIPS simulator and GDB interfaces and linked to GDB, from our submodule:
 
-If you are confused how to work with git submodules, you may have a look at [this](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
-Then, you have to build `libsim.a`, which contains MIPT-MIPS simulator and GDB interfaces and linked to GDB:
 ```sh
 mkdir mipt-mips/cmake-build
 cd mipt-mips/cmake-build
 cmake ../simulator
-make mipt-mips-src
+make
+```
+If you are confused how to work with git submodules, you may have a look at [this](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
+After that, you may continue GDB build and get `gdb` executable in `gdb/` directory
+
+```
+cd ../..
+make
 ```
 
 ## Run
