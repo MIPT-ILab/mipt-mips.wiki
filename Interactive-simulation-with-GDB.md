@@ -1,7 +1,7 @@
 ## Introduction
 
 ## Build
-Firstly, you have to get our GDB sources
+Firstly, you have to get GDB 8.3 sources and build MIPS GDB:
 ```sh
 cd /path/to/gdb/sources
 ./configure --target=mips
