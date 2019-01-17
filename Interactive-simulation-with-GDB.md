@@ -8,7 +8,7 @@ cd /path/to/gdb/sources
 make
 ```
 
-First build may take long time, because external libraries are being built. Additionally, you have `libsim.a` built without default simulator (not MIPT-MIPS). You have to build `libsim.a`, which contains MIPT-MIPS simulator and GDB interfaces and linked to GDB, from our repository
+First build may take long time, because external libraries are being built. Additionally, you have `libsim.a` built with default simulator (not MIPT-MIPS). You have to build `libsim.a`, which contains MIPT-MIPS simulator and GDB interfaces and linked to GDB, from our repository
 
 ```sh
 mkdir mipt-mips/cmake-build
