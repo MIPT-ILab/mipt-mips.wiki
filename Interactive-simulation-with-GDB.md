@@ -23,7 +23,7 @@ cd /path/to/gdb/sources/gdb
 make gdb
 ```
 
-## Run
+## Getting started
 Unlike usual debugging with GDB, some additional steps are required to use the simulator.
 So, you launch GDB with some executable file:
 ```
@@ -31,4 +31,6 @@ So, you launch GDB with some executable file:
 target sim [simulator-args]
 load
 ```
-`target sim` tells GDB that we are going to execute program via built-in simulator (in our case it's MIPT-MIPS). You may pass arguments to simulator as well if needed. `load` loads program to simulator memory. If `target sim` fails with "Undefined target command: sim", make sure you are running the GDB you built with simulator, not the system installed one. _To be continued_
+`target sim` tells GDB that we are going to execute program via built-in simulator (in our case it's MIPT-MIPS). You may pass arguments to simulator as well if needed. `load` loads program to simulator memory. If `target sim` fails with "Undefined target command: sim", make sure you are running the GDB you built with simulator, not the system installed one.
+
+## Workflows 
