@@ -5,8 +5,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Bugs in initialization of `std::string_view` as a constant expression reported during implementation of Clang-Tidy checks:
   * ~~**[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)**~~ ­— missing 'noexcept' specifier for `string_view` literals
   * ~~**[PR libc++/35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
-  * **[PR clang-tidy/35457](https://bugs.llvm.org/show_bug.cgi?id=35457)** — „possible exception“ in constant expression
-  * bumping ~~**[PR clang/15481](https://bugs.llvm.org/show_bug.cgi?id=15481)**~~ — constant expression should have implicit `noexcept` specification. Considered as WONTFIX since C++17 does not require that anymore.
+  * ~~**[PR clang-tidy/35457](https://bugs.llvm.org/show_bug.cgi?id=35457)**~~ — „possible exception“ in constant expression
 * C++17 bugs in LLVM
   * ~~**[PR clang/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
   * **[PR clang/36284](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
