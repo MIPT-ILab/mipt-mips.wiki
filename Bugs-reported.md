@@ -17,5 +17,9 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — Clang-Tidy warns about signed operands of bitwise operators, but does not warn about signed operands of bitwise assignment operators (`&=, |=, ^=, <<=, >>=`)
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
 * Minor fixes for ELFIO: **[serge1/ELFIO#26](https://github.com/serge1/ELFIO/issues/26)**, **[serge1/ELFIO#27](https://github.com/serge1/ELFIO/issues/27)**.
-* Patches for GNU Binutils/GDB by [Vyacheslav Kompan](https://github.com/trexxet):
-  * [`2283a21`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=2283a21049cdefb87cdd0f11df367266e3e029d1): Change "xor" name in cpu_core to allow building with iso646.h or C++ compiler
+* Patches for GNU Binutils/GDB to support C++ simulators:
+  * [`2283a21`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=2283a21049cdefb87cdd0f11df367266e3e029d1): _Change "xor" name in cpu_core to allow building with iso646.h or C++ compiler_
+  * [`444b3fa`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=444b3faef5397eee5a06fe0e683d2ac3e6628fdc) _Add 'extern C' if simulator is written in C++_
+  * [`8f0a214`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=8f0a21480babea5b22cba13a3bee722408ca57e3) _Include <string.h> to dis-asm.h to get strchr declaration_
+  * [`dc7e818`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=dc7e818497f0af0a3ee569f6eee0ad74e19b4bc2) _sim: Fix definition of SIM_ARANGE_INLINE_
+  * [`7516c26`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=7516c26f867b8c235f28a4d449efb9990125e0a1) _Do not expand macros to 'defined'_
