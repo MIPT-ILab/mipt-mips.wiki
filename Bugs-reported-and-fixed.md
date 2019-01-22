@@ -12,8 +12,10 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
  for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging ~~[MIPT-MIPS/#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)~~
 * Proposals for better detection of undefined behavior in bitwise operations:
   * **[Visual Studio 225040](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
-  * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — Clang-Tidy blames common C++ expression `1u << 2` as it contains a signed integer literal.
   * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — Clang-Tidy warns about signed operands of bitwise operators, but does not warn about signed operands of bitwise assignment operators (`&=, |=, ^=, <<=, >>=`)
+* Clang-Tidy enhancement proposal:
+  * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — Clang-Tidy blames common C++ expression `1u << 2` as it contains a signed integer literal.
+  * **[PR clang-tidy/39770](https://bugs.llvm.org/show_bug.cgi?id=36961)** — fuchsia-multiple-inheritance should not warn on class forward declaration.
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
 * Minor fixes for ELFIO: **[serge1/ELFIO#26](https://github.com/serge1/ELFIO/issues/26)**, **[serge1/ELFIO#27](https://github.com/serge1/ELFIO/issues/27)**, **[serge1/ELFIO#28](https://github.com/serge1/ELFIO/issues/28)**.
 * Patches for GDB to support C++ simulators:
