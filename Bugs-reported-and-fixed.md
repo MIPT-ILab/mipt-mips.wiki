@@ -15,7 +15,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — Clang-Tidy blames common C++ expression `1u << 2` as it contains a signed integer literal.
   * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — Clang-Tidy warns about signed operands of bitwise operators, but does not warn about signed operands of bitwise assignment operators (`&=, |=, ^=, <<=, >>=`)
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
-* Minor fixes for ELFIO: **[serge1/ELFIO#26](https://github.com/serge1/ELFIO/issues/26)**, **[serge1/ELFIO#27](https://github.com/serge1/ELFIO/issues/27)**.
+* Minor fixes for ELFIO: **[serge1/ELFIO#26](https://github.com/serge1/ELFIO/issues/26)**, **[serge1/ELFIO#27](https://github.com/serge1/ELFIO/issues/27)**, **[serge1/ELFIO#28](https://github.com/serge1/ELFIO/issues/28)**.
 * Patches for GDB to support C++ simulators:
   * [`2283a21`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=2283a21049cdefb87cdd0f11df367266e3e029d1) _Change "xor" name in cpu_core to allow building with iso646.h or C++ compiler_
   * [`444b3fa`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=444b3faef5397eee5a06fe0e683d2ac3e6628fdc) _Add 'extern C' if simulator is written in C++_
