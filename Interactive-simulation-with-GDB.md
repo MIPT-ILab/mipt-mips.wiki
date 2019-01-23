@@ -1,5 +1,7 @@
 ## Motivation
 
+GDB provides a lot of facilities to control execution in interactive mode: read and write memory, fetch and store register values, redirect execution flow. However, "bare metal" is not the only option — simulators can be controlled as well, and MIPT-MIPS is not an exception. Instead of writing our own driver of interactive simulation, we are fully utilizing GDB, obtaining its well-know CLI interfaces and GUI frontends.
+
 ## Build
 Firstly, you have to get GDB 8.3 sources and build MIPS GDB:
 ```sh
