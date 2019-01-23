@@ -1,4 +1,4 @@
-## Introduction
+## Motivation
 
 ## Build
 Firstly, you have to get GDB 8.3 sources and build MIPS GDB:
