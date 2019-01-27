@@ -38,6 +38,8 @@ load
 ```
 `target sim` tells GDB that we are going to execute program via built-in simulator (in our case it's MIPT-MIPS). You may pass arguments to simulator as well if needed. `load` loads program to simulator memory. If `target sim` fails with "Undefined target command: sim", make sure you are running the GDB you built with simulator, not the system installed one.
 
+| **NB: only functional mode is supported now! `-f` is mandatory.** |
+
 ## Workflows
 
 Workflow is perfectly described [in this manual](http://cs107e.github.io/guides/gdb/) for the case of ARM simulation; however, there is no much difference for the MIPS case.
