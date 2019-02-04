@@ -66,6 +66,7 @@
 * [C++ build](Cpp-Build): short introduction into C++ project build organization.
 * [Makefiles](Makefiles)
 * [CMake](CMake)
+* [Ninja](Ninja)
 * [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
 
 ### Tools and frameworks
