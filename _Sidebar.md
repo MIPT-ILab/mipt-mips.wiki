@@ -22,6 +22,7 @@
     * [C++ Build Flow](Cpp-Build)
     * [Makefiles](Makefiles)
     * [CMake](CMake)
+    * [Ninja](Ninja)
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
   * Tools
     * [GDB](GDB)
