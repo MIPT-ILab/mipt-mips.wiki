@@ -30,7 +30,7 @@ _For the full simulator changelist, please check [our releases page](https://git
 
 ### Legal information
 
-MIPT-MIPS source code is distributed under the terms of MIT License.
+MIPT-MIPS source code is distributed under the terms of [MIT License](https://github.com/MIPT-ILab/mipt-mips/blob/master/license.md).
 
 The lectures have been created by Alexandr Titov, Pavel Kryukov, Igor Smirnov, Kirill Korolev, and Oleg Ladin. The content is distributed under the terms of the [CC BY-SA 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/).
 
