@@ -19,6 +19,8 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR clang-tidy/40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
   * **[PR clang-tidy/40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
   * **[PR clang-tidy/40601](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements
+  * **[PR clang-tidy/40604](https://bugs.llvm.org/show_bug.cgi?id=40604)** — do not try to use `std::array` in `int main(int argc, const char* argv[])`
+  * **[PR clang-tidy/40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not treat `std::string` literal as magic numbers
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
 * Minor fixes for ELFIO: **[serge1/ELFIO#26](https://github.com/serge1/ELFIO/issues/26)**, **[serge1/ELFIO#27](https://github.com/serge1/ELFIO/issues/27)**, **[serge1/ELFIO#28](https://github.com/serge1/ELFIO/issues/28)**.
 * Patches for GDB to support C++ simulators:
