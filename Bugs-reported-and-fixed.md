@@ -14,13 +14,15 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[Visual Studio 225040](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
   * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
   * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
-* More Clang-Tidy enhancements"
+* Clang-Tidy 8 pre-release bugs
+  * **[PR 40604](https://bugs.llvm.org/show_bug.cgi?id=40604)** — `int main(int argc, const char* argv[])` cannot have `std::array` as an argument
+  * **[PR 40633](https://bugs.llvm.org/show_bug.cgi?id=40633)** — `std::string` is not a magic number
+  * **[PR 40640](https://bugs.llvm.org/show_bug.cgi?id=40640)** — template instantiations should not expose enums as 'magic numbers'
+* More Clang-Tidy UX enhancements
   * **[PR 39770](https://bugs.llvm.org/show_bug.cgi?id=39770)** — fuchsia-multiple-inheritance should not warn on class forward declaration.
   * **[PR 40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
   * **[PR 40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
   * **[PR 40601](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements
-  * **[PR 40604](https://bugs.llvm.org/show_bug.cgi?id=40604)** — do not try to use `std::array` in `int main(int argc, const char* argv[])`
-  * **[PR 40633](https://bugs.llvm.org/show_bug.cgi?id=40633)** — do not treat `std::string` literal as magic numbers
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
 * Minor fixes for ELFIO: **[serge1/ELFIO#26](https://github.com/serge1/ELFIO/issues/26)**, **[serge1/ELFIO#27](https://github.com/serge1/ELFIO/issues/27)**, **[serge1/ELFIO#28](https://github.com/serge1/ELFIO/issues/28)**.
 * Patches for GDB to support C++ simulators:
