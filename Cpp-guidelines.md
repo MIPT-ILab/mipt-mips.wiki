@@ -39,6 +39,11 @@ For the most of cases you have to use `uint32`. Smaller types must be used only 
 
 To avoid namespace pollution and possible interference between libraries (e.g. Boost and STL) constructions like `using namespace std` are strictly prohibited.
 
+## Arrays
+
+We do not use C-style arrays, instead we use `std::array` and `std::vector`.
+The only exception is arguments list: it is passed to `main` and other entry points as a `const char* argv[]`, and forwarded to POPL or other argument parsing libraries.
+
 ## Type deduction
 
 We use C++11 type deduction wherever possible:
