@@ -31,3 +31,13 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * [`8f0a214`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=8f0a21480babea5b22cba13a3bee722408ca57e3) _Include <string.h> to dis-asm.h to get strchr declaration_
   * [`dc7e818`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=dc7e818497f0af0a3ee569f6eee0ad74e19b4bc2) _sim: Fix definition of SIM_ARANGE_INLINE_
   * [`7516c26`](https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=7516c26f867b8c235f28a4d449efb9990125e0a1) _Do not expand macros to 'defined'_
+* Infrastructure improvements for CEN64:
+  * https://github.com/n64dev/cen64/pull/100
+  * https://github.com/n64dev/cen64/pull/101
+  * https://github.com/n64dev/cen64/pull/102
+  * https://github.com/n64dev/cen64/pull/104
+  * https://github.com/n64dev/cen64/pull/105
+  * https://github.com/n64dev/cen64/pull/107
+  * https://github.com/n64dev/cen64/pull/108
+  * https://github.com/n64dev/cen64/pull/109
+  * https://github.com/n64dev/cen64/pull/110
