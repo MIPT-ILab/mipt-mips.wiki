@@ -15,7 +15,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
   * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
 * Clang-Tidy 8 pre-release bugs
-  * **[PR 40604](https://bugs.llvm.org/show_bug.cgi?id=40604)** — `int main(int argc, const char* argv[])` cannot have `std::array` as an argument
+  * ~~**[PR 40604](https://bugs.llvm.org/show_bug.cgi?id=40604)**~~ — `int main(int argc, const char* argv[])` cannot have `std::array` as an argument
   * **[PR 40633](https://bugs.llvm.org/show_bug.cgi?id=40633)** — `std::string` is not a magic number
   * **[PR 40640](https://bugs.llvm.org/show_bug.cgi?id=40640)** — template instantiations should not expose enums as 'magic numbers'
 * More Clang-Tidy UX enhancements
