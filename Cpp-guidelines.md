@@ -55,7 +55,7 @@ FuncInstr inst = rp_decode_2_memory->read( cycle); // worse
 
 ## Memory management
 
-We do not use 'new'/'delete'.
+We do not use 'new'/'delete' and 'malloc/free'
 Instead, RAII memory management classes should be used, see our manual for [smart pointers](Smart-Pointers-overview).
 
 ```c++
@@ -72,6 +72,8 @@ void prefer()
     // ...
 }
 ```
+
+The exceptions are few low-level memory management classes (PortQueue, LRUCache etc.)
 
 ## Exceptions and error handling
 
