@@ -35,13 +35,16 @@
 ----
 ## Manuals
 
-### Getting started
+### Tools and frameworks
 
 * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
 * [Git Submodules](Git-Submodules): how to work with git submodules.
-* [C compilres](C-compilers): how to install newer version of C++ compilers (G++, Clang++ etc.)
+* [C compilers](C-compilers): how to install newer version of C++ compilers (G++, Clang++ etc.)
 * [MIPS-binutils](MIPS-binutils) installation guide: how to install MIPS binutils to your own Linux machine.
 * [Required libraries](Required-Libraries) installation guide.
+* How to work with [GNU Debugger](GDB)
+* How to write [unit tests](Unit-Tests)
+* [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
 ### MIPS
 
@@ -68,12 +71,6 @@
 * [CMake](CMake)
 * [Ninja](Ninja)
 * [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
-
-### Tools and frameworks
-
-* [GNU Debugger](GDB)
-* How to write [unit tests](Unit-Tests)
-* [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
 
 ### [Library: useful books and articles](Library)
 
