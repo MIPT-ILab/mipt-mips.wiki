@@ -18,8 +18,8 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[Visual Studio 225040](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
   * **[Visual Studio 451137](https://developercommunity.visualstudio.com/content/problem/451137/internal-compiler-errow-while-referencing-template.html)** — internal compiler error while referencing template variable
 * Clang-Tidy UX enhancements:
-  * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
-  * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
+  * ~~**[PR 36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
+  * **[PR 36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
   * **[PR 39770](https://bugs.llvm.org/show_bug.cgi?id=39770)** — fuchsia-multiple-inheritance should not warn on class forward declaration.
   * **[PR 40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
   * **[PR 40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
