@@ -1,5 +1,7 @@
 MIPT-MIPS is an educational project, so we always want to teach most modern technologies and tools. However, they often contain bugs or some features are not implemented. That's why we report them in our nearest convenience.
 
+## Bugs reported
+
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](https://www.mr511.de/) who created the library. Unfortunately, Michael had not responded yet, so changes were published to **[WolfgangSt/libelf#1](https://github.com/WolfgangSt/libelf/pull/1)**.
 * We used to build GNU Binutils with more pedantic Clang compiler as a part of continuous integration flow. During the procedure while resolving ~~[MIPT-MIPS/#147](https://github.com/MIPT-ILab/mipt-mips/issues/147)~~, a bug in GNU Binutils was found by [Kirill Nedostoev](https://github.com/inedostoev). Methodology was extracted to **[a separate repository](https://github.com/pavelkryukov/gnu-binutils-clang)** to find more bugs in Binutils and Clang.
 * Bugs in initialization of `std::string_view` as a constant expression reported during implementation of Clang-Tidy checks:
@@ -24,6 +26,9 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR 40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
   * **[PR 40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
   * **[PR 40601](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements
+
+## External pull requests
+
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
 * Minor fixes for ELFIO: **[serge1/ELFIO#26](https://github.com/serge1/ELFIO/issues/26)**, **[serge1/ELFIO#27](https://github.com/serge1/ELFIO/issues/27)**, **[serge1/ELFIO#28](https://github.com/serge1/ELFIO/issues/28)**.
 * Patches for GDB to support C++ simulators:
