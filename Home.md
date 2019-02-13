@@ -33,18 +33,31 @@
 * [IPC sensitivity to cache line size](IPC-sensitivity-to-cache-line-size)
 
 ----
-## Manuals
+## Tools
 
-### Tools and frameworks
+### Version control
 
 * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet): basic commands of Git, Git flow example and working with branches.
 * [Git Submodules](Git-Submodules): how to work with git submodules.
+
+### Prerequisites
 * [C compilers](C-compilers): how to install newer version of C++ compilers (G++, Clang++ etc.)
 * [MIPS-binutils](MIPS-binutils) installation guide: how to install MIPS binutils to your own Linux machine.
 * [Required libraries](Required-Libraries) installation guide.
+
+### Testing and debugging
 * How to work with [GNU Debugger](GDB)
-* How to write [unit tests](Unit-Tests)
-* [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
+* How to write [unit tests](Unit-Tests) with CATCH
+
+### Build and deployment
+* [C++ build](Cpp-Build): short introduction into C++ project build organization.
+* [Makefiles](Makefiles)
+* [CMake](CMake)
+* [Ninja](Ninja)
+* [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
+
+----
+## Manuals
 
 ### MIPS
 
@@ -58,19 +71,15 @@
 * [Iterators](Iterators-overview): a guide to C++ iterators.
 * [Smart Pointers](Smart-Pointers-overview): a guide to C++11 smart pointers with some motivation examples.
 
+### Programming
+
+* [Introduction to Test Driven Development](Introduction-to-Test-Driven-Development)
+
 ### Communication
 
 * [Code style guidelines](Code-style-guidelines): code style that we use in our project.
 * [How to write Wiki manuals](How-to-write-Wiki-manuals)
 * [Markdown](Markdown-BKMs): best know methods to work with Markdown Wiki
-
-### Build and deployment
-
-* [C++ build](Cpp-Build): short introduction into C++ project build organization.
-* [Makefiles](Makefiles)
-* [CMake](CMake)
-* [Ninja](Ninja)
-* [C++ deployment using AppVeyor](CPP-deployment-using-AppVeyor): best known methods to set up AppVeyor build for C++ project
 
 ### [Library: useful books and articles](Library)
 
