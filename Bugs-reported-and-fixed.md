@@ -19,6 +19,8 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Visual Studio bugs:
   * **[Bug 225040](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
   * **[Bug 451137](https://developercommunity.visualstudio.com/content/problem/451137/internal-compiler-errow-while-referencing-template.html)** — internal compiler error while referencing template variable
+  * **[Bug 457095](https://developercommunity.visualstudio.com/content/problem/457095/cannot-bind-temporary-int-object-to-an-rvalue-refe.html)** — cannot bind temporary int object to an rvalue reference
+  * **[Bug 457098](https://developercommunity.visualstudio.com/content/problem/457098/extern-template-instantiation-does-not-work-for-vi.html)** — extern template instantiation does not work for virtual functions
 * Clang-Tidy UX enhancements:
   * ~~**[PR 36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
   * **[PR 36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
