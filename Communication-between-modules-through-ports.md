@@ -164,7 +164,7 @@ Note if the **DATA_LIMIT** value isn't exceeded for the certain number of cycles
 
 The code below is `example_test.cpp` file. It contains the whole example code you need, but you have to change the relative path to `port.h`.
 
-https://github.com/MIPT-ILab/mipt-mips/blob/master/simulator/infra/ports/t/unit_test.cpp#L1
+https://github.com/MIPT-ILab/mipt-mips/blob/master/simulator/infra/ports/t/example_test.cpp
 
 ---
 
