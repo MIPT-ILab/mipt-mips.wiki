@@ -11,9 +11,9 @@ and system-level compatibility
 * [ ] Memory translation
 
 Mid-term targets are integration to existing simulation environments  
-* [ ] Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, OpenRISC, and ARM.
+* [x] Encapsulation of ISA and switch to multi-ISA simulation: MIPS, RISC-V, OpenRISC, and ARM.
 * [ ] Visualization with EduMIPS
-* [*] Interactive simulation through GDB
+* [x] Interactive simulation through GDB
 * [ ] Intergration to CEN64 simulation
 
 Then, possible main directions are:
