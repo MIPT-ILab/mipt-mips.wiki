@@ -1,1 +1,1 @@
-MIPT MIPS — Cycle-accurate pre-silicon simulator of MIPS CPU
+MIPT-MIPS / MIPT-V — Cycle-accurate pre-silicon simulation.
