@@ -1,6 +1,6 @@
 This project is a part of [ILab](https://mipt-ilab.github.io/) activity at [Moscow Institute of Physics and Technology](https://mipt.ru/english) (MIPT) led by [Intel](https://www.intel.com) employees.
 
-The aim of the project is to teach the students the computer architecture through development of a microprocessor implementing the [MIPS](https://en.wikipedia.org/wiki/MIPS32) instruction set in both functional and performance simulators.
+The aim of the project is to teach the students the computer architecture through development of a microprocessor implementing the [MIPS](https://en.wikipedia.org/wiki/MIPS32) and [RISC-V](https://en.wikipedia.org/wiki/RISC-V) instruction set in both functional and performance simulators.
 
 ### Brief project history
 
@@ -20,6 +20,7 @@ _For the full simulator changelist, please check [our releases page](https://git
 * **2016:** Performance model, standalone cache simulator
 * **2017:** Branch prediction
 * **2018:** Instruction cache, data bypass, new instructions
+* **2019:** RISC-V
 ### Current mentors
 
 | [Igor Smirnov](https://github.com/igorsmir-ilab) | [Kirill Korolev](https://github.com/kkorolev) | [Oleg Ladin](https://github.com/oladin) | [Pavel Kryukov](https://github.com/pavelkryukov) |
