@@ -20,7 +20,7 @@ _For the full simulator changelist, please check [our releases page](https://git
 * **2016:** Performance model, standalone cache simulator
 * **2017:** Branch prediction
 * **2018:** Instruction cache, data bypass, new instructions
-* **2019:** RISC-V
+* **2019:** RISC-V, GDB integration
 ### Current mentors
 
 | [Igor Smirnov](https://github.com/igorsmir-ilab) | [Kirill Korolev](https://github.com/kkorolev) | [Oleg Ladin](https://github.com/oladin) | [Pavel Kryukov](https://github.com/pavelkryukov) |
