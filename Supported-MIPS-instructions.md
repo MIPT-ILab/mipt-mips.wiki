@@ -23,42 +23,6 @@ The list of **unsupported** instructions goes first as it may be more important.
 
 ## Partially supported instructions
 
-### Double word arithmetic instructions [(#214)](https://github.com/MIPT-ILab/mipt-mips/issues/214)
-_No proper testing was performed, please report bugs if found_
-* `dadd`
-* `daddi`
-* `daddiu`
-* `daddu`
-* `dclo`
-* `dclz`
-* `ddiv`
-* `ddivu`
-* `dmult`
-* `dmultu`
-* `dsll`
-* `dsllv`
-* `dsll32`
-* `dsra`
-* `dsra32`
-* `dsrav`
-* `dsrl`
-* `dsrl32`
-* `dsrlv`
-* `dsub`
-* `dsubu`
-
-### Double word memory instructions [(#215)](https://github.com/MIPT-ILab/mipt-mips/issues/215)
-_No proper testing was performed, please report bugs if found_
-* `ld`
-* `ldl`
-* `ldr`
-* `lld`
-* `lwu`
-* `scd`
-* `sd`
-* `sdl`
-* `sdr`
-
 ### MIPS II conditional traps [(#130)](https://github.com/MIPT-ILab/mipt-mips/issues/130)
 
 _These instructions don't cause actual traps now, they print a message to the screen_
@@ -89,7 +53,7 @@ _These branches operate as usual branches, but they don't provide any hint to BP
 
 ### Atomic operations
 _No atomicity warranty provided_
-* `ll`
+`ll`
 * `sc`
 
 ## Supported Instructions
@@ -111,20 +75,46 @@ _No atomicity warranty provided_
 * `break`
 * `clo`
 * `clz`
+* `dadd`
+* `daddi`
+* `daddiu`
+* `daddu`
+* `dclo`
+* `dclz`
+* `ddiv`
+* `ddivu`
 * `div`
 * `divu`
+* `dmult`
+* `dmultu`
+* `dsll`
+* `dsllv`
+* `dsll32`
+* `dsra`
+* `dsra32`
+* `dsrav`
+* `dsrl`
+* `dsrl32`
+* `dsrlv`
+* `dsub`
+* `dsubu`
 * `j`
 * `jal`
 * `jalr`
 * `jr`
 * `lb`
 * `lbu`
+* `ld`
+* `ldl`
+* `ldr`
+* `lld`
 * `lh`
 * `lhu`
 * `lui`
 * `lw`
 * `lwl`
 * `lwr`
+* `lwu`
 * `madd`
 * `maddu`
 * `mfhi`
@@ -142,7 +132,11 @@ _No atomicity warranty provided_
 * `or`
 * `ori`
 * `sb`
+* `scd`
+* `sd`
 * `sh`
+* `sdl`
+* `sdr`
 * `sll`
 * `sllv`
 * `slt`
