@@ -33,7 +33,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 
 * We improve RISC-V community infrastructure:
   * **[riscv/riscv-opcodes#23](https://github.com/riscv/riscv-opcodes/pull/23)**
-  * **[riscv/riscv-opcodes#26](https://github.com/riscv/riscv-opcodes/pull/26)**
+  * **[riscv/riscv-opcodes#26](https://github.com/riscv/riscv-opcodes/pull/26)** by [Rustem Yunusov](https://github.com/BEANefiT)
   * **[riscv/riscv-tests#183](https://github.com/riscv/riscv-tests/pull/183)**
 * Enhancements to Boost C++ libraries:
   * **[boostorg/multiprecision#130](https://github.com/boostorg/multiprecision/pull/130)**
