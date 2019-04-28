@@ -35,6 +35,8 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[riscv/riscv-opcodes#23](https://github.com/riscv/riscv-opcodes/pull/23)**
   * **[riscv/riscv-opcodes#26](https://github.com/riscv/riscv-opcodes/pull/26)**
   * **[riscv/riscv-tests#183](https://github.com/riscv/riscv-tests/pull/183)**
+* Enhancements to Boost C++ libraries:
+  * **[boostorg/multiprecision#130](https://github.com/boostorg/multiprecision/pull/130)**
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
 * Minor fixes for ELFIO: **[serge1/ELFIO#26](https://github.com/serge1/ELFIO/issues/26)**, **[serge1/ELFIO#27](https://github.com/serge1/ELFIO/issues/27)**, **[serge1/ELFIO#28](https://github.com/serge1/ELFIO/issues/28)**.
 * Patches for GDB to support C++ simulators:
