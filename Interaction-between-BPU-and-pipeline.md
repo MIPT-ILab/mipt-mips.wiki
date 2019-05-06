@@ -51,6 +51,8 @@ At this stage, in module **`execute`**, direction of conditional branches and ta
 
 Pipeline flush is performed. If misprediction was detected at _Decode stage_, then we flush instruction which is at _Fetch stage_ now – **short flush**. If misprediction was uncovered at _Execute stage_, then we **flush** instructions from _Fetch stage_ and _Decode stage_. This **flush** delivers a more sufficient penalty than a **short flush**.
 
+<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_2.png]]</p>
+
 # Signals performed between modules #
 
 ## **`fetch`** and **`fetch`** ##
