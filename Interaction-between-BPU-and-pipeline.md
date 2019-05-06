@@ -93,6 +93,8 @@ Port **BRANCH_2_FETCH_TARGET** with write side in **`branch`** and read side in 
 `std::unique_ptr<ReadPort<Target>> rp_flush_target` – read side;<br/>
 `std::unique_ptr<WritePort<Target>> wp_flush_target` – write side.
 
+<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_6.png]]</p>
+
 ## **`branch`** to others ##
 
 Port **BRANCH_2_ALL_FLUSH** with several read sides signals about flush to other modules. Other modules ( except of **`fetch`**) check this port in the beginning of their _`clock()`_.<br/>
