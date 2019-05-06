@@ -55,7 +55,7 @@ Pipeline flush is performed. If misprediction was detected at _Decode stage_, th
 
 # Signals performed between modules #
 
-## **`fetch`** and **`fetch`** ##
+## **`fetch`** to **`fetch`** ##
 
 Port **TARGET** with both read and write sides in **`fetch`** is used to provide next instruction with _BPU_ result.<br/>
 `std::unique_ptr<ReadPort<Target>> rp_target` – read side;<br/>
@@ -63,7 +63,7 @@ Port **TARGET** with both read and write sides in **`fetch`** is used to provide
 
 <p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_3.png]]</p>
 
-## **`fetch`** and **`decode`** ##
+## **`decode`** to **`fetch`** ##
 
 Port **DECODE_2_FETCH** with read side in **`fetch`** and write side in **`decode`** exists to transmit freshly obtained information about instruction to update _BPU_.<br/>
 `std::unique_ptr<ReadPort<BPInterface>> rp_bp_update_from_decode` – read side;<br/>
@@ -75,7 +75,7 @@ Port **DECODE_2_FETCH_TARGET** with read side in **`fetch`** and write side in *
 
 <p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_4.png]]</p>
 
-## **`decode`** and **`decode`** ##
+## **`decode`** to **`decode`** ##
 
 Port **DECODE_2_FETCH_FLUSH** with both read and write sides in **`decode`** module is used to perform short flush. Instruction at _Fetch stage_ will be at _Decode stage_ in next cycle, that’s why we read from this port at the start of _Decode stage_. After the flush signal was caught, **`decode`** module doesn’t decode an instruction and doesn’t transmit it forward.<br/>
 `std::unique_ptr<ReadPort<bool>> rp_flush_fetch` – read side;<br/>
@@ -83,7 +83,7 @@ Port **DECODE_2_FETCH_FLUSH** with both read and write sides in **`decode`** mod
 
 <p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_5.png]]</p>
 
-## **`fetch`** and **`branch`** ##
+## **`branch`** to **`fetch`** ##
 
 Port **BRANCH_2_FETCH** with write side in **`branch`** and read side in **`fetch`** is similar to port **DECODE_2_FETCH**.<br/>
 `std::unique_ptr<ReadPort<BPInterface>> rp_bp_update` – read side;<br/>
@@ -93,7 +93,7 @@ Port **BRANCH_2_FETCH_TARGET** with write side in **`branch`** and read side in 
 `std::unique_ptr<ReadPort<Target>> rp_flush_target` – read side;<br/>
 `std::unique_ptr<WritePort<Target>> wp_flush_target` – write side.
 
-## **`branch`** and others ##
+## **`branch`** to others ##
 
 Port **BRANCH_2_ALL_FLUSH** with several read sides signals about flush to other modules. Other modules ( except of **`fetch`**) check this port in the beginning of their _`clock()`_.<br/>
 `std::unique_ptr<WritePort<bool>> wp_flush_all` – write side;<br/>
