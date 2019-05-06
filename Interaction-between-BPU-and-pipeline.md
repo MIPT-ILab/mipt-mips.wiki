@@ -16,13 +16,15 @@ As it was mentioned in previous manual, [BPU model](https://github.com/MIPT-ILab
 
 In module **`fetch`** we obtain the **target** from the following sources listed by their priority:
 
-* _Core_.
-* _Branch stage_ – provides with target in case of detected misprediction.
-* _Decode stage_ – provides with target in case of detected misprediction; you might think that this situation has priority equal to the previous situation, but, as it will be shown later, they are not equal.
+* **`core`** module.
+* **`branch`** module – provides with target in case of detected misprediction.
+* **`decode`** module – provides with target in case of detected misprediction; you might think that this situation has priority equal to the previous situation, but, as it will be shown later, they are not equal.
 * _BPU_.
-* _Cache_ or _Fetch stage_ – those are situations, when we just **update validity** of the target; instruction continues to stay from previous cycle of _Fetch stage_ ( pipeline stall).
+* _Cache_ or **`fetch`** module – those are situations, when we just **update validity** of the target; instruction continues to stay from previous cycle of _Fetch stage_ ( pipeline stall).
 
-` auto target = get_cached_target( cycle); `
+[[Interaction-between-BPU-and-pipeline-pictures/pic_1.png]]
+
+`auto target = get_cached_target( cycle)`<br/>
 Received target is used to fetch instruction and to predict next target using _BPU_.
 
 ## _Decode stage_ ##
