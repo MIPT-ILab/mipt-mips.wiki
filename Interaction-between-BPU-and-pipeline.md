@@ -22,7 +22,7 @@ In module **`fetch`** we obtain the **target** from the following sources listed
 * _BPU_.
 * _Cache_ or **`fetch`** module – those are situations, when we just **update validity** of the target; instruction continues to stay from previous cycle of _Fetch stage_ ( pipeline stall).
 
-[[Interaction-between-BPU-and-pipeline-pictures/pic_1.png]]
+<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_1.png]]</p>
 
 `auto target = get_cached_target( cycle)`<br/>
 Received target is used to fetch instruction and to predict next target using _BPU_.
