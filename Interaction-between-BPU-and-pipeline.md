@@ -73,6 +73,8 @@ Port **DECODE_2_FETCH_TARGET** with read side in **`fetch`** and write side in *
 `std::unique_ptr<ReadPort<Target>> rp_flush_target_from_decode` – read side;<br/>
 `std::unique_ptr<WritePort<Target>> wp_flush_target` – write side.
 
+<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_4.png]]</p>
+
 ## **`decode`** and **`decode`** ##
 
 Port **DECODE_2_FETCH_FLUSH** with both read and write sides in **`decode`** module is used to perform short flush. Instruction at _Fetch stage_ will be at _Decode stage_ in next cycle, that’s why we read from this port at the start of _Decode stage_. After the flush signal was caught, **`decode`** module doesn’t decode an instruction and doesn’t transmit it forward.<br/>
