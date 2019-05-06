@@ -40,6 +40,37 @@ for ( const auto& e : array)
 
 ```
 
+#### Try/catch blocks
+
+Try-block should be the function body whenever possible:
+
+```c++
+auto avoid() {
+    try {
+       something();
+    }
+    catch (...) {
+
+    }
+    return something_else();
+}
+
+```c++
+auto foo() try {
+
+}
+catch (...) {
+
+}
+
+auto prefer() {
+    foo();
+    return something_else();
+}
+```
+
+#### Exception to that rule
+
 However, one-liners can't be mixed with multi-lines:
 
 ```c++
