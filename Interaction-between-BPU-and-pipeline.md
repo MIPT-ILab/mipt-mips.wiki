@@ -101,6 +101,8 @@ Port **BRANCH_2_ALL_FLUSH** with several read sides signals about flush to other
 `std::unique_ptr<WritePort<bool>> wp_flush_all` – write side;<br/>
 `std::unique_ptr<ReadPort<bool>> rp_flush` – read sides.
 
+<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_7.png]]</p>
+
 # **Direction misprediction** due to BTB miss #
 
 In case of BTB miss we perform some **default** action. Usually it’s just `PC = PC + 4`. But MIPS-II architecture allows to have **’likely’ branches**. The main idea is that **default** action for them is not `PC = PC + 4`, but `PC = ’decoded_target’`. That’s why we just do _short flush_ in order to obtain decoded target from _Decode stage_.
