@@ -81,6 +81,8 @@ Port **DECODE_2_FETCH_FLUSH** with both read and write sides in **`decode`** mod
 `std::unique_ptr<ReadPort<bool>> rp_flush_fetch` – read side;<br/>
 `std::unique_ptr<WritePort<bool>> wp_flush_fetch` – write side.
 
+<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_5.png]]</p>
+
 ## **`fetch`** and **`branch`** ##
 
 Port **BRANCH_2_FETCH** with write side in **`branch`** and read side in **`fetch`** is similar to port **DECODE_2_FETCH**.<br/>
