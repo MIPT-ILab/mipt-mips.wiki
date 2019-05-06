@@ -61,6 +61,8 @@ Port **TARGET** with both read and write sides in **`fetch`** is used to provide
 `std::unique_ptr<ReadPort<Target>> rp_target` – read side;<br/>
 `std::unique_ptr<WritePort<Target>> wp_target` – write side.
 
+<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_3.png]]</p>
+
 ## **`fetch`** and **`decode`** ##
 
 Port **DECODE_2_FETCH** with read side in **`fetch`** and write side in **`decode`** exists to transmit freshly obtained information about instruction to update _BPU_.<br/>
