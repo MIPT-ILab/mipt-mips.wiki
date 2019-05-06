@@ -107,6 +107,8 @@ Port **BRANCH_2_ALL_FLUSH** with several read sides signals about flush to other
 
 In case of BTB miss we perform some **default** action. Usually it’s just `PC = PC + 4`. But MIPS-II architecture allows to have **’likely’ branches**. The main idea is that **default** action for them is not `PC = PC + 4`, but `PC = ’decoded_target’`. That’s why we just do _short flush_ in order to obtain decoded target from _Decode stage_.
 
+<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_8.png]]</p>
+
 After BTB miss we have 3 situations which lead to misprediction detected in `branch` module:
 
 * Common branch which we should take ( default action `PC = PC + 4`).
