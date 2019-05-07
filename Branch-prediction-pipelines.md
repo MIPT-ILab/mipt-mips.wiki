@@ -1,8 +1,10 @@
-# Introduction #
+## Introduction ##
 
 As it was mentioned in previous manual, [BPU model](https://github.com/MIPT-ILab/mipt-mips/wiki/BPU-model) tries to guess a direction of a branch. It enables the _Fetch stage_ to continue fetching instructions without stalling the pipeline. Predicted instructions are fetched and enter the pipeline. Of course, _BPU_ is not able to provide us with 100% legit information, that’s why there is a need in verifying its predictions. In case of detection of wrongly fetched instruction we have to flush from the pipeline this instruction and younger ones.
 
-# What are the 3 branch types? #
+## Three branch types ##
+
+_**pikryukov: You are talking about stages here, but you describe them in the next paragraph. Can you describe stages first, and then map branch types?**_
 
 | Type                                        | When do we know the **direction** | When do we know the target |
 |:--------------------------------------------|:---------------------------------:|:--------------------------:|
@@ -12,15 +14,19 @@ As it was mentioned in previous manual, [BPU model](https://github.com/MIPT-ILab
 
 Every thing, which is unknown at _Fetch stage_, is to be predicted. Failed predicting of direction is called _direction misprediction_, of target – _target misprediction_.
 
-# General overview of stages #
+## General overview of stages ##
 
-## _Fetch stage_ ##
+### _Fetch stage_ ###
+
+_**pikryukov: I don't care what C++ function we obtain target. I want to know that happens here. What is "target"? What it defines? What is BPU doing here? You multiply a lot of confusion here and your story would not resolve 10% of it afterwards. Confuse people slowly, introduce complexity step by step and as much as it is needed.**_
 
 In module **`fetch`** we obtain the **target** with `get_cached_target( cycle)` function. This function checks different sources ( **`core`**, _BPU_, **`decode`** etc.) with certain priority and transmits target if it is valid and available. Received target is used to fetch instruction and to predict next target using _BPU_.
 
-## _Decode stage_ ##
+### _Decode stage_ ###
 
 Some mispredictions are detected in module **`decode`** with `is_misprediction()` function. It takes decoded instruction and prediction about the next instruction and checks correctness of this prediction. Uncovered at this stage mistake causes **short flush**, i.e., instruction at _Fetch stage_ has to be removed from the pipeline.
+
+_**pikryukov: What are the "some mispredictions"? Again, everyone is confused even more! Would you attend lectures if topic was described like that?**_
 
 ## _Execute stage_ ##
 
@@ -33,6 +39,8 @@ At this stage, in module **`execute`**, we can catch remaining mispredictions. T
 ## Unconditional direct jumps ##
 
 ### _Fetch stage_ ###
+
+_**pikryukov: you are retelling the C++ code here. All the names of ports, methods, C++ types are irrelevant, we describe microarchitecture here.**_
 
 Following ports are used:
 
