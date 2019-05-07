@@ -4,11 +4,11 @@ As it was mentioned in previous manual, [BPU model](https://github.com/MIPT-ILab
 
 # What are the 3 branch types? #
 
-| Type                                    | When do we know the **direction** | When do we know the target |
-|:----------------------------------------|:---------------------------------:|:--------------------------:|
-| Unconditional direct ( _J_, _JAL_)      | Always taken                      | At _Decode stage_          |
-| Conditional direct ( _BEQ_, _BNE_ etc.) | At _Execute stage_                | At _Decode stage_          |
-| Unconditional indirect ( _JR_, _JALR_)  | Always taken                      | At _Execute stage_         |
+| Type                                        | When do we know the **direction** | When do we know the target |
+|:--------------------------------------------|:---------------------------------:|:--------------------------:|
+| Unconditional direct<br/>( _J_, _JAL_)      | Always taken                      | At _Decode stage_          |
+| Conditional direct<br/>( _BEQ_, _BNE_ etc.) | At _Execute stage_                | At _Decode stage_          |
+| Unconditional indirect<br/>( _JR_, _JALR_)  | Always taken                      | At _Execute stage_         |
 
 Every thing, which is unknown at _Fetch stage_, is to be predicted. Failed predicting of direction is called _direction misprediction_, of target – _target misprediction_.
 
