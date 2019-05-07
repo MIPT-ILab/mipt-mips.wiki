@@ -21,6 +21,7 @@
 * [Communication between modules through ports](Communication-between-modules-through-ports).
 * [Cache model](Cache-model)
 * [BPU model](BPU-model)
+* [Branch prediction pipelines](Branch-prediction-pipelines)
 * [Data bypass and scoreboard](Data-Bypass-and-Scoreboard)
 
 ### Integration
