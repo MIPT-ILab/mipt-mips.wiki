@@ -1,8 +1,26 @@
+**_This is not complete page._**
+
+___
+
 # Introduction #
 
-As it was mentioned in previous manual, [BPU model](https://github.com/MIPT-ILab/mipt-mips/wiki/BPU-model) tries to guess a direction of a branch. It enables the _Fetch stage_ to continue fetching instructions without stalling the pipeline. Predicted instructions are fetched and enter the pipeline. Of course, _BPU_ is not able to provide us with 100% legit information, that’s why there is a need in verifying its predictions. In case of detection of wrongly fetched instruction we have to flush from the pipeline this instruction and younger ones.
+As it was mentioned in previous manual, BPU model tries to guess a direction of a branch. It enables the Fetch stage to continue fetching instructions without stalling the pipeline. Predicted instructions are fetched and enter the pipeline. Of course, BPU is not able to provide us with 100% legit information, that’s why there is a need in verifying its predictions. In case of detection of wrongly fetched instruction we have to flush from the pipeline this instruction and younger ones.
 
-# What are the 3 branch types? #
+# Pipeline modeling #
+
+## Fetch ##
+
+To fetch some instruction, microprocessor has to know its Program Counter ( PC). Simply, if previous instruction hadn’t been a branch, then instruction with PC incremented by 4 would have been fetched. But type of previous instruction is known just when it is at decode stage. And, in addition, sometimes PC of next instruction to fetch could be known only after previous instruction passed execute stage, e.g, conditional branch. So in order not to wait till previous instruction reaches some certain stage, BPU is used. It predicts **target**, i.e., next instruction’s PC. 
+
+## Decode ##
+
+At this stage we know type of the instruction which proceeds. Also here we can detect some mispredictions made by BPU, e.g. microprocessor fetched instruction with PC incremented by 4 after `j PC + 48` instruction. If misprediction is uncovered at this stage, then wrongly fetched instruction is flushed from pipeline. This situation is called **short flush**.
+
+## Execute ##
+
+At this stage the instruction is executed and all the relevant calculations are made. After this stage we know for sure next instruction’s PC. And, in case of detected misprediction, wrongly fetched instruction and all the younger instructions are flushed from pipeline. This situation is called **flush**.
+
+# What are the 3 branch types #
 
 | Type                                        | When do we know the **direction** | When do we know the target |
 |:--------------------------------------------|:---------------------------------:|:--------------------------:|
@@ -10,67 +28,36 @@ As it was mentioned in previous manual, [BPU model](https://github.com/MIPT-ILab
 | Conditional direct<br/>( _BEQ_, _BNE_ etc.) | At _Execute stage_                | At _Decode stage_          |
 | Unconditional indirect<br/>( _JR_, _JALR_)  | Always taken                      | At _Execute stage_         |
 
-Every thing, which is unknown at _Fetch stage_, is to be predicted. Failed predicting of direction is called _direction misprediction_, of target – _target misprediction_.
-
-# General overview of stages #
-
-## _Fetch stage_ ##
-
-In module **`fetch`** we obtain the **target** with `get_cached_target( cycle)` function. This function checks different sources ( **`core`**, _BPU_, **`decode`** etc.) with certain priority and transmits target if it is valid and available. Received target is used to fetch instruction and to predict next target using _BPU_.
-
-## _Decode stage_ ##
-
-Some mispredictions are detected in module **`decode`** with `is_misprediction()` function. It takes decoded instruction and prediction about the next instruction and checks correctness of this prediction. Uncovered at this stage mistake causes **short flush**, i.e., instruction at _Fetch stage_ has to be removed from the pipeline.
-
-## _Execute stage_ ##
-
-At this stage, in module **`execute`**, we can catch remaining mispredictions. There is a special module **`branch`** with `is_misprediction()` function, which is used in similar way as `is_misprediction()` function in **`decode`** module. These mispredictions cause **flush** of instructions at _Fetch stage_ and _Decode stage_.
-
-<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_1.png]]</p>
-
 # Implementation #
+
+_I've chosen the idea of deductive method of explanation, i.e., I'll describe pipeline from tail to head. In my opinion, this will be clearer for readers._
 
 ## Unconditional direct jumps ##
 
-### _Fetch stage_ ###
-
-Following ports are used:
-
-* write side of port **"TARGET"** – to provide next cycle with **_BPU_ prediction**;
-* read side of port **"TARGET"** – to get **_BPU_ prediction** from previous cycle;
-* read side of port **"DECODE_2_FETCH"** – to get the true information to **update _BPU_**;
-* read side of port **DECODE_2_FETCH_TARGET"** – to get **decoded target** and fetch the right instruction.
-
-<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_3.png]]</p>
-
-<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_2.png]]</p>
-
 ### _Decode stage_ ###
 
-At this stage we know for sure **direction** and **target** of the branch.<br/> Following ports are used:
+_Here I will write that `decode` module sends actual information about the instruction to `fetch` module so that it could update BPU. Also I will write about actions performed in case of mispredioction._
 
-* write side of port **"DECODE_2_FETCH"** – to send actual information to **update _BPU_**;
-* write side of port **"DECODE_2_FETCH_TARGET"** – to send **valid decoded target** to **`fetch`** module in case of misprediction;
-* write side of port **"DECODE_2_FETCH_FLUSH"** – to send, in case of misprediction, **flush** signal to instruction in **`fetch`** module ( which would be in **`decode`** module next cycle);
-* read side of port **"DECODE_2_FETCH_FLUSH"** – to get **flush** signal from previous cycle and remove instruction from pipeline.
+### _Fetch stage_ ###
 
-<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_4.png]]</p>
-
-<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_5.png]]</p>
+_Here I will write about obtaining the **target** from `decode` module or from _BPU_ respectively to their priority._
 
 ## Conditional direct branches ##
 
+_Same as for unconditional direct jumps._
+
+### _Execute stage_ ###
+
+### _Decode stage_ ###
+
 ### _Fetch stage_ ###
 
-* write side of port **"TARGET"** – to provide next cycle with **_BPU_ prediction**;
-* read side of port **"TARGET"** – to get **_BPU_ prediction** from previous cycle;
-* read side of port **"DECODE_2_FETCH"** – to get the true information to **update _BPU_**;
-* read side of port **"DECODE_2_FETCH_TARGET"** – to get **decoded target** and fetch the right instruction;
-* read side of port **"BRANCH_2_FETCH"** – to get the true information to **update _BPU_**;
-* read side of port **"BRANCH_2_FETCH_TARGET"** – to get **calculated target** and fetch the right instruction.
+## Unconditional indirect jumps ##
 
-<p align="center">[[Interaction-between-BPU-and-pipeline-pictures/pic_6.png]]</p>
+_Same_
 
-___
+---
 
-Processing...
+# Conclusion #
+
+_Branch Prediction Unit_ tries to guess instruction which should be fetched next. This unit can have faults, and we need to detect them as soon as it’s possible. Some mispredictions are detected at _Execute stage_ and cause _flushes_, others – at _Decode stage_ and cause _short flushes_ with less penalty.
