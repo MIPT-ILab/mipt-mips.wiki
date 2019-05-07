@@ -41,6 +41,7 @@
      * [Performance simulator](Performance-simulator)
      * [Cache model](Cache-model)
      * [BPU model](BPU-model)
+     * [Branch prediction pipelines](Branch-prediction-pipelines)
      * [Data bypass and Scoreboard](Data-Bypass-and-Scoreboard)
   * Studies
      * [Cache associativity](cache-associativiy-studies)

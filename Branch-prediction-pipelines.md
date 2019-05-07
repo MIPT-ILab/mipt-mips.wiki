@@ -4,6 +4,8 @@ ___
 
 # Introduction #
 
+## Three branch types ##
+
 As it was mentioned in previous manual, BPU model tries to guess a direction of a branch. It enables the Fetch stage to continue fetching instructions without stalling the pipeline. Predicted instructions are fetched and enter the pipeline. Of course, BPU is not able to provide us with 100% legit information, that’s why there is a need in verifying its predictions. In case of detection of wrongly fetched instruction we have to flush from the pipeline this instruction and younger ones.
 
 # Pipeline modeling #
@@ -31,7 +33,6 @@ At this stage the instruction is executed and all the relevant calculations are 
 # Implementation #
 
 _I've chosen the idea of deductive method of explanation, i.e., I'll describe pipeline from tail to head. In my opinion, this will be clearer for readers._
-
 ## Unconditional direct jumps ##
 
 ### _Decode stage_ ###
