@@ -5,7 +5,9 @@ GDB provides a lot of facilities to control execution in interactive mode: read 
 ## Build
 Firstly, you have to get GDB 8.3 sources and build MIPS GDB:
 ```sh
-cd /path/to/gdb/sources
+wget http://ftp.gnu.org/gnu/gdb/gdb-8.3.tar.gz
+tar -xzf gdb-8.3.tar.gz
+cd gdb-8.3
 ./configure --target=mipsel-unknown-linux
 make
 ```
@@ -13,7 +15,7 @@ make
 | **NB: target must match the target of binutils/gcc you use to build binaries!** |
 |:-|
 
-First build may take long time, because external libraries are being built. Additionally, you have `libsim.a` built with default simulator (not MIPT-MIPS). You have to build `libsim.a`, which contains MIPT-MIPS simulator and GDB interfaces and linked to GDB, from our repository
+First build may take a long time, because external libraries are being built. Additionally, you have `libsim.a` built with default simulator (not MIPT-MIPS). You have to build `libsim.a`, which contains MIPT-MIPS simulator and GDB interfaces and linked to GDB, from our repository
 
 ```sh
 mkdir mipt-mips/cmake-build
@@ -37,9 +39,6 @@ target sim [simulator-args, e.g. --mars]
 load
 ```
 `target sim` tells GDB that we are going to execute program via built-in simulator (in our case it's MIPT-MIPS). You may pass arguments to simulator as well if needed. `load` loads program to simulator memory. If `target sim` fails with "Undefined target command: sim", make sure you are running the GDB you built with simulator, not the system installed one.
-
-| **NB: only functional mode is supported now! `-f` is mandatory.** |
-|:-|
 
 ## Workflows
 
