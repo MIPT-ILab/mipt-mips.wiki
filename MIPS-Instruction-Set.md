@@ -210,8 +210,8 @@ All I-type
 
 | **Name** | **Syntax** | **C code** | **Opcode** | **Full format** |
 |:---------|:--------------------|:-------------------|:-----------------|:----------------|
-| set on<br/>less than<br/>immediate | slti $s, $t, C | t = (s < C) | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
-| set on<br/>less than<br/>immediate unsigned | sltiu $s, $t, C | t = (s < C) | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| set on<br/>less than<br/>immediate | slti $t, $s, C | t = (s < C) | 0xA | `001010ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
+| set on<br/>less than<br/>immediate unsigned | sltiu $t, $s, C | t = (s < C) | 0xB | `001011ss`<br/>`sssttttt`<br/>`CCCCCCCC`<br/>`CCCCCCCC` |
 
 ## Logical operations
 
