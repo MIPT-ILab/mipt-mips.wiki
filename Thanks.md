@@ -14,6 +14,7 @@ We're very pleased to thank everybody who worked together with us on this and re
   * [Yury Bayda](https://github.com/megabyde) (2010 — 2011)
   * [Grigory Rechistov](https://github.com/grigory-rechistov) (2010 — 2011)
   * [Alexandr Titov](https://github.com/alexander-titov) (2009 — 2015)
+  * [Igor Smirnov](https://github.com/igorsmir-ilab) (2015 — 2019)
 
 We thank [Igor Gorban](https://github.com/sUtop) who established video recording of our lectures in 2018/2019.
 
