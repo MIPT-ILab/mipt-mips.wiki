@@ -11,6 +11,7 @@ The aim of the project is to teach the students the computer architecture throug
  * **2016:** Project takes a half-year hiatus and starts on February 2017 with brand new assignments.
  * **2017:** The focus is moved to development of fast and versatile simulator. Lectures are delivered by Igor Smirnov.
  * **2018:** Simulation Development diverges out of MIPT-MIPS, lectures are delivered by Kirill Korolev and Oleg Ladin.
+ * **2019:** Computer Architecture is back to focus, targeting analytic skills of students
 
 ### Brief simulator changelist
 
@@ -23,10 +24,10 @@ _For the full simulator changelist, please check [our releases page](https://git
 * **2019:** RISC-V, GDB integration, proxy kernels
 ### Current mentors
 
-| [Igor Smirnov](https://github.com/igorsmir-ilab) | [Kirill Korolev](https://github.com/kkorolev) | [Oleg Ladin](https://github.com/oladin) | [Pavel Kryukov](https://github.com/pavelkryukov) |
-| :----: | :----: | :----: | :----: |
-| _Computer Architecture lectures_ | _Software lectures_, _Code reviews_ | _Software lectures_, _Code reviews_ | _Project manager_, _Code reviews_ |
-| ![](https://avatars3.githubusercontent.com/u/13997956?s=150) | ![](https://avatars0.githubusercontent.com/u/5587190?s=150) | ![](https://avatars3.githubusercontent.com/u/13999586?s=150) | ![](https://avatars3.githubusercontent.com/u/11466405?s=150) |
+| [Kirill Korolev](https://github.com/kkorolev) | [Oleg Ladin](https://github.com/oladin) | [Pavel Kryukov](https://github.com/pavelkryukov) |
+| :----: | :----: | :----: |
+| _Computer Architecture lectures_ | _Computer Architecture lectures_ | _Project manager_, _Code reviews_ |
+| ![](https://avatars0.githubusercontent.com/u/5587190?s=150) | ![](https://avatars3.githubusercontent.com/u/13999586?s=150) | ![](https://avatars3.githubusercontent.com/u/11466405?s=150) |
 
 
 ### Legal information
@@ -43,5 +44,4 @@ Other names and brands may be claimed as the property of others.
 
 ### Contact info
 
-Pavel Kryukov: pavel.kryukov@phystech.edu  
-Igor Smirnov: igor.smirnov@phystech.edu
+Pavel Kryukov: pavel.kryukov@phystech.edu
