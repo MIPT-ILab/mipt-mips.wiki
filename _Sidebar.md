@@ -1,7 +1,7 @@
   * [Main Page](Home)
   * Lectures
-    * [Lectures 2018](https://mipt-ilab.github.io/mipt-mips/)
-    * [Lectures 2017](Lectures-on-Computer-Architecture-in-2017)
+    * [Lectures 2019](https://mipt-ilab.github.io/mipt-mips/)
+    * [Lectures 2018](Lectures-on-Computer-Architecture-in-2018)
   * Getting started
     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [Git Submodules](Git-Submodules)
