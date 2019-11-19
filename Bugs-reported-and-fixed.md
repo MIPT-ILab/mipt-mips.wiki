@@ -29,6 +29,8 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR 40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
   * **[PR 40601](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements
   * **[PR 43109](https://bugs.llvm.org/show_bug.cgi?id=43109)** — do not warn about ODR violation for constexpr template variable
+  * **[PR 44031](https://bugs.llvm.org/show_bug.cgi?id=44031)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
+  * **[PR 44065](https://bugs.llvm.org/show_bug.cgi?id=44065)** — cplusplus.NewDeleteLeaks should not report on system headers
 
 ## External pull requests
 
