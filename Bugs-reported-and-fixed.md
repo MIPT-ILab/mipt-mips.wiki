@@ -21,7 +21,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * ~~**[`Bug 451137`](https://developercommunity.visualstudio.com/content/problem/451137/internal-compiler-errow-while-referencing-template.html)**~~ — internal compiler error while referencing template variable
   * ~~**[`Bug 457095`](https://developercommunity.visualstudio.com/content/problem/457095/cannot-bind-temporary-int-object-to-an-rvalue-refe.html)**~~ — cannot bind temporary int object to an rvalue reference
   * ~~**[`Bug 457098`](https://developercommunity.visualstudio.com/content/problem/457098/extern-template-instantiation-does-not-work-for-vi.html)**~~ — extern template instantiation does not work for virtual functions
-  * **[`Bug 833637`](https://developercommunity.visualstudio.com/content/problem/833637/wrong-compilation-for-ones-right-shift.html)** — ones-propagating right shift is optimized incorrectly. Firstly observed by [Maxim Davydov](https://github.com/M-ximus) in ~~[MIPT-MIPS/#1143](https://github.com/MIPT-ILab/mipt-mips/pull/1143)~~
+  * ~~**[`Bug 833637`](https://developercommunity.visualstudio.com/content/problem/833637/wrong-compilation-for-ones-right-shift.html)**~~ — ones-propagating right shift is optimized incorrectly. Firstly observed by [Maxim Davydov](https://github.com/M-ximus) in ~~[MIPT-MIPS/#1143](https://github.com/MIPT-ILab/mipt-mips/pull/1143)~~
 * Clang-Tidy UX enhancements:
   * ~~**[PR 36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
   * **[PR 36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
