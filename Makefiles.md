@@ -164,7 +164,7 @@ $(OBJ_DIR)/%.o: $(SRC_DIR)/%.c
 This trick becomes even more powerful with substitution pattern. For example, if you want to get list of objective files from source files, you may write this code:
 
 ```Makefile
-OBJS_FILES = ${C_FILES: $(SRC_DIR)/%.c=$(OBJ_DIR)/%.o} 
+OBJS_FILES = ${C_FILES:$(SRC_DIR)/%.c=$(OBJ_DIR)/%.o} 
 ```
 
 ---
