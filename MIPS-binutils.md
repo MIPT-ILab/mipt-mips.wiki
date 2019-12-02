@@ -71,6 +71,6 @@ export PATH=$PATH;/opt/cross/bin
 
 - Generate an object file: ```mips-linux-gnu-as <test name>.s -o <test name>.o```
 - Convert the object file into the binary file: ```mips-linux-gnu-ld <test name>.o -o <test name>.out```
-- (optionally) Look the content of .out using (pay attention only to .text section): ```mips-linux-gnu-objdump -D <test name>.out```
+- (optional) Look the content of .out using (pay attention only to .text section): ```mips-linux-gnu-objdump -D <test name>.out```
 
 Look for more information here: <https://github.com/MIPT-ILab/mips-traces>
