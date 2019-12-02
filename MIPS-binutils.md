@@ -69,8 +69,17 @@ export PATH=$PATH;/opt/cross/bin
 |Note: Specify ```__start:``` before the first instruction of your program. This is required by mipt-mips to find a starting point of execution.|
 |:-----|
 
-- Generate an object file: ```mips-linux-gnu-as <test name>.s -o <test name>.o```
-- Convert the object file into the binary file: ```mips-linux-gnu-ld <test name>.o -o <test name>.out```
-- (optional) Look the content of .out using (pay attention only to .text section): ```mips-linux-gnu-objdump -D <test name>.out```
+- Generate an object file:
+```bash
+mips-linux-gnu-as <test name>.s -o <test name>.o
+```
+- Convert the object file into the binary file:
+```bash
+mips-linux-gnu-ld <test name>.o -o <test name>.out
+```
+- (optional) Look the content of .out using (pay attention only to .text section):
+```bash
+mips-linux-gnu-objdump -D <test name>.out
+```
 
 Look for more information here: <https://github.com/MIPT-ILab/mips-traces>
