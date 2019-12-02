@@ -1,4 +1,4 @@
-#### Pipeline modeling ####
+## Pipeline modeling ###
 
 In functional simulator all actions are incapsulated in to 5 stages:
 
@@ -9,9 +9,11 @@ In functional simulator all actions are incapsulated in to 5 stages:
   * Writeback, PC update, information dump
 
 In performance simulation each stage is encapsulated to modules connected with [ports](Communication-between-modules-through-ports).
-For simpilicty, all ports and modules are stored in one `class PerfMIPS`.
 
-#### Ports ####
+Modules and ports can be visualized with [the dedicated tool](https://github.com/MIPT-ILab/mipt-mips/tree/master/visualizer)
+
+
+## Ports ##
 
 We use ports for two purposes:
 
@@ -20,7 +22,7 @@ We use ports for two purposes:
 
 Currently we don't use complicated port topology, so use constants `PORT_BW`, `PORT_FANOUT` and `PORT_LATENCY` everywhere. They are defined as `1`.
 
-##### Data port #####
+### Data port ###
 
 Data ports have following syntax:
 
@@ -48,7 +50,7 @@ and are initialized in a following way:
 
 Each pair of data ports transmits `FuncInstr` object. The only exception is fetch->decode port which transmits raw `uint32`.
 
-##### Stall ports #####
+### Stall ports ###
 
 Stall port is used to stop previous stages if this stage can not be passed by current instructions and has to be re-started.
 These ports transmit only one 1 bit of data presented in `bool` type.
@@ -60,9 +62,9 @@ These ports transmit only one 1 bit of data presented in `bool` type.
     rp_decode_2_fetch_stall = make_read_port<bool>("DECODE_2_FETCH_STALL", /**/);
 ```
 
-#### Modules ####
+## Modules ##
 
-##### Module names #####
+### Module names ###
 
 We have following modules:
 
@@ -72,7 +74,7 @@ We have following modules:
   * `memory`
   * `writeback`
 
-##### Module objects #####
+### Module objects ###
 
 Each module consists of following objects:
 
@@ -87,7 +89,7 @@ Each module consists of following objects:
 
 > `**` Is not needed on `writeback` module.
 
-##### Module behavior sceleton #####
+### Module behavior sceleton ###
 
 ```cpp
     void clock_module( int cycle) {
@@ -127,11 +129,11 @@ Each module consists of following objects:
 | Note: Decode stage behavior is slightly different from other modules, pay attention to code options |
 |:---------------------------------------------------------------------------------------------------:|
 
-#### Stall generation ####
+### Stall generation ###
 
 For now we assume that every instruction is executed in 1 cycle, so the only possible stalls are caused by **data dependency** and **control dependency**.
 
-#### Data dependency tracker ####
+### Data dependency tracker ###
 
 Our goal is to stop instruction if its sources are not ready.
 It can be checked by following extension of RF: each register is extended by 1 validity bit.
@@ -173,9 +175,9 @@ But, this bit have to be checked not on decode, but on fetch stage.
 
 ---
 
-### User interfaces ###
+## User interfaces ##
 
-#### Master output ####
+### Master output ###
 
 At each stage, the instruction disassembly (if exists) and its result (if exists) should be printed to the `std::cout` in the way similar to functional simulator, but preceeded by the stage name and current clock number separated "\t" sign:
 
@@ -192,7 +194,7 @@ One of simpliest ways is per-stage output: simulator shows instruction being pro
 IPC is printed in the end of simulation.
 
 
-#### Method `PerfMIPS::run` ####
+### Method `PerfMIPS::run` ###
 
 As in [functional simulator](Functional-simulator), `run` has 2 parameters
 
