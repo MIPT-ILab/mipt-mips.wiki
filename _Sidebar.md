@@ -7,6 +7,7 @@
     * [Git Submodules](Git-Submodules)
     * [C compilers](C-compilers)
     * [MIPS binutils](MIPS-binutils)
+    * [RISC-V binutils](RISC-V-binutils)
     * [Required libraries](Required-libraries)
   * MIPS
     * [Instruction set](MIPS-Instruction-Set)
