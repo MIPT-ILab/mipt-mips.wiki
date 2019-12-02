@@ -42,7 +42,7 @@
 
 ### Prerequisites
 * [C compilers](C-compilers): how to install newer version of C++ compilers (G++, Clang++ etc.)
-* [MIPS-binutils](MIPS-binutils) installation guide: how to install MIPS binutils to your own Linux machine.
+* [MIPS binutils](MIPS-binutils) and [RISC-V binutils](RISC-V binutils) installation guide: how to install specific GNU Binutils to your own Linux machine.
 * [Required libraries](Required-Libraries) installation guide.
 
 ### Testing and debugging
