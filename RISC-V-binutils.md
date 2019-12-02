@@ -37,4 +37,15 @@ export PATH=$PATH;/opt/cross/bin
 ```
 
 ----
-Note that in addition to assembler this RISC-V GNU toolchain also includes __C and C++ cross-compiler__, so you can build C/C++ code for RISC-V on regular x86 machines.
+## Create a RISC-V binary with binutils
+
+- Create a file with assembler code and save it as ```<test name>.s```
+
+|Note: Specify ```__start:``` before the first instruction of your program. This is required by mipt-mips to find a starting point of execution.|
+|:-----|
+
+- Generate an object file: ```mips-linux-gnu-as <test name>.s -o <test name>.o```
+- Convert the object file into the binary file: ```mips-linux-gnu-ld <test name>.o -o <test name>.out```
+- (optionally) Look the content of .out using (pay attention only to .text section): ```mips-linux-gnu-objdump -D <test name>.out```
+
+Note that in addition to assembler this RISC-V GNU toolchain also includes __C and C++ cross-compiler__, so you can also build C/C++ code into a RISC-V binary on regular x86 machines.
