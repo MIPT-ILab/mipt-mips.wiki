@@ -24,6 +24,23 @@ void process_instruction(Instr& instr); // avoid
 process_instruction(fetched_instr); // is fetched_instr mutated?
 ```
 
+## Default arguments
+
+Default arguments are not allowed. Use explicit overload and/or different function names:
+
+```c++
+    // Avoid
+    auto process_value(int value = 0);
+
+    // Prefer
+    auto process_value(int value);
+    auto process_value();
+
+    // Even better
+    auto process_value(int value);
+    auto process_zero();
+```
+
 ## Integer types
 
 We do not use predefined C++ types as they have badly defined sizes. Instead, we use `<infra/types.h>` types:
