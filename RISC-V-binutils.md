@@ -2,39 +2,59 @@
 
 RISC-V binutils must be build manually, so first you'll need to get sources.
 
-The source files are stored in GitHub repository in the [riscv](https://github.com/riscv) project. Use git to get a local clone of the repository: 
-```bash
-git clone --recursive https://github.com/riscv/riscv-gnu-toolchain.git
+The source files are stored in GitHub repository in the [RISC-V's](https://github.com/riscv) [riscv-gnu-toolchain](https://github.com/riscv/riscv-gnu-toolchain) project. Use git to get a local clone of the repository (`--recursive` option is required to get all submodules):
+
+```shell
+git clone --recursive https://github.com/riscv/riscv-gnu-toolchain
 ```
+
+In case if submodules were not initialized automatically (their folders contain only `.git` file), set them manually from the project root:
+
+```shell
+cd riscv-gnu-toolchain
+git submodule foreach 'git reset --hard'
+```
+
+You can face problem with cloning "qemu" submodule. It is not required for the most of our usage cases, thus this can be ignored.
+
+
 
 ----
 ## How to build binutils
 
 This cheat-sheet is based on GitHub [README](https://github.com/riscv/riscv-gnu-toolchain/blob/master/README.md). See it if you have any problem or need more information.
 
-```bash
-# Install prerequisites 
-sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev
+```shell
+# Install prerequisites
+sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev libgmp-dev gawk build-essential \
+    bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev
 
-# Create a folder where the binutils will be installed (can be any)
-mkdir /opt/cross
+# For convenience, you can proceed the build from project root
+cd riscv-gnu-toolchain
 
-# Create a folder for a build process (can be any):
-cd /tmp
-mkdir build-binutils && cd build-binutils
+# Create a directory where the binutils will be installed (can be any)
+mkdir bin
 
-# Configure build (configures for RV64GC by default):
-/path/to/binutils/configure --prefix=/opt/cross
+# Create a directory for a build process (can be any), enter it
+mkdir build && cd build
 
-# Make sources (can dump a lot of info):  
+# Configure build (configures for RV64GC by default) using script from the project root.
+# Set absolute path of destination binutils directory ("bin") for "prefix" flag
+../configure --prefix=/riscv-gnu-toolchain/bin
+
+# Make sources (can dump a lot of info). Paralleling can be archieved by specifying "-j NUMBER_OF_WORKERS" flag.
+# Note: environment variables $CXX ($CC) should point to compiler supporting at least C++11 by default.
 make
-  
-# Install (can dump a lot of info, usually requires sudo):  
+
+# Install (can dump a lot of info, usually requires sudo)
 sudo make install
 
-# Update PATH variable to have binaries available:
-export PATH=$PATH;/opt/cross/bin
+# Update $PATH variable to have binaries available
+export PATH=$PATH:/riscv-gnu-toolchain/bin/bin
+setenv PATH $PATH:/riscv-gnu-toolchain/bin/bin
 ```
+
+
 
 ----
 ## Create a RISC-V binary with binutils
