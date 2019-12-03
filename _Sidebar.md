@@ -13,7 +13,6 @@
     * [Instruction set](MIPS-Instruction-Set)
     * [Registers](MIPS-registers)
     * [Pseudo-instructions](MIPS-pseudo-instructions)
-    * [MARS syscalls](MARS-syscalls)
   * C++
     * [C++ guidelines](Cpp-guidelines)
     * [Iterators overview](Iterators-overview)
@@ -37,6 +36,7 @@
      * [MIPS Disassembler](MIPS-disassembler)
      * [Functional simulator](Functional-simulator)
      * [Supported MIPS instructions](Supported-MIPS-instructions)
+     * [MARS syscalls](MARS-syscalls)
   * Performance simulator internals
      * [Ports](Communication-between-modules-through-ports)
      * [Performance simulator](Performance-simulator)
