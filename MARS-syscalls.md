@@ -1,6 +1,22 @@
 To make simulation interactive, we use system calls in the way [MARS and SPIM simulators do](https://courses.missouristate.edu/KenVollmar/mars/Help/SyscallHelp.html).
 
-| rvice | Code in $v0 | Arguments | Result |
+MARS kernel is enabled by `--mars` option. Currently only little-endian MIPS is supported.
+
+To make syscall in MIPS, use following instruction sequence:
+```asm
+   <load arguments>
+   li $v0, <code>
+   syscall
+```
+
+To make syscall in RISC-V, use following instruction sequence:
+```asm
+
+```
+
+### Table of system calls
+
+| Type | Code in $v0 | Arguments | Result |
 |:------|:-----------:|:----------|:-------|
 | print integer | 1 | $a0 = integer to print |  |
 | print float | 2 | $f12 = float to print |  |
@@ -19,4 +35,3 @@ To make simulation interactive, we use system calls in the way [MARS and SPIM si
 | write to file | 15 | $a0 = file descriptor<br/>$a1 = address of output buffer<br/>$a2 = number of characters to write | $v0 contains number of characters written (negative if error). |
 | close file | 16 | $a0 = file descriptor |  |
 | exit2 (terminate with value) | 17 | $a0 = termination result | |
-
