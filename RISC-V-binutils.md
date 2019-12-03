@@ -59,22 +59,33 @@ setenv PATH $PATH:/riscv-gnu-toolchain/bin/bin
 ----
 ## Create a RISC-V binary with binutils
 
-- Create a file with assembler code and save it as ```<test name>.s```
+- Create a file with assembler code and save it as `<test_name>.s`.<br/>
+The simplest example of the program (a single NOP):
 
-|Note: Specify ```__start:``` before the first instruction of your program. This is required by mipt-mips to find a starting point of execution.|
-|:-----|
+```asm
+.section .text
+.globl _start
+_start:
+    addi x0, x0, 0
+```
+
+For further steps, you can look into [RISC-V Assembly Programmer's Manual](https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md).
 
 - Generate an object file:
-```bash
-riscv64-unknown-elf-as <test name>.s -o <test name>.o
+
+```shell
+riscv64-unknown-elf-as <test_name>.s -o <test_name>.o
 ```
 - Convert the object file into the binary file:
-```bash
-riscv64-unknown-elf-ld <test name>.o -o <test name>.out
+
+```shell
+riscv64-unknown-elf-ld <test_name>.o -o <test_name>.out
 ```
-- (optional) Look the content of .out using (pay attention only to .text section):
-```bash
-riscv64-unknown-elf-objdump -D <test name>.out
+
+- (Optional) Look the content of `<test_name>.out` using (pay attention only to `.text` section):
+
+```shell
+riscv64-unknown-elf-objdump -D <test_name>.out
 ```
 
 Note that in addition to assembler this RISC-V GNU toolchain also includes __C and C++ cross-compiler__, so you can also build C/C++ code into a RISC-V binary on regular x86 machines.
