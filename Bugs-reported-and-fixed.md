@@ -1,6 +1,8 @@
 MIPT-MIPS is an educational project, so we always want to teach most modern technologies and tools. However, they often contain bugs or some features are not implemented. That's why we report them in our nearest convenience.
 
-## LLVM bugs reported
+## Compiler and tools bugs reported
+
+### LLVM
 
 * Clang++ bugs:
   * ~~**[PR clang++/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
@@ -24,7 +26,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR 44065](https://bugs.llvm.org/show_bug.cgi?id=44065)** — cplusplus.NewDeleteLeaks should not report on system headers
   * **[PR 44229](https://bugs.llvm.org/show_bug.cgi?id=44229)** — bugprone-branch-clone false positive with template functions and constexpr 
 
-## Visual Studio bugs
+### Visual Studio
 
   * **[`Bug 225040`](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
   * ~~**[`Bug 451137`](https://developercommunity.visualstudio.com/content/problem/451137/internal-compiler-errow-while-referencing-template.html)**~~ — internal compiler error while referencing template variable
@@ -32,7 +34,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * ~~**[`Bug 457098`](https://developercommunity.visualstudio.com/content/problem/457098/extern-template-instantiation-does-not-work-for-vi.html)**~~ — extern template instantiation does not work for virtual functions
   * ~~**[`Bug 833637`](https://developercommunity.visualstudio.com/content/problem/833637/wrong-compilation-for-ones-right-shift.html)**~~ — ones-propagating right shift is optimized incorrectly. Firstly observed by [Maxim Davydov](https://github.com/M-ximus) in ~~[MIPT-MIPS/#1143](https://github.com/MIPT-ILab/mipt-mips/pull/1143)~~
 
-## Other compiler bugs reported
+### Other
 
 * We used to build GNU Binutils with more pedantic Clang compiler as a part of continuous integration flow. During the procedure while resolving ~~[MIPT-MIPS/#147](https://github.com/MIPT-ILab/mipt-mips/issues/147)~~, a bug in GNU Binutils was found by [Kirill Nedostoev](https://github.com/inedostoev). Methodology was extracted to **[a separate repository](https://github.com/pavelkryukov/gnu-binutils-clang)** to find more bugs in Binutils and Clang.
 *  ~~**[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)**~~ — missing 'noexcept' specifier for `string_view` literals
