@@ -7,31 +7,32 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Bugs in initialization of `std::string_view` as a constant expression reported during implementation of Clang-Tidy checks:
   * ~~**[PR libstdc++/82685](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=82685)**~~ ­— missing 'noexcept' specifier for `string_view` literals
   * ~~**[PR libc++/35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
-  * ~~**[PR clang-tidy/35457](https://bugs.llvm.org/show_bug.cgi?id=35457)**~~ — „possible exception“ in constant expression
 * C++17 bugs in LLVM
   * ~~**[PR clang/36283](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
   * **[PR clang/36284](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
  for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging ~~[MIPT-MIPS/#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)~~
-* Clang-Tidy 8 pre-release bugs
-  * ~~**[PR 40604](https://bugs.llvm.org/show_bug.cgi?id=40604)**~~ — `int main(int argc, const char* argv[])` cannot have `std::array` as an argument
-  * **[PR 40633](https://bugs.llvm.org/show_bug.cgi?id=40633)** — `std::string` is not a magic number
-  * **[PR 40640](https://bugs.llvm.org/show_bug.cgi?id=40640)** — template instantiations should not expose enums as 'magic numbers'
 * Visual Studio bugs:
   * **[`Bug 225040`](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
   * ~~**[`Bug 451137`](https://developercommunity.visualstudio.com/content/problem/451137/internal-compiler-errow-while-referencing-template.html)**~~ — internal compiler error while referencing template variable
   * ~~**[`Bug 457095`](https://developercommunity.visualstudio.com/content/problem/457095/cannot-bind-temporary-int-object-to-an-rvalue-refe.html)**~~ — cannot bind temporary int object to an rvalue reference
   * ~~**[`Bug 457098`](https://developercommunity.visualstudio.com/content/problem/457098/extern-template-instantiation-does-not-work-for-vi.html)**~~ — extern template instantiation does not work for virtual functions
   * ~~**[`Bug 833637`](https://developercommunity.visualstudio.com/content/problem/833637/wrong-compilation-for-ones-right-shift.html)**~~ — ones-propagating right shift is optimized incorrectly. Firstly observed by [Maxim Davydov](https://github.com/M-ximus) in ~~[MIPT-MIPS/#1143](https://github.com/MIPT-ILab/mipt-mips/pull/1143)~~
-* Clang-Tidy UX enhancements:
-  * ~~**[PR 36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
-  * **[PR 36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
-  * ~~**[PR 39770](https://bugs.llvm.org/show_bug.cgi?id=39770)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
-  * **[PR 40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
-  * **[PR 40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
-  * **[PR 40601](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements
-  * **[PR 43109](https://bugs.llvm.org/show_bug.cgi?id=43109)** — do not warn about ODR violation for constexpr template variable
-  * **[PR 44031](https://bugs.llvm.org/show_bug.cgi?id=44031)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
-  * **[PR 44065](https://bugs.llvm.org/show_bug.cgi?id=44065)** — cplusplus.NewDeleteLeaks should not report on system headers
+* Clang-Tidy false positives and UX enhancements:
+  * ~~**[PR clang-tidy/35457](https://bugs.llvm.org/show_bug.cgi?id=35457)**~~ — „possible exception“ in constant expression
+  * ~~**[PR clang-tidy/36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
+  * **[PR clang-tidy/36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
+  * ~~**[PR clang-tidy/39770](https://bugs.llvm.org/show_bug.cgi?id=39770)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
+  * **[PR clang-tidy/40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
+  * **[PR clang-tidy/40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
+  * **[PR clang-tidy/40601](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements.
+  * ~~**[PR clang-tidy/40604](https://bugs.llvm.org/show_bug.cgi?id=40604)**~~ — `int main(int argc, const char* argv[])` cannot have `std::array` as an argument.
+  * **[PR clang-tidy/40633](https://bugs.llvm.org/show_bug.cgi?id=40633)** — `std::string` is not a magic number.
+  * **[PR clang-tidy/40640](https://bugs.llvm.org/show_bug.cgi?id=40640)** — template instantiations should not expose enums as 'magic numbers'.
+  * **[PR clang-tidy/43109](https://bugs.llvm.org/show_bug.cgi?id=43109)** — do not warn about ODR violation for constexpr template variable.
+  * **[PR clang-tidy/44031](https://bugs.llvm.org/show_bug.cgi?id=44031)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
+  * **[PR clang-tidy/44065](https://bugs.llvm.org/show_bug.cgi?id=44065)** — cplusplus.NewDeleteLeaks should not report on system headers
+  * **[PR clang-tidy/44229](https://bugs.llvm.org/show_bug.cgi?id=44229)** — bugprone-branch-clone false positive with template functions and constexpr 
+
 
 ## External pull requests
 
