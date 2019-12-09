@@ -67,4 +67,5 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * https://github.com/n64dev/cen64/pull/108
   * https://github.com/n64dev/cen64/pull/109
   * https://github.com/n64dev/cen64/pull/110
+  * https://github.com/n64dev/cen64/pull/137
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](https://www.mr511.de/) who created the library. Unfortunately, Michael had not responded yet, so changes were published to **[WolfgangSt/libelf#1](https://github.com/WolfgangSt/libelf/pull/1)**.
