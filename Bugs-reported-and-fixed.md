@@ -13,13 +13,13 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 * Clang-Tidy false positives and UX enhancements:
   * ~~**[PR 35457](https://bugs.llvm.org/show_bug.cgi?id=35457)**~~ — „possible exception“ in constant expression
   * ~~**[PR 36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
-  * **[PR 36961](https://bugs.llvm.org/show_bug.cgi?id=36961)** — do not blame `1u << 2` for containing a signed integer literal.
+  * ~~**[PR 36961](https://bugs.llvm.org/show_bug.cgi?id=36961)**~~ — do not blame `1u << 2` for containing a signed integer literal.
   * ~~**[PR 39770](https://bugs.llvm.org/show_bug.cgi?id=39770)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
   * **[PR 40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
   * **[PR 40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
   * **[PR 40601](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements.
   * ~~**[PR 40604](https://bugs.llvm.org/show_bug.cgi?id=40604)**~~ — `int main(int argc, const char* argv[])` cannot have `std::array` as an argument.
-  * **[PR 40633](https://bugs.llvm.org/show_bug.cgi?id=40633)** — `std::string` is not a magic number.
+  * ~~**[PR 40633](https://bugs.llvm.org/show_bug.cgi?id=40633)**~~ — `std::string` is not a magic number.
   * **[PR 40640](https://bugs.llvm.org/show_bug.cgi?id=40640)** — template instantiations should not expose enums as 'magic numbers'.
   * **[PR 43109](https://bugs.llvm.org/show_bug.cgi?id=43109)** — do not warn about ODR violation for constexpr template variable.
   * **[PR 44031](https://bugs.llvm.org/show_bug.cgi?id=44031)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
