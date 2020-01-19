@@ -8,7 +8,13 @@ Firstly, you have to get GDB 8.3 sources and build MIPS GDB:
 wget http://ftp.gnu.org/gnu/gdb/gdb-8.3.tar.gz
 tar -xzf gdb-8.3.tar.gz
 cd gdb-8.3
-./configure --target=mipsel-unknown-linux
+```
+
+Create a build directory somewhere:
+```
+mkdir build
+cd buid
+/path/to/gdb-8.3/configure --target=mipsel-unknown-linux
 make
 ```
 
@@ -20,13 +26,13 @@ First build may take a long time, because external libraries are being built. Ad
 ```sh
 mkdir mipt-mips/cmake-build
 cd mipt-mips/cmake-build
-cmake ../simulator -DGDB_SRC_PATH=/path/to/gdb/sources
+cmake ../simulator -DGDB_SOURCE_PATH=/path/to/gdb/sources -DGDB_BUILD_PATH=/path/to/gdb/build/directory
 make
 ```
 After that, you may link GDB with MIPT-MIPS and get `gdb` executable in `gdb/` directory
 
 ```
-cd /path/to/gdb/sources/gdb
+cd /path/to/gdb/build/directory/gdb
 make gdb
 ```
 
