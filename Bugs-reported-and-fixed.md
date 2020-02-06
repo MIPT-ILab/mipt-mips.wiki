@@ -34,7 +34,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
  * ~~**[`Bug 457095`](https://developercommunity.visualstudio.com/content/problem/457095/cannot-bind-temporary-int-object-to-an-rvalue-refe.html)**~~ — cannot bind temporary int object to an rvalue reference
  * ~~**[`Bug 457098`](https://developercommunity.visualstudio.com/content/problem/457098/extern-template-instantiation-does-not-work-for-vi.html)**~~ — extern template instantiation does not work for virtual functions
  * ~~**[`Bug 833637`](https://developercommunity.visualstudio.com/content/problem/833637/wrong-compilation-for-ones-right-shift.html)**~~ — ones-propagating right shift is optimized incorrectly. Firstly observed by [Maxim Davydov](https://github.com/M-ximus) in ~~[MIPT-MIPS/#1143](https://github.com/MIPT-ILab/mipt-mips/pull/1143)~~
- * **[`Bug 846216`](https://developercommunity.visualstudio.com/content/problem/846216/false-positive-c4297-for-constructor.html)** — false positive warning C4297 for constructor
+ * ~~**[`Bug 846216`](https://developercommunity.visualstudio.com/content/problem/846216/false-positive-c4297-for-constructor.html)** — false positive warning C4297 for constructor~~ _not a bug_
 
 ### Other
 
