@@ -89,3 +89,39 @@ riscv64-unknown-elf-objdump -D <test_name>.out
 ```
 
 Note that in addition to assembler this RISC-V GNU toolchain also includes __C and C++ cross-compiler__, so you can also build C/C++ code into a RISC-V binary on regular x86 machines.
+
+
+
+----
+## Example of program
+
+```asm
+.section .rodata # Read-only data
+##############################################################################
+# This section includes read-only memory data. Big constants could be added
+# here. Below is a Word (32b) with "0xdeadbeef" value, addressed as
+# "example_data":
+##############################################################################
+example_data:
+    .word 0xDEADBEEF
+
+
+.section .text # Instructions
+.globl _start
+
+##############################################################################
+# Parameters (something like C/C++ "#define") but for small immediate values
+# only:
+##############################################################################
+.equ PARAMETER, 2
+
+_start:
+##############################################################################
+# Main code section.
+##############################################################################
+    lw t0, example_data # t0 = mem[example_data]  (t0 = 0xdeadbeef)
+    addi t1, zero, PARAMETER # t1 = zero + PARAMETER  (t1 = 0 + 2 = 2)
+loop:
+    addi t1, t1, t0
+    j loop
+```
