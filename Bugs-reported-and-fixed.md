@@ -26,7 +26,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * **[PR 44065](https://bugs.llvm.org/show_bug.cgi?id=44065)** — cplusplus.NewDeleteLeaks should not report on system headers
   * ~~**[PR 44229](https://bugs.llvm.org/show_bug.cgi?id=44229)**~~ — bugprone-branch-clone false positive with template functions and constexpr
   * ~~**[PR 44816](https://bugs.llvm.org/show_bug.cgi?id=44816)**~~ — bugprone-infinite-loop false positive with CATCH2
-  * **[PR 44977](https://bugs.llvm.org/show_bug.cgi?id=44977}** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
+  * **[PR 44977](https://bugs.llvm.org/show_bug.cgi?id=44977)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
 
 ### Visual Studio
 
