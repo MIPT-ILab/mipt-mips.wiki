@@ -5,29 +5,29 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 ### LLVM
 
 * Clang++ bugs:
-  * ~~**[PR 36283](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
-  * **[PR 36284](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
+  * ~~**[`PR 36283`](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
+  * **[`PR 36284`](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
  for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging ~~[MIPT-MIPS/#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)~~
 * libc++ bugs:
-  * ~~**[PR 35054](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
+  * ~~**[`PR 35054`](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
 * Clang-Tidy false positives and UX enhancements:
-  * ~~**[PR 35457](https://bugs.llvm.org/show_bug.cgi?id=35457)**~~ — „possible exception“ in constant expression
-  * ~~**[PR 36963](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
-  * ~~**[PR 36961](https://bugs.llvm.org/show_bug.cgi?id=36961)**~~ — do not blame `1u << 2` for containing a signed integer literal.
-  * ~~**[PR 39770](https://bugs.llvm.org/show_bug.cgi?id=39770)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
-  * **[PR 40599](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
-  * **[PR 40600](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
-  * **[PR 40601](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements.
-  * ~~**[PR 40604](https://bugs.llvm.org/show_bug.cgi?id=40604)**~~ — `int main()` cannot have `std::array` as an argument.
-  * ~~**[PR 40633](https://bugs.llvm.org/show_bug.cgi?id=40633)**~~ — `std::string` is not a magic number.
-  * ~~**[PR 40640](https://bugs.llvm.org/show_bug.cgi?id=40640)**~~ — template instantiations should not expose enums as 'magic numbers'.
-  * **[PR 43109](https://bugs.llvm.org/show_bug.cgi?id=43109)** — do not warn about ODR violation for constexpr template variable.
-  * **[PR 44031](https://bugs.llvm.org/show_bug.cgi?id=44031)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
-  * **[PR 44065](https://bugs.llvm.org/show_bug.cgi?id=44065)** — cplusplus.NewDeleteLeaks should not report on system headers
-  * ~~**[PR 44229](https://bugs.llvm.org/show_bug.cgi?id=44229)**~~ — bugprone-branch-clone false positive with template functions and constexpr
-  * ~~**[PR 44816](https://bugs.llvm.org/show_bug.cgi?id=44816)**~~ — bugprone-infinite-loop false positive with CATCH2
-  * **[PR 44977](https://bugs.llvm.org/show_bug.cgi?id=44977)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
-  * **[PR 45046](https://bugs.llvm.org/show_bug.cgi?id=45046)** — hicpp-signed-bitwise false positive with byte swapping code
+  * ~~**[`PR 35457`](https://bugs.llvm.org/show_bug.cgi?id=35457)**~~ — „possible exception“ in constant expression
+  * ~~**[`PR 36963`](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
+  * ~~**[`PR 36961`](https://bugs.llvm.org/show_bug.cgi?id=36961)**~~ — do not blame `1u << 2` for containing a signed integer literal.
+  * ~~**[`PR 39770`](https://bugs.llvm.org/show_bug.cgi?id=39770)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
+  * **[`PR 40599`](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
+  * **[`PR 40600`](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
+  * **[`PR 40601`](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements.
+  * ~~**[`PR 40604`](https://bugs.llvm.org/show_bug.cgi?id=40604)**~~ — `int main()` cannot have `std::array` as an argument.
+  * ~~**[`PR 40633`](https://bugs.llvm.org/show_bug.cgi?id=40633)**~~ — `std::string` is not a magic number.
+  * ~~**[`PR 40640`](https://bugs.llvm.org/show_bug.cgi?id=40640)**~~ — template instantiations should not expose enums as 'magic numbers'.
+  * **[`PR 43109`](https://bugs.llvm.org/show_bug.cgi?id=43109)** — do not warn about ODR violation for constexpr template variable.
+  * **[`PR 44031`](https://bugs.llvm.org/show_bug.cgi?id=44031)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
+  * **[`PR 44065`](https://bugs.llvm.org/show_bug.cgi?id=44065)** — cplusplus.NewDeleteLeaks should not report on system headers
+  * ~~**[`PR 44229`](https://bugs.llvm.org/show_bug.cgi?id=44229)**~~ — bugprone-branch-clone false positive with template functions and constexpr
+  * ~~**[`PR 44816`](https://bugs.llvm.org/show_bug.cgi?id=44816)**~~ — bugprone-infinite-loop false positive with CATCH2
+  * **[`PR 44977`](https://bugs.llvm.org/show_bug.cgi?id=44977)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
+  * **[`PR 45046`](https://bugs.llvm.org/show_bug.cgi?id=45046)** — hicpp-signed-bitwise false positive with byte swapping code
 
 ### Visual Studio
 
