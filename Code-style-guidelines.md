@@ -95,7 +95,9 @@ if ( condition)
 }
 ```
 
-## Order of `#include`'s
+## `#include`'s
+
+### Order
 
 We stick to [LLVM guidelines](https://llvm.org/docs/CodingStandards.html#include-style):
 
@@ -106,6 +108,18 @@ We stick to [LLVM guidelines](https://llvm.org/docs/CodingStandards.html#include
 > * System #includes
 >
 > and each category should be sorted lexicographically by the full path. 
+
+### Relative
+
+We do not use relative includes containing ".." idiom due to code coverage issues.
+
+```c++
+// bad
+#include "../../rf.h"
+
+// good
+#include <func_sim/rf/rf.h>
+```
 
 ## Ternary operator
 
