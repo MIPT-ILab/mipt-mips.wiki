@@ -122,6 +122,6 @@ _start:
     lw t0, example_data # t0 = mem[example_data]  (t0 = 0xdeadbeef)
     addi t1, zero, PARAMETER # t1 = zero + PARAMETER  (t1 = 0 + 2 = 2)
 loop:
-    addi t1, t1, t0
+    add t1, t1, t0
     j loop
 ```
