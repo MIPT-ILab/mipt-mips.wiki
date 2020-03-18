@@ -1,1 +1,1 @@
-MIPT-MIPS / MIPT-V — Cycle-accurate pre-silicon simulation.
+MIPT-V / MIPT-MIPS — Cycle-accurate pre-silicon simulation.
