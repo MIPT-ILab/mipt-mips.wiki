@@ -29,15 +29,15 @@ public:
      * Return true and way if the byte with the given address is stored in the cache,
      * otherwise, return false.
      *
-     * Note that his method updates the LRU information.
+     * Note that this method updates the LRU information.
      */
     std::pair<bool, uint32> read( Addr addr);
 
     /**
-     * Return true if the byte with the given address is stored in the cache,
+     * Return true and way if the byte with the given address is stored in the cache,
      * otherwise, return false.
      *
-     * Note that his method updates the LRU information.
+     * Note that this method does not update the LRU information.
      */
     std::pair<bool, uint32> read_no_lru( Addr addr) const;
     
