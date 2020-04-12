@@ -28,7 +28,7 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
   * ~~**[`PR 44816`](https://bugs.llvm.org/show_bug.cgi?id=44816)**~~ — bugprone-infinite-loop false positive with CATCH2
   * **[`PR 44977`](https://bugs.llvm.org/show_bug.cgi?id=44977)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
   * **[`PR 45046`](https://bugs.llvm.org/show_bug.cgi?id=45046)** — hicpp-signed-bitwise false positive with byte swapping code
-
+  * **[`PR 45507`](https://bugs.llvm.org/show_bug.cgi?id=45507)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
 ### Visual Studio
 
  * **[`Bug 225040`](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
