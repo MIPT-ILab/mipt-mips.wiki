@@ -5,11 +5,13 @@ MIPT-MIPS is an educational project, so we always want to teach most modern tech
 ### LLVM
 
 * Clang++ bugs:
-  * ~~**[`PR 36283`](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
   * **[`PR 36284`](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
  for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging ~~[MIPT-MIPS/#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)~~
 * libc++ bugs:
   * ~~**[`PR 35054`](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
+* Static Analyzer false positives and UX enhancements:
+  * ~~**[`PR 36283`](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding, found by [Pavel Kryukov](https://github.com/pavelkryukov) during refactoring activity.
+  * **[`PR 45514`](https://bugs.llvm.org/show_bug.cgi?id=45514)** —  NewDeleteLeaks reports false positive with shared_ptr
 * Clang-Tidy false positives and UX enhancements:
   * ~~**[`PR 35457`](https://bugs.llvm.org/show_bug.cgi?id=35457)**~~ — „possible exception“ in constant expression
   * ~~**[`PR 36963`](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
