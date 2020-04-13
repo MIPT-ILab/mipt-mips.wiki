@@ -53,6 +53,7 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * **[riscv/riscv-opcodes#23](https://github.com/riscv/riscv-opcodes/pull/23)**
   * **[riscv/riscv-opcodes#26](https://github.com/riscv/riscv-opcodes/pull/26)** by [Rustem Yunusov](https://github.com/BEANefiT)
   * **[riscv/riscv-tests#183](https://github.com/riscv/riscv-tests/pull/183)**
+  * **[riscv/riscv-opcodes#41](https://github.com/riscv/riscv-opcodes/pull/41)**
 * Enhancements to Boost C++ libraries:
   * **[boostorg/multiprecision#130](https://github.com/boostorg/multiprecision/pull/130)**
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
@@ -75,4 +76,8 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * https://github.com/n64dev/cen64/pull/109
   * https://github.com/n64dev/cen64/pull/110
   * https://github.com/n64dev/cen64/pull/137
+  * https://github.com/n64dev/cen64/pull/141
+  * https://github.com/n64dev/cen64/pull/142
+  * https://github.com/n64dev/cen64/pull/143
+  * https://github.com/n64dev/cen64/pull/144
 * Fix for MS Visual Studio build of LibELF was reported to [Michael "Tired" Riepe](https://www.mr511.de/) who created the library. Unfortunately, Michael had not responded yet, so changes were published to **[WolfgangSt/libelf#1](https://github.com/WolfgangSt/libelf/pull/1)**.
