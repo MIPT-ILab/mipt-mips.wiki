@@ -33,6 +33,7 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * **[`PR 44977`](https://bugs.llvm.org/show_bug.cgi?id=44977)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
   * **[`PR 45046`](https://bugs.llvm.org/show_bug.cgi?id=45046)** — hicpp-signed-bitwise false positive with byte swapping code
   * **[`PR 45507`](https://bugs.llvm.org/show_bug.cgi?id=45507)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
+  * **[`PR 46235`](https://bugs.llvm.org/show_bug.cgi?id=46235)** — hicpp-use-nullptr does not make sense with spaceship operator
 ### Visual Studio
 
  * **[`Bug 225040`](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
