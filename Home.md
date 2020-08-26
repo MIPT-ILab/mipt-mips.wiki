@@ -1,7 +1,8 @@
 ----
 
 ## Lectures
-* [2019/2020](https://mipt-ilab.github.io/mipt-mips/) on the web site 
+* [2020/2021](https://mipt-ilab.github.io/mipt-mips/) on the web site 
+* [2019/2020](Lectures-on-Computer-Architecture-in-2019)
 * [2018/2019](Lectures-on-Computer-Architecture-in-2018) + [YouTube](https://www.youtube.com/playlist?list=PLhJz09Rm90Dowrv0kKhryUSSXUsI1N7Kq)
 * [Assignments of 2012-2016](Assignments-2015)
 ---
