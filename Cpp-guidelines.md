@@ -1,3 +1,14 @@
+## Type casting
+
+* For extending integer casts (e.g. from uint32 to uint64) we use `T{}` syntax: `auto x = uint64{y};`
+* For narrowing integer casts (e.g. from uint64 to uint32) we use 'narrow_cast` macro: `x = narrow_cast<uint32>( y);`
+* Cast between signed/unsigned values is considered narrowing
+* To cast between different representations of `const char* argv const*`, we use `argv_cast` overloads
+* For casting pointers from/to `std::byte*` pointer, we use `byte_cast`
+* `static_cast` should be used for enum/int conversions and avoided in other cases
+* `reinterpret_cast` and `const_cast` must not be used, except implementing other casts
+* `dynamic_cast` is allowed once it has no significant performance impact
+
 ## Passing arguments
 
 We try to return all objects from functions using structures, or, at least pairs and tuples:
