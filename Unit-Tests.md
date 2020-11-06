@@ -54,7 +54,7 @@ TEST_CASE("Testing arithmetics")
     int b = 2;
 
     // Act
-    int result = 2 * 2;
+    int result = mul(a, b);
 
     // Assert
     CHECK(result == 4);
