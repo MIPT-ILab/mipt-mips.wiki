@@ -35,6 +35,10 @@ void process_instruction(Instr& instr); // avoid
 process_instruction(fetched_instr); // is fetched_instr mutated?
 ```
 
+## `this`
+
+`this` keyword must be avoided as much as possible.
+
 ## Default arguments
 
 Default arguments are not allowed. Use explicit overload and/or different function names:
