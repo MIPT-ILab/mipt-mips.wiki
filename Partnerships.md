@@ -14,7 +14,7 @@ In 2017, two seminars were delivered to **[Lomonosov Moscow State University](ht
 
 ## BGUIP
 
-In 2020, students of [Belarusian State University of Informatics and Radioelectronics](https://www.bsuir.by/en/) contributed to MIPT-V project under [Anton Lechanka]() supervising.
+ * In 2020, students of [Belarusian State University of Informatics and Radioelectronics](https://www.bsuir.by/en/) contributed to MIPT-V project under [Anton Lechanka]() supervising.
 
 ## MIPS
 
