@@ -6,13 +6,9 @@ Our lectures and manuals have been cited by some communites. We appreciate your 
 * 🇺🇦 **[Відкрита лабораторія електроніки „Lampa“](https://vk.com/kpi_lampa)** at [Igor Sikorsky Kyiv Polytechnic Institute](https://kpi.ua/en).
 * Additionally, we are thankful to **[Yuri Panchul](https://github.com/yuri-panchul)** who often promotes our course in social media.
 
+## Belarusian State University of Informatics and Radioelectronics
 
-## Yandex
-
-In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU Organization Course“ for [**Yandex**](https://yandex.com/company/) employees using MIPT-MIPS lectures material. Videos are available on YouTube:
- * Day 1: [Pipeline and Memory Hierarchy](https://youtu.be/uf3p0owPcfQ)
- * Day 2: [Out-of-Order Execution and Branch Prediction](https://youtu.be/7aA6CTwnz7c)
- * Day 3: [Real Example: Haswell Architecture](https://youtu.be/CGVC6km2zLI)
+In 2020, students of [BGUIP](https://www.bsuir.by/en/) contributed to MIPT-V project under [Anton Lechanka]() supervising.
 
 ## MSU
 
@@ -23,6 +19,13 @@ In 2017, two seminars were delivered to **[Lomonosov Moscow State University](ht
 ## MIPS
 
 * MIPS keeps an eye on MIPT-MIPS project. **[Robert Owen](https://www.imgtec.com/blog/author/robertowen/)**, Manager of [MIPS](https://www.mips.com/) University Programme visited MIPT-ILab in September 2017.
+
+## Yandex
+
+In 2014, [Alexander Titov](https://github.com/alexander-titov) prepared a „CPU Organization Course“ for [**Yandex**](https://yandex.com/company/) employees using MIPT-MIPS lectures material. Videos are available on YouTube:
+ * Day 1: [Pipeline and Memory Hierarchy](https://youtu.be/uf3p0owPcfQ)
+ * Day 2: [Out-of-Order Execution and Branch Prediction](https://youtu.be/7aA6CTwnz7c)
+ * Day 3: [Real Example: Haswell Architecture](https://youtu.be/CGVC6km2zLI)
 
 ## Related MIPT-ILab projects
 
