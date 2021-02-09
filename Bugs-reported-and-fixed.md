@@ -33,7 +33,7 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * **[`PR 44977`](https://bugs.llvm.org/show_bug.cgi?id=44977)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
   * **[`PR 45046`](https://bugs.llvm.org/show_bug.cgi?id=45046)** — hicpp-signed-bitwise false positive with byte swapping code
   * **[`PR 45507`](https://bugs.llvm.org/show_bug.cgi?id=45507)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
-  * **[`PR 46235`](https://bugs.llvm.org/show_bug.cgi?id=46235)** — hicpp-use-nullptr does not make sense with spaceship operator
+  * ~~**[`PR 46235`](https://bugs.llvm.org/show_bug.cgi?id=46235)**~~ — hicpp-use-nullptr does not make sense with spaceship operator
 ### Visual Studio
 
  * **[`Bug 225040`](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
@@ -55,6 +55,7 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * **[riscv/riscv-opcodes#26](https://github.com/riscv/riscv-opcodes/pull/26)** by [Rustem Yunusov](https://github.com/BEANefiT)
   * **[riscv/riscv-tests#183](https://github.com/riscv/riscv-tests/pull/183)**
   * **[riscv/riscv-opcodes#41](https://github.com/riscv/riscv-opcodes/pull/41)**
+  * **[riscv/riscv-opcodes#53](https://github.com/riscv/riscv-opcodes/pull/53)**
 * Enhancements to Boost C++ libraries:
   * **[boostorg/multiprecision#130](https://github.com/boostorg/multiprecision/pull/130)**
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
