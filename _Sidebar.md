@@ -1,11 +1,12 @@
   * [Main Page](Home)
   * Lectures
-    * [Lectures 2019](https://mipt-ilab.github.io/mipt-mips/)
+    * [Lectures 2020](https://mipt-ilab.github.io/mipt-mips/)
+    * [Lectures 2019](Lectures-on-Computer-Architecture-in-2019)
     * [Lectures 2018](Lectures-on-Computer-Architecture-in-2018)
   * Getting started
     * [Git & GitHub cheat sheet](Git-&-GitHub-cheat-sheet)
     * [Git Submodules](Git-Submodules)
-    * [C compilers](C-compilers)
+    * [C++ compilers](C-compilers)
     * [MIPS binutils](MIPS-binutils)
     * [RISC-V binutils](RISC-V-binutils)
     * [Required libraries](Required-libraries)
