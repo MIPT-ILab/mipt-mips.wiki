@@ -109,6 +109,6 @@ The exceptions are few low-level memory management classes (PortQueue, LRUCache 
 
 ## Exceptions and error handling
 
-We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros
+We distinguish between internal errors and external errors. Internal errors are errors inside simulator like passing -1 way to cache read function. These errors can be handled by C-style `assert()` and `warning()` macros; however, we discourage using these macros in favor of comprehensive [unit testing](https://github.com/MIPT-ILab/mipt-mips/wiki/Unit-Tests).
 
 External errors are errors caused by incorrect user input, like unsupported instruction, invalid cache size setting or ill-formed trace. They must be reported via C++ exceptions. Exception classes must be inherited from `Exception` class of `infra/exception.h`.
