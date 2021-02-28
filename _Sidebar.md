@@ -26,6 +26,7 @@
     * [AppVeyor for C++](CPP-deployment-using-AppVeyor)
   * Tools
     * [GDB](GDB)
+    * [Pipeline Visualization](Pipeline-Visualization)
     * [Unit Tests](Unit-Tests)
     * [TDD intro](Introduction-to-Test-Driven-Development)
   * Communication
