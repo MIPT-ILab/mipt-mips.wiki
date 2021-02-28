@@ -25,6 +25,7 @@
 * [BPU model](BPU-model)
 * [Branch prediction pipelines](Branch-prediction-pipelines)
 * [Data bypass and scoreboard](Data-Bypass-and-Scoreboard)
+* [Pipeline Visualization](Pipeline-Visualization)
 
 ### Integration
 
