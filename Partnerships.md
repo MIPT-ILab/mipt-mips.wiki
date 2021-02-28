@@ -12,7 +12,7 @@ In 2017, two seminars were delivered to **[Lomonosov Moscow State University](ht
  * Day 1: [Memory Hierarchy](https://github.com/MIPT-ILab/ca-lectures/blob/master/msu/Seminar_01__24_Nov__Caches__No_audio.pptx?raw=true)
  * Day 2: [Out-of-Order Execution and Branch Prediction](https://github.com/MIPT-ILab/ca-lectures/blob/master/msu/Seminar_02__15_Dec__Out-of-Order__No_audio.pptx?raw=true)
 
-## BGUIP
+## BSUIR
 
  * In 2020, students of [Belarusian State University of Informatics and Radioelectronics](https://www.bsuir.by/en/) contributed to MIPT-V project under [Anton Lechanka]() supervising.
 
