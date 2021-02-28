@@ -12,6 +12,7 @@ The aim of the project is to teach the students the computer architecture throug
  * **2017:** The focus is moved to development of fast and versatile simulator. Lectures are delivered by Igor Smirnov.
  * **2018:** Simulation Development diverges out of MIPT-MIPS, lectures are delivered by Kirill Korolev and Oleg Ladin.
  * **2019:** Computer Architecture is back to focus, targeting analytic skills of students
+ * **2020:** Slightly shifting from programming activities to analysis assignments
 
 ### Brief simulator changelist
 
@@ -21,7 +22,10 @@ _For the full simulator changelist, please check [our releases page](https://git
 * **2016:** Performance model, standalone cache simulator
 * **2017:** Branch prediction
 * **2018:** Instruction cache, data bypass, new instructions
-* **2019:** RISC-V, GDB integration, proxy kernels
+* **2019:** RISC-V, GDB integration, proxy kernels, topology visualization
+* **2020:** Bit manipulation instructions, MARS/RISC-V integration
+* **2021:** Pipeline Visualization Tool
+
 ### Current mentors
 
 | [Kirill Korolev](https://github.com/kkorolev) | [Oleg Ladin](https://github.com/oladin) | [Pavel Kryukov](https://github.com/pavelkryukov) |
@@ -32,7 +36,7 @@ _For the full simulator changelist, please check [our releases page](https://git
 
 ### Legal information
 
-MIPT-MIPS source code is distributed under the terms of [MIT License](https://github.com/MIPT-ILab/mipt-mips/blob/master/license.md).
+MIPT-V/MIPT-MIPS source code is distributed under the terms of [MIT License](https://github.com/MIPT-ILab/mipt-mips/blob/master/license.md).
 
 The lectures have been created by Alexandr Titov, Pavel Kryukov, Igor Smirnov, Kirill Korolev, and Oleg Ladin. The content is distributed under the terms of the [CC BY-SA 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/).
 
