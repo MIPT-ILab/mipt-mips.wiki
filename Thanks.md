@@ -18,7 +18,7 @@ We're very pleased to thank everybody who worked together with us on this and re
 
 We thank [Igor Gorban](https://github.com/sUtop) who established video recording of our lectures in 2018/2019.
 
-We thank [Anton Lechanka](https://github.com/) for organizing collaboration with [BSUIR](https://www.bsuir.by/en/) in 2020.
+We thank our alumni [Anton Lechanka](https://github.com/avl-bsuir) for organizing collaboration with [BSUIR](https://www.bsuir.by/en/) in 2020.
 
 Our special thanks are dedicated to MIPT-ILab laboratory leaders who makes our work with student possible and efficient:
 
