@@ -43,6 +43,11 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
  * ~~**[`Bug 833637`](https://developercommunity.visualstudio.com/content/problem/833637/wrong-compilation-for-ones-right-shift.html)**~~ — ones-propagating right shift is optimized incorrectly. Firstly observed by [Maxim Davydov](https://github.com/M-ximus) in ~~[MIPT-MIPS/#1143](https://github.com/MIPT-ILab/mipt-mips/pull/1143)~~
  * ~~**[`Bug 846216`](https://developercommunity.visualstudio.com/content/problem/846216/false-positive-c4297-for-constructor.html)** — false positive warning C4297 for constructor~~ _not a bug_
 
+### LGTM.com/CodeQL
+
+LGTM.com is a great tool to detect possible error. We report false positives:
+  * https://github.com/github/codeql/issues/5709
+
 ### Other
 
 * We used to build GNU Binutils with more pedantic Clang compiler as a part of continuous integration flow. During the procedure while resolving ~~[MIPT-MIPS/#147](https://github.com/MIPT-ILab/mipt-mips/issues/147)~~, a bug in GNU Binutils was found by [Kirill Nedostoev](https://github.com/inedostoev). Methodology was extracted to **[a separate repository](https://github.com/pavelkryukov/gnu-binutils-clang)** to find more bugs in Binutils and Clang.
