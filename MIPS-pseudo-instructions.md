@@ -30,8 +30,9 @@ The most common operations are unified in **pseudo-instructions** — they can b
 
 ### Setting Instructions ###
 
-| **Name** | **Assembly syntax** | **Expansion** | **Operation in C** |
-|set if less or equal then| sle $s, $t1, $t2|bne %t1,$t2,confrontation <br /> ori $s, $0, 1 <br /> beq $0, $0, EXIT <br /> confrontation: slt $s, $t1,$t2| TODO
+| **Name** | **Assembly syntax** | **Expansion** |
+|:---------|:--------------------|:--------------|
+|set if less or equal then| sle $s, $t1, $t2|bne %t1,$t2,confrontation <br /> ori $s, $0, 1 <br /> beq $0, $0, EXIT <br /> confrontation: slt $s, $t1,$t2|
 
 ### Multiplication/Division ###
 
