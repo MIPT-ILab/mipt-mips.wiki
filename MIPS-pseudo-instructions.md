@@ -28,6 +28,11 @@ The most common operations are unified in **pseudo-instructions** — they can b
 | branch if equal to immediate | `beq $t, V, C` | `ori $at, $zero, V`<br />`beq $t, $at, C`|
 | branch if not equal to immediate | `bne $t, V, C` | `ori $at, $zero, V`<br />`bne $t, $at, C`|
 
+### Setting Instructions ###
+
+| **Name** | **Assembly syntax** | **Expansion** | **Operation in C** |
+|set if less or equal then| sle $s, $t1, $t2|bne %t1,$t2,confrontation <br /> ori $s, $0, 1 <br /> beq $0, $0, EXIT <br /> confrontation: slt $s, $t1,$t2| TODO
+
 ### Multiplication/Division ###
 
 | **Name** | **Assembly syntax** | **Expansion** | **Operation in C** |
