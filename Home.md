@@ -1,6 +1,7 @@
 ----
 
 ## Lectures
+* [2021/2022](https://mipt-ilab.github.io/mipt-mips/) - in progress, published on the web site
 * [2020/2021](Lectures-on-Computer-Architecture-in-2020)
 * [2019/2020](Lectures-on-Computer-Architecture-in-2019)
 * [2018/2019](Lectures-on-Computer-Architecture-in-2018) + [YouTube](https://www.youtube.com/playlist?list=PLhJz09Rm90Dowrv0kKhryUSSXUsI1N7Kq)
@@ -14,7 +15,7 @@
 * [Functional memory model](Functional-memory-model)
 * [MIPS disassembler](MIPS-disassembler)
 * [Functional simulator](Functional-Simulator)
-* [List of supported instructons](Supported-MIPS-instructions)
+* [List of supported instructions](Supported-MIPS-instructions)
 * [MARS system calls](MARS-syscalls)
 
 ### Clock-precise simulator internals
