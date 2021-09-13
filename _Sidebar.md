@@ -1,5 +1,6 @@
   * [Main Page](Home)
   * Lectures
+    * [Lectures 2021](https://mipt-ilab.github.io/mipt-mips/)
     * [Lectures 2020](Lectures-on-Computer-Architecture-in-2020)
     * [Lectures 2019](Lectures-on-Computer-Architecture-in-2019)
     * [Lectures 2018](Lectures-on-Computer-Architecture-in-2018)
