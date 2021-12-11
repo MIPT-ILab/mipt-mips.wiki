@@ -46,7 +46,7 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
 ### LGTM.com/CodeQL
 
 LGTM.com is a great tool to detect possible error. We report false positives:
-  * https://github.com/github/codeql/issues/5709
+  * **[github/codeql#5709](https://github.com/github/codeql/issues/5709)** C++ std::make_unique is considered as a stack variable.
 
 ### Other
 
