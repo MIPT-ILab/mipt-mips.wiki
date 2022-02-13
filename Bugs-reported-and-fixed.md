@@ -42,6 +42,7 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
  * ~~**[`Bug 457098`](https://developercommunity.visualstudio.com/content/problem/457098/extern-template-instantiation-does-not-work-for-vi.html)**~~ — extern template instantiation does not work for virtual functions
  * ~~**[`Bug 833637`](https://developercommunity.visualstudio.com/content/problem/833637/wrong-compilation-for-ones-right-shift.html)**~~ — ones-propagating right shift is optimized incorrectly. Firstly observed by [Maxim Davydov](https://github.com/M-ximus) in ~~[MIPT-MIPS/#1143](https://github.com/MIPT-ILab/mipt-mips/pull/1143)~~
  * ~~**[`Bug 846216`](https://developercommunity.visualstudio.com/content/problem/846216/false-positive-c4297-for-constructor.html)** — false positive warning C4297 for constructor~~ _not a bug_
+ * **[`Bug 1662465`](https://developercommunity.visualstudio.com/t/w4100-with-concept-parameter/1662465)** — W4100 with concept parameter
 
 ### LGTM.com/CodeQL
 
