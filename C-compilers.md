@@ -1,7 +1,7 @@
 MIPT-MIPS uses C++20 features, so you have to use one of these compilers or their newer versions:
 * GCC 10
 * Clang 10.0.0
-* Apple LLVM 12.0.0
+* Apple LLVM 13.0.0
 * MS Visual Studio 2019 16.8
 
 Usually people use GCC and Ubuntu/Debian, and there is an instruction [how to update GCC to GCC 7](https://gist.github.com/jlblancoc/99521194aba975286c80f93e47966dc5).
