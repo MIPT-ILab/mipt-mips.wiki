@@ -33,7 +33,7 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * **[llvm-project/llvm#44322](https://github.com/llvm/llvm-project/issues/44322)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
   * **[llvm-project/llvm#44391](https://github.com/llvm/llvm-project/issues/44391)** — hicpp-signed-bitwise false positive with byte swapping code
   * **[llvm-project/llvm#44852](https://github.com/llvm/llvm-project/issues/44852)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
-  * ~~**[llvm-project/llvm#45580](https://github.com/llvm/llvm-project/issues/45580)**~~ — hicpp-use-nullptr does not make sense with spaceship operator
+  * **[llvm-project/llvm#53961](https://github.com/llvm/llvm-project/issues/53961)** — hicpp-use-nullptr does not make sense with spaceship operator
 
 ### Visual Studio
 
