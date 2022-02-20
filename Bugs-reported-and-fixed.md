@@ -7,33 +7,34 @@ MIPT-V is an educational project, so we always want to teach most modern technol
 All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
 
 * Clang++ bugs:
-  * **[`PR 36284`](https://bugs.llvm.org/show_bug.cgi?id=36284)** — False positive detection of unneeded declaration
+  * **[llvm-project/llvm#35632](https://github.com/llvm/llvm-project/issues/35632)** — False positive detection of unneeded declaration
  for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging ~~[MIPT-MIPS/#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)~~
 * libc++ bugs:
-  * ~~**[`PR 35054`](https://bugs.llvm.org/show_bug.cgi?id=35054)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
+  * ~~**[llvm-project/llvm#34402](https://github.com/llvm/llvm-project/issues/34402)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
 * Static Analyzer false positives and UX enhancements:
-  * ~~**[`PR 36283`](https://bugs.llvm.org/show_bug.cgi?id=36283)**~~ — False positive dead code detection for C++17 structured binding
-  * **[`PR 45514`](https://bugs.llvm.org/show_bug.cgi?id=45514)** —  NewDeleteLeaks reports false positive with shared_ptr
+  * ~~**[llvm-project/llvm#35631](https://github.com/llvm/llvm-project/issues/35631)**~~ — False positive dead code detection for C++17 structured binding
+  * **[llvm-project/llvm#44859](https://github.com/llvm/llvm-project/issues/44859)** —  NewDeleteLeaks reports false positive with shared_ptr
 * Clang-Tidy false positives and UX enhancements:
-  * ~~**[`PR 35457`](https://bugs.llvm.org/show_bug.cgi?id=35457)**~~ — „possible exception“ in constant expression
-  * ~~**[`PR 36963`](https://bugs.llvm.org/show_bug.cgi?id=36963)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
-  * ~~**[`PR 36961`](https://bugs.llvm.org/show_bug.cgi?id=36961)**~~ — do not blame `1u << 2` for containing a signed integer literal.
-  * ~~**[`PR 39770`](https://bugs.llvm.org/show_bug.cgi?id=39770)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
-  * **[`PR 40599`](https://bugs.llvm.org/show_bug.cgi?id=40599)** — do not try to reinvent a constexpr version of `#define COMMA ,`.
-  * **[`PR 40600`](https://bugs.llvm.org/show_bug.cgi?id=40600)** — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
-  * **[`PR 40601`](https://bugs.llvm.org/show_bug.cgi?id=40601)** — support regexp for NOLINT statements.
-  * ~~**[`PR 40604`](https://bugs.llvm.org/show_bug.cgi?id=40604)**~~ — `int main()` cannot have `std::array` as an argument.
-  * ~~**[`PR 40633`](https://bugs.llvm.org/show_bug.cgi?id=40633)**~~ — `std::string` is not a magic number.
-  * ~~**[`PR 40640`](https://bugs.llvm.org/show_bug.cgi?id=40640)**~~ — template instantiations should not expose enums as 'magic numbers'.
-  * **[`PR 43109`](https://bugs.llvm.org/show_bug.cgi?id=43109)** — do not warn about ODR violation for constexpr template variable.
-  * **[`PR 44031`](https://bugs.llvm.org/show_bug.cgi?id=44031)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
-  * **[`PR 44065`](https://bugs.llvm.org/show_bug.cgi?id=44065)** — cplusplus.NewDeleteLeaks should not report on system headers
-  * ~~**[`PR 44229`](https://bugs.llvm.org/show_bug.cgi?id=44229)**~~ — bugprone-branch-clone false positive with template functions and constexpr
-  * ~~**[`PR 44816`](https://bugs.llvm.org/show_bug.cgi?id=44816)**~~ — bugprone-infinite-loop false positive with CATCH2
-  * **[`PR 44977`](https://bugs.llvm.org/show_bug.cgi?id=44977)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
-  * **[`PR 45046`](https://bugs.llvm.org/show_bug.cgi?id=45046)** — hicpp-signed-bitwise false positive with byte swapping code
-  * **[`PR 45507`](https://bugs.llvm.org/show_bug.cgi?id=45507)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
-  * ~~**[`PR 46235`](https://bugs.llvm.org/show_bug.cgi?id=46235)**~~ — hicpp-use-nullptr does not make sense with spaceship operator
+  * ~~**[llvm-project/llvm#34805](https://github.com/llvm/llvm-project/issues/34805)**~~ — „possible exception“ in constant expression
+  * ~~**[llvm-project/llvm#36311](https://github.com/llvm/llvm-project/issues/36311)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
+  * ~~**[llvm-project/llvm#36309](https://github.com/llvm/llvm-project/issues/36309)**~~ — do not blame `1u << 2` for containing a signed integer literal.
+  * ~~**[llvm-project/llvm#39117](https://github.com/llvm/llvm-project/issues/39117)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
+  * ~~**[llvm-project/llvm#39945](https://github.com/llvm/llvm-project/issues/39945)**~~ — do not try to reinvent a constexpr version of `#define COMMA ,`.
+  * ~~**[llvm-project/llvm#39946](https://github.com/llvm/llvm-project/issues/39946)**~~ — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
+  * ~~**[llvm-project/llvm#39947](https://github.com/llvm/llvm-project/issues/39947)**~~ — support regexp for NOLINT statements.
+  * ~~**[llvm-project/llvm#33950](https://github.com/llvm/llvm-project/issues/39950)**~~ — `int main()` cannot have `std::array` as an argument.
+  * ~~**[llvm-project/llvm#39979](https://github.com/llvm/llvm-project/issues/39979)**~~ — `std::string` is not a magic number.
+  * ~~**[llvm-project/llvm#39986](https://github.com/llvm/llvm-project/issues/39986)**~~ — template instantiations should not expose enums as 'magic numbers'.
+  * **[llvm-project/llvm#42454](https://github.com/llvm/llvm-project/issues/42454)** — do not warn about ODR violation for constexpr template variable.
+  * **[llvm-project/llvm#43376](https://github.com/llvm/llvm-project/issues/43376)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
+  * _**[llvm-project/llvm#43410](https://github.com/llvm/llvm-project/issues/43410)**_ — cplusplus.NewDeleteLeaks should not report on system headers
+  * ~~**[llvm-project/llvm#43574](https://github.com/llvm/llvm-project/issues/43574)**~~ — bugprone-branch-clone false positive with template functions and constexpr
+  * ~~**[llvm-project/llvm#44161](https://github.com/llvm/llvm-project/issues/44161)**~~ — bugprone-infinite-loop false positive with CATCH2
+  * **[llvm-project/llvm#44322](https://github.com/llvm/llvm-project/issues/44322)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
+  * **[llvm-project/llvm#44391](https://github.com/llvm/llvm-project/issues/44391)** — hicpp-signed-bitwise false positive with byte swapping code
+  * **[llvm-project/llvm#44852](https://github.com/llvm/llvm-project/issues/44852)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
+  * ~~**[llvm-project/llvm#45580](https://github.com/llvm/llvm-project/issues/45580)**~~ — hicpp-use-nullptr does not make sense with spaceship operator
+
 ### Visual Studio
 
  * **[`Bug 225040`](https://developercommunity.visualstudio.com/content/problem/225040/c4293-false-positive-on-unreacheable-code.html)** — False positive on UB right shifting in unreachable code.
