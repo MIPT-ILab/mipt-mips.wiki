@@ -16,8 +16,6 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * **[llvm-project/llvm#44859](https://github.com/llvm/llvm-project/issues/44859)** —  NewDeleteLeaks reports false positive with shared_ptr
 * Clang-Tidy false positives and UX enhancements:
   * ~~**[llvm-project/llvm#34805](https://github.com/llvm/llvm-project/issues/34805)**~~ — „possible exception“ in constant expression
-  * ~~**[llvm-project/llvm#36311](https://github.com/llvm/llvm-project/issues/36311)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
-  * ~~**[llvm-project/llvm#36309](https://github.com/llvm/llvm-project/issues/36309)**~~ — do not blame `1u << 2` for containing a signed integer literal.
   * ~~**[llvm-project/llvm#39117](https://github.com/llvm/llvm-project/issues/39117)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
   * ~~**[llvm-project/llvm#39945](https://github.com/llvm/llvm-project/issues/39945)**~~ — do not try to reinvent a constexpr version of `#define COMMA ,`.
   * ~~**[llvm-project/llvm#39946](https://github.com/llvm/llvm-project/issues/39946)**~~ — do not try to reinvent a constexpr version of `#define STRING(x) # x`.
@@ -30,11 +28,14 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * _**[llvm-project/llvm#43410](https://github.com/llvm/llvm-project/issues/43410)**_ — cplusplus.NewDeleteLeaks should not report on system headers
   * ~~**[llvm-project/llvm#43574](https://github.com/llvm/llvm-project/issues/43574)**~~ — bugprone-branch-clone false positive with template functions and constexpr
   * ~~**[llvm-project/llvm#44161](https://github.com/llvm/llvm-project/issues/44161)**~~ — bugprone-infinite-loop false positive with CATCH2
-  * **[llvm-project/llvm#44322](https://github.com/llvm/llvm-project/issues/44322)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
-  * **[llvm-project/llvm#44391](https://github.com/llvm/llvm-project/issues/44391)** — hicpp-signed-bitwise false positive with byte swapping code
   * **[llvm-project/llvm#44852](https://github.com/llvm/llvm-project/issues/44852)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
   * **[llvm-project/llvm#45580](https://github.com/llvm/llvm-project/issues/45580)** — hicpp-use-nullptr does not make sense with spaceship operator
   * **[llvm-project/llvm#53961](https://github.com/llvm/llvm-project/issues/53961)** — hicpp-use-nullptr does not make sense with spaceship operator (part 2)
+* Clang-Tidy `hicpp-signed-bitwise` has a special attention as we do lots of shifts
+  * ~~**[llvm-project/llvm#36311](https://github.com/llvm/llvm-project/issues/36311)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
+  * ~~**[llvm-project/llvm#36309](https://github.com/llvm/llvm-project/issues/36309)**~~ — do not blame `1u << 2` for containing a signed integer literal.
+  * **[llvm-project/llvm#44322](https://github.com/llvm/llvm-project/issues/44322)** — hicpp-signed-bitwise.IgnorePositiveIntegerLiterals should be recursive
+  * **[llvm-project/llvm#44391](https://github.com/llvm/llvm-project/issues/44391)** — hicpp-signed-bitwise false positive with byte swapping code
 
 ### Visual Studio
 
