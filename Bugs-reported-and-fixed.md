@@ -29,8 +29,8 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * ~~**[llvm-project/llvm#43574](https://github.com/llvm/llvm-project/issues/43574)**~~ — bugprone-branch-clone false positive with template functions and constexpr
   * ~~**[llvm-project/llvm#44161](https://github.com/llvm/llvm-project/issues/44161)**~~ — bugprone-infinite-loop false positive with CATCH2
   * **[llvm-project/llvm#44852](https://github.com/llvm/llvm-project/issues/44852)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
-  * **[llvm-project/llvm#45580](https://github.com/llvm/llvm-project/issues/45580)** — hicpp-use-nullptr does not make sense with spaceship operator
-  * **[llvm-project/llvm#53961](https://github.com/llvm/llvm-project/issues/53961)** — hicpp-use-nullptr does not make sense with spaceship operator 
+  * ~~**[llvm-project/llvm#45580](https://github.com/llvm/llvm-project/issues/45580)**~~ — hicpp-use-nullptr does not make sense with spaceship operator
+  * **[llvm-project/llvm#53961](https://github.com/llvm/llvm-project/issues/53961)** — hicpp-use-nullptr does not make sense with spaceship operator (reopened)
   * **[llvm-project/llvm#53997](https://github.com/llvm/llvm-project/issues/53997)** — cppcoreguidelines-pro-bounds-constant-array-index can be smarter for std::array
   * **[llvm-project/llvm#54011](https://github.com/llvm/llvm-project/issues/54011)** — misc-redundant-expression false positive with operator== overload
 * Clang-Tidy `hicpp-signed-bitwise` has a special attention as we do lots of shifts
