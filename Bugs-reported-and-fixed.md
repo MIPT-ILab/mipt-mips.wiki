@@ -9,11 +9,15 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
 * Clang++ bugs:
   * **[llvm-project/llvm#35632](https://github.com/llvm/llvm-project/issues/35632)** — False positive detection of unneeded declaration
  for user-defined literals used inside class templates. Bug observed by [Aleksandr Misevich](https://github.com/alex19999) while debugging ~~[MIPT-MIPS/#276](https://github.com/MIPT-ILab/mipt-mips/pull/276)~~
+
 * libc++ bugs:
   * ~~**[llvm-project/llvm#34402](https://github.com/llvm/llvm-project/issues/34402)**~~ ­— missing 'noexcept' specifier for `string_view` literals ([check-in](https://github.com/llvm-mirror/libcxx/commit/66db4e4fdd315ccff2c8bf21630f967a75f20aaf))
+
 * Static Analyzer false positives and UX enhancements:
   * ~~**[llvm-project/llvm#35631](https://github.com/llvm/llvm-project/issues/35631)**~~ — False positive dead code detection for C++17 structured binding
+  * _**[llvm-project/llvm#43410](https://github.com/llvm/llvm-project/issues/43410)**_ — cplusplus.NewDeleteLeaks should not report on system headers
   * **[llvm-project/llvm#44859](https://github.com/llvm/llvm-project/issues/44859)** —  NewDeleteLeaks reports false positive with shared_ptr
+
 * Clang-Tidy false positives and UX enhancements:
   * ~~**[llvm-project/llvm#34805](https://github.com/llvm/llvm-project/issues/34805)**~~ — „possible exception“ in constant expression
   * ~~**[llvm-project/llvm#39117](https://github.com/llvm/llvm-project/issues/39117)**~~ — fuchsia-multiple-inheritance should not warn on class forward declaration.
@@ -25,7 +29,6 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * ~~**[llvm-project/llvm#39986](https://github.com/llvm/llvm-project/issues/39986)**~~ — template instantiations should not expose enums as 'magic numbers'.
   * **[llvm-project/llvm#42454](https://github.com/llvm/llvm-project/issues/42454)** — do not warn about ODR violation for constexpr template variable.
   * **[llvm-project/llvm#43376](https://github.com/llvm/llvm-project/issues/43376)** — fuchsia-multiple-inheritance should not warn on template class instantiation.
-  * _**[llvm-project/llvm#43410](https://github.com/llvm/llvm-project/issues/43410)**_ — cplusplus.NewDeleteLeaks should not report on system headers
   * ~~**[llvm-project/llvm#43574](https://github.com/llvm/llvm-project/issues/43574)**~~ — bugprone-branch-clone false positive with template functions and constexpr
   * ~~**[llvm-project/llvm#44161](https://github.com/llvm/llvm-project/issues/44161)**~~ — bugprone-infinite-loop false positive with CATCH2
   * **[llvm-project/llvm#44852](https://github.com/llvm/llvm-project/issues/44852)** — readability-simplify-boolean-expr should not trigger on if statement with initializer
