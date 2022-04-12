@@ -35,7 +35,7 @@ All bugs are found and reported by Pavel Kryukov, unless mentioned otherwise.
   * ~~**[llvm-project/llvm#45580](https://github.com/llvm/llvm-project/issues/45580)**~~ — hicpp-use-nullptr does not make sense with spaceship operator
   * **[llvm-project/llvm#53961](https://github.com/llvm/llvm-project/issues/53961)** — hicpp-use-nullptr does not make sense with spaceship operator (reopened)
   * **[llvm-project/llvm#53997](https://github.com/llvm/llvm-project/issues/53997)** — cppcoreguidelines-pro-bounds-constant-array-index can be smarter for std::array
-  * **[llvm-project/llvm#54011](https://github.com/llvm/llvm-project/issues/54011)** — misc-redundant-expression false positive with operator== overload
+  * ~~**[llvm-project/llvm#54011](https://github.com/llvm/llvm-project/issues/54011)**~~ — misc-redundant-expression false positive with operator== overload
 * Clang-Tidy `hicpp-signed-bitwise` has a special attention as we do lots of shifts
   * ~~**[llvm-project/llvm#36311](https://github.com/llvm/llvm-project/issues/36311)**~~ — bitwise assignment operators (`&=, |=, ^=, <<=, >>=`) should be analyzed
   * ~~**[llvm-project/llvm#36309](https://github.com/llvm/llvm-project/issues/36309)**~~ — do not blame `1u << 2` for containing a signed integer literal.
