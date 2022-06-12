@@ -70,6 +70,14 @@ LGTM.com is a great tool to detect possible errors. We report false positives:
   * **[riscv/riscv-tests#183](https://github.com/riscv/riscv-tests/pull/183)**
   * **[riscv/riscv-opcodes#41](https://github.com/riscv/riscv-opcodes/pull/41)**
   * **[riscv/riscv-opcodes#53](https://github.com/riscv/riscv-opcodes/pull/53)**
+  * **[riscv/riscv-opcodes#112](https://github.com/riscv/riscv-opcodes/pull/112)**
+  * **[riscv/riscv-opcodes#113](https://github.com/riscv/riscv-opcodes/pull/113)**
+  * **[riscv/riscv-opcodes#114](https://github.com/riscv/riscv-opcodes/pull/114)**
+  * **[riscv/riscv-opcodes#118](https://github.com/riscv/riscv-opcodes/pull/118)**
+  * **[riscv/riscv-opcodes#119](https://github.com/riscv/riscv-opcodes/pull/119)**
+  * **[riscv/riscv-opcodes#120](https://github.com/riscv/riscv-opcodes/pull/120)**
+  * **[riscv/riscv-opcodes#121](https://github.com/riscv/riscv-opcodes/pull/121)**
+  * **[riscv/riscv-opcodes#122](https://github.com/riscv/riscv-opcodes/pull/122)**
 * Enhancements to Boost C++ libraries:
   * **[boostorg/multiprecision#130](https://github.com/boostorg/multiprecision/pull/130)**
 * We contribute to POPL option parser library, listed in **[POPL 1.2.0 release note](https://github.com/badaix/popl/releases/tag/v1.2.0)**.
